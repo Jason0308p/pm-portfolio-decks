@@ -128,6 +128,13 @@ async function init() {
 
   document.getElementById('btn-en').classList.toggle('active', lang === 'en');
   document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+  // Grey out ZH button if no slides
+  const btnZh = document.getElementById('btn-zh');
+  if (deckMeta.slides_zh === 0) {
+    btnZh.disabled = true;
+    btnZh.style.opacity = '0.35';
+    btnZh.title = '中文版 PNG 轉換中，敬請期待';
+  }
 
   await loadSlide(1);
   preloadAhead();

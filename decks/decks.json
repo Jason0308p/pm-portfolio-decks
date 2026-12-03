@@ -8,7 +8,7 @@
     "tags": ["MarTech", "Analytics", "GTM"],
     "color": "#00b4d8",
     "slides_en": 8,
-    "slides_zh": 8
+    "slides_zh": 4
   },
   {
     "id": "02-taiwan-stock",
@@ -19,7 +19,7 @@
     "tags": ["AI", "Pipeline", "Data"],
     "color": "#06d6a0",
     "slides_en": 8,
-    "slides_zh": 8
+    "slides_zh": 3
   },
   {
     "id": "03-schooling",
@@ -30,7 +30,7 @@
     "tags": ["0→1", "Education", "Product"],
     "color": "#f72585",
     "slides_en": 8,
-    "slides_zh": 8
+    "slides_zh": 0
   },
   {
     "id": "04-shopify",
@@ -41,7 +41,7 @@
     "tags": ["E-commerce", "Ops", "Shopify"],
     "color": "#ff6b35",
     "slides_en": 8,
-    "slides_zh": 8
+    "slides_zh": 0
   },
   {
     "id": "05-line-ai",

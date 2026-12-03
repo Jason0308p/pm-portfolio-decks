@@ -7,8 +7,8 @@
     "tagline_zh": "發現詢價指標被高估19倍，重建指標體系",
     "tags": ["MarTech", "Analytics", "GTM"],
     "color": "#00b4d8",
-    "slides_en": 8,
-    "slides_zh": 4
+    "slides_en": 30,
+    "slides_zh": 30
   },
   {
     "id": "02-taiwan-stock",
@@ -18,8 +18,8 @@
     "tagline_zh": "185份日報，9個來源，連續運作6個月",
     "tags": ["AI", "Pipeline", "Data"],
     "color": "#06d6a0",
-    "slides_en": 8,
-    "slides_zh": 3
+    "slides_en": 30,
+    "slides_zh": 30
   },
   {
     "id": "03-schooling",
@@ -29,8 +29,8 @@
     "tagline_zh": "純靜態、零安裝，18門課 / 332題 / 線上可用",
     "tags": ["0→1", "Education", "Product"],
     "color": "#f72585",
-    "slides_en": 8,
-    "slides_zh": 0
+    "slides_en": 30,
+    "slides_zh": 30
   },
   {
     "id": "04-shopify",
@@ -40,8 +40,8 @@
     "tagline_zh": "14,317件商品，搜尋結果-35%，BSMI合規自動化",
     "tags": ["E-commerce", "Ops", "Shopify"],
     "color": "#ff6b35",
-    "slides_en": 8,
-    "slides_zh": 0
+    "slides_en": 30,
+    "slides_zh": 30
   },
   {
     "id": "05-line-ai",
@@ -51,8 +51,8 @@
     "tagline_zh": "四層檢索階梯，因資料品質不足主動喊停",
     "tags": ["AI", "RAG", "Product Decision"],
     "color": "#8338ec",
-    "slides_en": 8,
-    "slides_zh": 8
+    "slides_en": 30,
+    "slides_zh": 30
   },
   {
     "id": "06-portfolio-demo",
@@ -62,7 +62,7 @@
     "tagline_zh": "白名單發布修復安全邊界，8條真實除錯紀錄",
     "tags": ["Frontend", "Security", "Portfolio"],
     "color": "#4361ee",
-    "slides_en": 8,
-    "slides_zh": 8
+    "slides_en": 30,
+    "slides_zh": 30
   }
 ]

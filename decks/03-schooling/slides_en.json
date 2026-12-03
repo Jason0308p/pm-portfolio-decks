@@ -1,0 +1,1108 @@
+[
+  {
+    "title": "1",
+    "bullets": [
+      {
+        "text": "Overview",
+        "level": 0
+      },
+      {
+        "text": "Schooling",
+        "level": 0
+      },
+      {
+        "text": "An interactive SQL & data analytics learning platform — zero install, zero backend, any correct SQL passes.",
+        "level": 0
+      },
+      {
+        "text": "0→1  /  Education  /  Product  /  Personal",
+        "level": 0
+      },
+      {
+        "text": "schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "2",
+    "bullets": [
+      {
+        "text": "Overview",
+        "level": 0
+      },
+      {
+        "text": "Table of Contents",
+        "level": 0
+      },
+      {
+        "text": "S1 Overview",
+        "level": 0
+      },
+      {
+        "text": "At a Glance — 18 courses, 332 questions, 204 examples",
+        "level": 0
+      },
+      {
+        "text": "S2 Problem",
+        "level": 0
+      },
+      {
+        "text": "SQL learning friction → grading logic as the core flaw",
+        "level": 0
+      },
+      {
+        "text": "S3 Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Options → Decision → Architecture → WASM → Data Flow → CI → Capstones",
+        "level": 0
+      },
+      {
+        "text": "S4 Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Security · Deployment · Two known bugs & fixes · Lesson",
+        "level": 0
+      },
+      {
+        "text": "S5 Results",
+        "level": 0
+      },
+      {
+        "text": "North Star · Numbers · Business impact · Honest boundary",
+        "level": 0
+      },
+      {
+        "text": "S6 PM Skills",
+        "level": 0
+      },
+      {
+        "text": "Defining 'correct' · Test validity · Cross-functional · Top 5 Q&A",
+        "level": 0
+      },
+      {
+        "text": "S7 Appendix",
+        "level": 0
+      },
+      {
+        "text": "Screenshots · Full course catalog",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "3",
+    "bullets": [
+      {
+        "text": "Overview",
+        "level": 0
+      },
+      {
+        "text": "At a Glance",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "Courses",
+        "level": 0
+      },
+      {
+        "text": "332",
+        "level": 0
+      },
+      {
+        "text": "Questions",
+        "level": 0
+      },
+      {
+        "text": "204",
+        "level": 0
+      },
+      {
+        "text": "Executable\nExamples",
+        "level": 0
+      },
+      {
+        "text": "0",
+        "level": 0
+      },
+      {
+        "text": "Backend\n(WASM SQLite)",
+        "level": 0
+      },
+      {
+        "text": "schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "4",
+    "bullets": [
+      {
+        "text": "Problem",
+        "level": 0
+      },
+      {
+        "text": "Context: The SQL Learning Barrier",
+        "level": 0
+      },
+      {
+        "text": "▸  Most SQL tools require account sign-up, local database install, or cloud access",
+        "level": 0
+      },
+      {
+        "text": "▸  First step = 'Install PostgreSQL' → learners drop out before writing a single query",
+        "level": 0
+      },
+      {
+        "text": "▸  Questions teach syntax, not work context — no 'who is asking and why'",
+        "level": 0
+      },
+      {
+        "text": "💡 Problem space: friction before the first query",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "5",
+    "bullets": [
+      {
+        "text": "Problem",
+        "level": 0
+      },
+      {
+        "text": "The Grading Flaw",
+        "level": 0
+      },
+      {
+        "text": "▸  Existing tools compare SQL strings — any variation from the model answer is marked wrong",
+        "level": 0
+      },
+      {
+        "text": "▸  JOIN vs subquery, alias differences, condition order → all penalized despite being correct",
+        "level": 0
+      },
+      {
+        "text": "▸  'Marked wrong when you're right' destroys learner trust after one occurrence",
+        "level": 0
+      },
+      {
+        "text": "⚠️ Core flaw: string matching ≠ correctness",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "6",
+    "bullets": [
+      {
+        "text": "Problem",
+        "level": 0
+      },
+      {
+        "text": "Stakeholder",
+        "level": 0
+      },
+      {
+        "text": "▸  Solo PM-engineer: problem definition, architecture, 332 questions, CI pipeline — one person",
+        "level": 0
+      },
+      {
+        "text": "▸  Target learner: working professional, wants zero-install, work-context practice",
+        "level": 0
+      },
+      {
+        "text": "▸  No users, no growth, no user research — intentional scope boundary (no backend = no data)",
+        "level": 0
+      },
+      {
+        "text": "👤 1 builder, 0 measured users — honest framing",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "7",
+    "bullets": [
+      {
+        "text": "Problem",
+        "level": 0
+      },
+      {
+        "text": "Discovery",
+        "level": 0
+      },
+      {
+        "text": "▸  Used existing SQL practice tools; grading logic was the core flaw, not content quality",
+        "level": 0
+      },
+      {
+        "text": "▸  Same correct answer has 10+ valid forms — string match always false-rejects valid answers",
+        "level": 0
+      },
+      {
+        "text": "▸  Defined the real problem: 'any correct SQL must pass' → this became the product constraint",
+        "level": 0
+      },
+      {
+        "text": "🔍 Insight: grading IS the product, not a feature",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "8",
+    "bullets": [
+      {
+        "text": "Problem",
+        "level": 0
+      },
+      {
+        "text": "Problem Frame",
+        "level": 0
+      },
+      {
+        "text": "What does 'correct' mean?",
+        "level": 0
+      },
+      {
+        "text": "Same result set — not same SQL string.",
+        "level": 0
+      },
+      {
+        "text": "This reframing drives every technical decision that follows.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "9",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Options: How to Grade SQL",
+        "level": 0
+      },
+      {
+        "text": "String Match",
+        "level": 0
+      },
+      {
+        "text": "Fast, fragile\nFalse-rejects valid answers\n❌ Ruled out",
+        "level": 0
+      },
+      {
+        "text": "AST Parse",
+        "level": 0
+      },
+      {
+        "text": "Structural, complex\nDialect-specific, brittle\n❌ Over-engineered",
+        "level": 0
+      },
+      {
+        "text": "Result-Set Compare",
+        "level": 0
+      },
+      {
+        "text": "Execute both queries\nCompare output tables\n✅ Chosen",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "10",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "The Product Decision",
+        "level": 0
+      },
+      {
+        "text": "Result-set comparison enables any valid SQL to pass.",
+        "level": 0
+      },
+      {
+        "text": "▸  Defines acceptance criteria, not implementation — this is PM work",
+        "level": 0
+      },
+      {
+        "text": "▸  Any structurally equivalent SQL passes; learner isn't penalized for style",
+        "level": 0
+      },
+      {
+        "text": "Cost: Accepts 'ugly but correct' answers — intentional; use alt-solution notes to teach best practice",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "11",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Architecture: 3-Layer Separation",
+        "level": 0
+      },
+      {
+        "text": "Content",
+        "level": 0
+      },
+      {
+        "text": "catalog.js → course.js → unit + .md\nPure data, no UI logic, no window/document",
+        "level": 0
+      },
+      {
+        "text": "▲",
+        "level": 0
+      },
+      {
+        "text": "Engine (Core)",
+        "level": 0
+      },
+      {
+        "text": "sqlEngine · grader · errorTranslator · progressStore\nPure functions — shared by browser and CI",
+        "level": 0
+      },
+      {
+        "text": "▲",
+        "level": 0
+      },
+      {
+        "text": "UI",
+        "level": 0
+      },
+      {
+        "text": "Shell · page views · components\nOnly layer that touches DOM",
+        "level": 0
+      },
+      {
+        "text": "Dependency direction: UI → Engine → Content. Reverse is forbidden.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "12",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "WASM SQLite: Zero Backend",
+        "level": 0
+      },
+      {
+        "text": "▸  SQLite compiled to WebAssembly via sql.js — runs entirely inside the browser",
+        "level": 0
+      },
+      {
+        "text": "▸  DB snapshot (~1.4 MB) built once; each grading run opens a fresh copy → DELETE safe",
+        "level": 0
+      },
+      {
+        "text": "▸  Zero server cost, zero sign-up, zero install; progress stored in localStorage",
+        "level": 0
+      },
+      {
+        "text": "🔧 No server = no ops cost, no privacy liability, no platform lock-in",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "13",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Data Flow",
+        "level": 0
+      },
+      {
+        "text": "catalog.js",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "course.js",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "unit + .md",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "grader\n(pure fn)",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "Result\nFeedback",
+        "level": 0
+      },
+      {
+        "text": "grader.js is a pure function — same code runs in browser and in CI validation",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "14",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "CI Design",
+        "level": 0
+      },
+      {
+        "text": "▸  GitHub Actions runs on every commit: all 204 examples execute without error",
+        "level": 0
+      },
+      {
+        "text": "▸  Every answer key grades itself as passing; common mistakes grade as failing",
+        "level": 0
+      },
+      {
+        "text": "▸  Last check validates the validator — if a typical wrong answer passes, the question isn't testing anything",
+        "level": 0
+      },
+      {
+        "text": "✅ Content treated as code — automated quality gate",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "15",
+    "bullets": [
+      {
+        "text": "Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Capstone Design",
+        "level": 0
+      },
+      {
+        "text": "DA Capstone  Landing page A/B — synthetic data with duplicate rows, missing values, JOIN bloat traps",
+        "level": 0
+      },
+      {
+        "text": "DS Capstone  Time-split (not random), leakage-trap features, test set evaluated once",
+        "level": 0
+      },
+      {
+        "text": "Statistics Capstone  Hypothesis testing on synthetic survey data",
+        "level": 0
+      },
+      {
+        "text": "Traps are intentional — learner must catch data quality issues, not just write SQL",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "16",
+    "bullets": [
+      {
+        "text": "Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Security Boundary",
+        "level": 0
+      },
+      {
+        "text": "▸  Public repo = public answer keys — intentional open design for portfolio",
+        "level": 0
+      },
+      {
+        "text": "▸  Not suitable for paid gated content; suitable for free self-learning",
+        "level": 0
+      },
+      {
+        "text": "▸  No user data collected → no privacy liability (structural, not policy)",
+        "level": 0
+      },
+      {
+        "text": "🔒 Open by design — boundary is documented, not hidden",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "17",
+    "bullets": [
+      {
+        "text": "Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Deployment",
+        "level": 0
+      },
+      {
+        "text": "▸  Deployed on Cloudflare Workers — static assets served globally",
+        "level": 0
+      },
+      {
+        "text": "▸  dist/ requires full rebuild before every deploy (no incremental copy)",
+        "level": 0
+      },
+      {
+        "text": "▸  Prevents mixed-version artifacts from breaking grading behavior",
+        "level": 0
+      },
+      {
+        "text": "🚀 schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "18",
+    "bullets": [
+      {
+        "text": "Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Known Bug — DS Capstone Packaging",
+        "level": 0
+      },
+      {
+        "text": "Symptom:",
+        "level": 0
+      },
+      {
+        "text": "Subagent reported all tests passed. Actual zip contained no data file.",
+        "level": 0
+      },
+      {
+        "text": "Cause:",
+        "level": 0
+      },
+      {
+        "text": "Glob scan ran before data file was generated → empty match, silent success",
+        "level": 0
+      },
+      {
+        "text": "Fix:",
+        "level": 0
+      },
+      {
+        "text": "Explicit file list + error on missing file — no silent success allowed",
+        "level": 0
+      },
+      {
+        "text": "Lesson:",
+        "level": 0
+      },
+      {
+        "text": "\"All tests passed\" ≠ correct artifact. Verify the output, not just the process.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "19",
+    "bullets": [
+      {
+        "text": "Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Known Bug — Test Design Flaw",
+        "level": 0
+      },
+      {
+        "text": "Symptom:",
+        "level": 0
+      },
+      {
+        "text": "Two test cases didn't test what they claimed.",
+        "level": 0
+      },
+      {
+        "text": "Cause:",
+        "level": 0
+      },
+      {
+        "text": "Edge condition was auto-excluded before the validator ran → test always passed",
+        "level": 0
+      },
+      {
+        "text": "Fix:",
+        "level": 0
+      },
+      {
+        "text": "Redesigned tests to actually fail when the edge case is present",
+        "level": 0
+      },
+      {
+        "text": "Lesson:",
+        "level": 0
+      },
+      {
+        "text": "A test that never fails doesn't prove anything.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "20",
+    "bullets": [
+      {
+        "text": "Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "What Changed: Test Design Philosophy",
+        "level": 0
+      },
+      {
+        "text": "A test must have failed at least once to be considered valid.",
+        "level": 0
+      },
+      {
+        "text": "▸  If a test has never turned red, you don't know if it's guarding anything",
+        "level": 0
+      },
+      {
+        "text": "▸  Applied to CI: common-mistake cases must reject wrong answers — not just accept right ones",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "21",
+    "bullets": [
+      {
+        "text": "Results",
+        "level": 0
+      },
+      {
+        "text": "North Star Metric",
+        "level": 0
+      },
+      {
+        "text": "WLCL",
+        "level": 0
+      },
+      {
+        "text": "Weekly Learners Completing a Lesson",
+        "level": 0
+      },
+      {
+        "text": "Currently unmeasured — no backend, no analytics",
+        "level": 0
+      },
+      {
+        "text": "Structural reason: zero-backend architecture cannot collect usage data. This is a known, accepted trade-off.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "22",
+    "bullets": [
+      {
+        "text": "Results",
+        "level": 0
+      },
+      {
+        "text": "Results",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "Courses",
+        "level": 0
+      },
+      {
+        "text": "332",
+        "level": 0
+      },
+      {
+        "text": "Questions",
+        "level": 0
+      },
+      {
+        "text": "204",
+        "level": 0
+      },
+      {
+        "text": "Examples\nin CI",
+        "level": 0
+      },
+      {
+        "text": "3",
+        "level": 0
+      },
+      {
+        "text": "Capstones\nLive",
+        "level": 0
+      },
+      {
+        "text": "CI on every commit · 7-tier error feedback · Zero backend",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "23",
+    "bullets": [
+      {
+        "text": "Results",
+        "level": 0
+      },
+      {
+        "text": "Business Impact",
+        "level": 0
+      },
+      {
+        "text": "▸  Demonstrates 0→1 product ownership: problem definition → architecture → content → CI → deployment",
+        "level": 0
+      },
+      {
+        "text": "▸  Content design proof: 332 questions authored with evaluation design background (TA + teacher)",
+        "level": 0
+      },
+      {
+        "text": "▸  Grading system design: acceptance criteria defined as a product decision, not a technical one",
+        "level": 0
+      },
+      {
+        "text": "Portfolio signal: solo end-to-end product ownership",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "24",
+    "bullets": [
+      {
+        "text": "Results",
+        "level": 0
+      },
+      {
+        "text": "Honest Boundary",
+        "level": 0
+      },
+      {
+        "text": "What we can claim:",
+        "level": 0
+      },
+      {
+        "text": "✅  18 courses, 332 questions, 204 examples — CI-verified",
+        "level": 0
+      },
+      {
+        "text": "✅  Grading logic: result-set compare, 7-tier feedback",
+        "level": 0
+      },
+      {
+        "text": "✅  Deployed live: schooling.jason0308p.workers.dev",
+        "level": 0
+      },
+      {
+        "text": "What we cannot claim:",
+        "level": 0
+      },
+      {
+        "text": "❌  No user count, no completion rate, no retention (no backend)",
+        "level": 0
+      },
+      {
+        "text": "❌  No learning outcome data, no A/B test, no user interviews",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "25",
+    "bullets": [
+      {
+        "text": "PM Skills",
+        "level": 0
+      },
+      {
+        "text": "PM Skill: Defining 'Correct'",
+        "level": 0
+      },
+      {
+        "text": "Result-set grading = defining acceptance criteria",
+        "level": 0
+      },
+      {
+        "text": "▸  Not 'how to implement grading' — 'what counts as passing'",
+        "level": 0
+      },
+      {
+        "text": "▸  Same skill as: writing acceptance criteria, defining a success metric, setting a done condition",
+        "level": 0
+      },
+      {
+        "text": "\"Grader\" is a spec sheet, not a function.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "26",
+    "bullets": [
+      {
+        "text": "PM Skills",
+        "level": 0
+      },
+      {
+        "text": "PM Skill: Test Validity",
+        "level": 0
+      },
+      {
+        "text": "A test that never fails doesn't prove anything",
+        "level": 0
+      },
+      {
+        "text": "▸  Applied in CI: common-mistake answers must be rejected, not just correct answers accepted",
+        "level": 0
+      },
+      {
+        "text": "▸  Applied in product: if your metric never moves, you're not measuring anything real",
+        "level": 0
+      },
+      {
+        "text": "Same as: a KPI that only goes up is probably not a KPI.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "27",
+    "bullets": [
+      {
+        "text": "PM Skills",
+        "level": 0
+      },
+      {
+        "text": "Cross-functional Equivalent",
+        "level": 0
+      },
+      {
+        "text": "▸  Content design ≈ PRD + user story authoring",
+        "level": 0
+      },
+      {
+        "text": "▸  Grading system ≈ acceptance criteria + QA definition",
+        "level": 0
+      },
+      {
+        "text": "▸  CI pipeline ≈ release gate + regression test ownership",
+        "level": 0
+      },
+      {
+        "text": "One person. All roles. Same product judgment.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "28",
+    "bullets": [
+      {
+        "text": "PM Skills",
+        "level": 0
+      },
+      {
+        "text": "Top 5 Interview Q&A",
+        "level": 0
+      },
+      {
+        "text": "Q: How many users?  Zero measured — no backend by design. I can discuss architecture decisions, not user metrics.",
+        "level": 0
+      },
+      {
+        "text": "Q: Why no backend?  Zero ops cost, no privacy liability, no platform lock-in. Trade-off: no cross-device sync, no analytics.",
+        "level": 0
+      },
+      {
+        "text": "Q: Why result-set, not SQL?  Same correct query has 10+ valid forms. String match always false-rejects. Trust is non-recoverable.",
+        "level": 0
+      },
+      {
+        "text": "Q: Is public answers a problem?  Intentional. Open design for portfolio. Not suitable for paid content — boundary is documented.",
+        "level": 0
+      },
+      {
+        "text": "Q: Biggest regret?  Content scale outran user validation. 18 courses before one real user finished one course.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "29",
+    "bullets": [
+      {
+        "text": "Appendix",
+        "level": 0
+      },
+      {
+        "text": "Screenshots",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot]",
+        "level": 0
+      },
+      {
+        "text": "Course list view",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot]",
+        "level": 0
+      },
+      {
+        "text": "SQL exercise + 7-tier error feedback",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot]",
+        "level": 0
+      },
+      {
+        "text": "CI validation output (all green)",
+        "level": 0
+      },
+      {
+        "text": "schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "30",
+    "bullets": [
+      {
+        "text": "Appendix",
+        "level": 0
+      },
+      {
+        "text": "Course Catalog — All 18 Courses",
+        "level": 0
+      },
+      {
+        "text": "01. SQL Foundations  [SQL]",
+        "level": 0
+      },
+      {
+        "text": "02. PM SQL  [SQL / PM]",
+        "level": 0
+      },
+      {
+        "text": "03. SQL Interview Prep  [SQL]",
+        "level": 0
+      },
+      {
+        "text": "04. Excel → SQL  [SQL]",
+        "level": 0
+      },
+      {
+        "text": "05. BigQuery + GA4  [Analytics]",
+        "level": 0
+      },
+      {
+        "text": "06. Growth Analytics  [Analytics]",
+        "level": 0
+      },
+      {
+        "text": "07. Looker Studio  [Analytics]",
+        "level": 0
+      },
+      {
+        "text": "08. PRD Writing  [PM]",
+        "level": 0
+      },
+      {
+        "text": "09. AI Workflow  [AI / PM]",
+        "level": 0
+      },
+      {
+        "text": "10. Prompt Engineering  [AI]",
+        "level": 0
+      },
+      {
+        "text": "11. Data Analysis Capstone  [DA / Capstone]",
+        "level": 0
+      },
+      {
+        "text": "12. Data Science Capstone  [DS / Capstone]",
+        "level": 0
+      },
+      {
+        "text": "13. Statistics Capstone  [Statistics / Capstone]",
+        "level": 0
+      },
+      {
+        "text": "14. GA4 Deep Dive  [Analytics]",
+        "level": 0
+      },
+      {
+        "text": "15. Python for Data  [Python]",
+        "level": 0
+      },
+      {
+        "text": "16. Data Structures & Algorithms  [CS]",
+        "level": 0
+      },
+      {
+        "text": "17. Product Analytics  [PM / Analytics]",
+        "level": 0
+      },
+      {
+        "text": "18. SQL Advanced Patterns  [SQL]",
+        "level": 0
+      }
+    ]
+  }
+]

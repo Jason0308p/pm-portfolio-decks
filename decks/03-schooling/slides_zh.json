@@ -1,0 +1,1108 @@
+[
+  {
+    "title": "1",
+    "bullets": [
+      {
+        "text": "總覽",
+        "level": 0
+      },
+      {
+        "text": "Schooling",
+        "level": 0
+      },
+      {
+        "text": "互動式 SQL 與數據分析學習平台 — 零安裝、零後端，任何正確 SQL 都算對。",
+        "level": 0
+      },
+      {
+        "text": "0→1  /  教育  /  產品  /  個人專案",
+        "level": 0
+      },
+      {
+        "text": "schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "2",
+    "bullets": [
+      {
+        "text": "總覽",
+        "level": 0
+      },
+      {
+        "text": "目錄",
+        "level": 0
+      },
+      {
+        "text": "S1 總覽",
+        "level": 0
+      },
+      {
+        "text": "一目了然 — 18 門課、332 題、204 範例",
+        "level": 0
+      },
+      {
+        "text": "S2 問題",
+        "level": 0
+      },
+      {
+        "text": "SQL 學習阻力 → 批改邏輯是核心缺陷",
+        "level": 0
+      },
+      {
+        "text": "S3 方案與設計",
+        "level": 0
+      },
+      {
+        "text": "選項 → 決策 → 架構 → WASM → 資料流 → CI → 實戰題",
+        "level": 0
+      },
+      {
+        "text": "S4 執行與風險",
+        "level": 0
+      },
+      {
+        "text": "安全邊界・部署・兩個已知 Bug 與修正・課題",
+        "level": 0
+      },
+      {
+        "text": "S5 成果",
+        "level": 0
+      },
+      {
+        "text": "北極星指標・數字・商業價值・誠信邊界",
+        "level": 0
+      },
+      {
+        "text": "S6 PM 能力",
+        "level": 0
+      },
+      {
+        "text": "定義「對」· 測試有效性 · 跨職能 · Top 5 Q&A",
+        "level": 0
+      },
+      {
+        "text": "S7 附錄",
+        "level": 0
+      },
+      {
+        "text": "截圖・完整課程清單",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "3",
+    "bullets": [
+      {
+        "text": "總覽",
+        "level": 0
+      },
+      {
+        "text": "一目了然",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "門課程",
+        "level": 0
+      },
+      {
+        "text": "332",
+        "level": 0
+      },
+      {
+        "text": "道題目",
+        "level": 0
+      },
+      {
+        "text": "204",
+        "level": 0
+      },
+      {
+        "text": "可執行\n課文範例",
+        "level": 0
+      },
+      {
+        "text": "0",
+        "level": 0
+      },
+      {
+        "text": "後端\n（WASM SQLite）",
+        "level": 0
+      },
+      {
+        "text": "schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "4",
+    "bullets": [
+      {
+        "text": "問題",
+        "level": 0
+      },
+      {
+        "text": "背景：SQL 學習的高牆",
+        "level": 0
+      },
+      {
+        "text": "▸  多數 SQL 工具需要註冊帳號、安裝本地資料庫或開通雲端服務",
+        "level": 0
+      },
+      {
+        "text": "▸  第一步 = 「安裝 PostgreSQL」→ 下班後想學的人很可能卡在這裡就放棄",
+        "level": 0
+      },
+      {
+        "text": "▸  題目教語法，不教工作 — 缺少「誰在問、問來幹什麼」的情境",
+        "level": 0
+      },
+      {
+        "text": "💡 問題空間：寫出第一個查詢之前的阻力",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "5",
+    "bullets": [
+      {
+        "text": "問題",
+        "level": 0
+      },
+      {
+        "text": "批改的根本缺陷",
+        "level": 0
+      },
+      {
+        "text": "▸  現有工具比對 SQL 字串 — 任何與標準答案不同的寫法都被判錯",
+        "level": 0
+      },
+      {
+        "text": "▸  JOIN vs 子查詢、別名不同、條件換順序 → 全部誤殺，明明寫對卻判錯",
+        "level": 0
+      },
+      {
+        "text": "▸  「學員寫對卻被判錯」對這種產品的信任傷害是不可逆的",
+        "level": 0
+      },
+      {
+        "text": "⚠️ 核心缺陷：比字串 ≠ 判斷正確性",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "6",
+    "bullets": [
+      {
+        "text": "問題",
+        "level": 0
+      },
+      {
+        "text": "利害關係人",
+        "level": 0
+      },
+      {
+        "text": "▸  個人 PM 工程師：問題定義、架構、332 道題、CI 流程 — 一個人完成",
+        "level": 0
+      },
+      {
+        "text": "▸  目標學習者：在職工作者，要求零安裝、從工作情境出發練習",
+        "level": 0
+      },
+      {
+        "text": "▸  無使用者數據、無成長、無用戶研究 — 有意識的邊界（無後端 = 無數據）",
+        "level": 0
+      },
+      {
+        "text": "👤 1 位建造者，0 筆可量測的使用者數據 — 誠實框架",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "7",
+    "bullets": [
+      {
+        "text": "問題",
+        "level": 0
+      },
+      {
+        "text": "發現過程",
+        "level": 0
+      },
+      {
+        "text": "▸  實際使用現有 SQL 練習工具；批改邏輯是核心缺陷，不是內容品質",
+        "level": 0
+      },
+      {
+        "text": "▸  同一個正確答案有 10+ 種合法寫法 — 比字串必然誤殺正確答案",
+        "level": 0
+      },
+      {
+        "text": "▸  重新定義真正的問題：「寫對了一定要被判對」→ 成為產品約束條件",
+        "level": 0
+      },
+      {
+        "text": "🔍 洞察：批改本身就是產品，不只是功能",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "8",
+    "bullets": [
+      {
+        "text": "問題",
+        "level": 0
+      },
+      {
+        "text": "問題框架",
+        "level": 0
+      },
+      {
+        "text": "什麼叫做「對」？",
+        "level": 0
+      },
+      {
+        "text": "相同的結果集 — 而不是相同的 SQL 字串。",
+        "level": 0
+      },
+      {
+        "text": "這個重新定義驅動了後續所有的技術選擇。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "9",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "選項：如何批改 SQL",
+        "level": 0
+      },
+      {
+        "text": "比字串",
+        "level": 0
+      },
+      {
+        "text": "快、脆弱\n誤殺正確答案\n❌ 否決",
+        "level": 0
+      },
+      {
+        "text": "AST 解析",
+        "level": 0
+      },
+      {
+        "text": "結構化、複雜\n方言相依、易碎\n❌ 過度工程",
+        "level": 0
+      },
+      {
+        "text": "比結果集",
+        "level": 0
+      },
+      {
+        "text": "執行兩個查詢\n比對輸出資料表\n✅ 採用",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "10",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "產品決策",
+        "level": 0
+      },
+      {
+        "text": "比結果集讓任何正確 SQL 都能通過。",
+        "level": 0
+      },
+      {
+        "text": "▸  定義的是驗收標準，不是實作方式 — 這是 PM 工作",
+        "level": 0
+      },
+      {
+        "text": "▸  任何結構等效的 SQL 都算通過；學員不因寫法風格被懲罰",
+        "level": 0
+      },
+      {
+        "text": "Cost: 接受「難看但正確」的答案 — 刻意如此；用「其他正確寫法」教最佳實踐",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "11",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "架構：三層分離",
+        "level": 0
+      },
+      {
+        "text": "Content 內容層",
+        "level": 0
+      },
+      {
+        "text": "catalog.js → course.js → unit + .md\n純資料，不含 UI 邏輯，不碰 window/document",
+        "level": 0
+      },
+      {
+        "text": "▲",
+        "level": 0
+      },
+      {
+        "text": "Engine 引擎層",
+        "level": 0
+      },
+      {
+        "text": "sqlEngine · grader · errorTranslator · progressStore\n純函式 — 瀏覽器與 CI 共用同一份程式",
+        "level": 0
+      },
+      {
+        "text": "▲",
+        "level": 0
+      },
+      {
+        "text": "UI 畫面層",
+        "level": 0
+      },
+      {
+        "text": "Shell · 各頁 view · 可重用元件\n唯一碰 DOM 的層",
+        "level": 0
+      },
+      {
+        "text": "依賴方向：UI → Engine → Content。反向禁止。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "12",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "WASM SQLite：零後端",
+        "level": 0
+      },
+      {
+        "text": "▸  SQLite 透過 sql.js 編譯為 WebAssembly — 完全在瀏覽器裡執行",
+        "level": 0
+      },
+      {
+        "text": "▸  DB 快照（約 1.4 MB）建一次；每次批改開全新副本 → DELETE 安全",
+        "level": 0
+      },
+      {
+        "text": "▸  零伺服器成本、零註冊、零安裝；進度存在 localStorage",
+        "level": 0
+      },
+      {
+        "text": "🔧 無後端 = 零維運成本、零隱私責任、不綁平台",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "13",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "資料流",
+        "level": 0
+      },
+      {
+        "text": "catalog.js",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "course.js",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "unit + .md",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "grader\n（純函式）",
+        "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "結果\n回饋",
+        "level": 0
+      },
+      {
+        "text": "grader.js 是純函式 — 瀏覽器與 CI 驗證跑同一份程式",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "14",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "CI 設計",
+        "level": 0
+      },
+      {
+        "text": "▸  GitHub Actions 在每次 commit 執行：204 個範例全部可執行",
+        "level": 0
+      },
+      {
+        "text": "▸  每道題的標準答案自己批改會通過；常見錯誤寫法真的被判錯",
+        "level": 0
+      },
+      {
+        "text": "▸  最後一項驗證 validator 本身 — 如果典型錯答也能通過，這題根本沒在考東西",
+        "level": 0
+      },
+      {
+        "text": "✅ 把課程內容當程式碼做 CI — 自動品質關卡",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "15",
+    "bullets": [
+      {
+        "text": "方案與設計",
+        "level": 0
+      },
+      {
+        "text": "實戰題設計",
+        "level": 0
+      },
+      {
+        "text": "DA 實戰題  落地頁 A/B — 合成資料含重複列、缺失值、JOIN 膨脹陷阱",
+        "level": 0
+      },
+      {
+        "text": "DS 實戰題  時間切分（非隨機），含洩漏特徵，測試集只能評估一次",
+        "level": 0
+      },
+      {
+        "text": "Statistics 實戰題  對合成問卷資料進行假說檢定",
+        "level": 0
+      },
+      {
+        "text": "陷阱是刻意設計的 — 學員必須發現資料品質問題，不只是寫 SQL",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "16",
+    "bullets": [
+      {
+        "text": "執行與風險",
+        "level": 0
+      },
+      {
+        "text": "安全邊界",
+        "level": 0
+      },
+      {
+        "text": "▸  公開 repo = 公開答案 — 刻意的開放設計，作為作品集",
+        "level": 0
+      },
+      {
+        "text": "▸  不適合付費閉門內容；適合免費自學",
+        "level": 0
+      },
+      {
+        "text": "▸  不收集使用者資料 → 無隱私責任（結構性，非政策性）",
+        "level": 0
+      },
+      {
+        "text": "🔒 刻意開放 — 邊界有文件記載，非隱蔽",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "17",
+    "bullets": [
+      {
+        "text": "執行與風險",
+        "level": 0
+      },
+      {
+        "text": "部署",
+        "level": 0
+      },
+      {
+        "text": "▸  部署至 Cloudflare Workers — 靜態資源全球分發",
+        "level": 0
+      },
+      {
+        "text": "▸  每次部署前 dist/ 必須完整重建（不做增量複製）",
+        "level": 0
+      },
+      {
+        "text": "▸  防止新舊混版的產出物破壞批改行為",
+        "level": 0
+      },
+      {
+        "text": "🚀 schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "18",
+    "bullets": [
+      {
+        "text": "執行與風險",
+        "level": 0
+      },
+      {
+        "text": "已知 Bug — DS 實戰題打包問題",
+        "level": 0
+      },
+      {
+        "text": "Symptom:",
+        "level": 0
+      },
+      {
+        "text": "子代理回報全部測試通過。實際 zip 裡沒有資料檔。",
+        "level": 0
+      },
+      {
+        "text": "Cause:",
+        "level": 0
+      },
+      {
+        "text": "Glob 掃描在資料檔產生之前執行 → 空匹配，靜默成功",
+        "level": 0
+      },
+      {
+        "text": "Fix:",
+        "level": 0
+      },
+      {
+        "text": "明確列出檔案清單 + 缺少檔案時報錯 — 不允許靜默成功",
+        "level": 0
+      },
+      {
+        "text": "Lesson:",
+        "level": 0
+      },
+      {
+        "text": "「測試全過」≠ 產出物正確。驗證結果，不只驗證流程。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "19",
+    "bullets": [
+      {
+        "text": "執行與風險",
+        "level": 0
+      },
+      {
+        "text": "已知 Bug — 測試設計缺陷",
+        "level": 0
+      },
+      {
+        "text": "Symptom:",
+        "level": 0
+      },
+      {
+        "text": "兩個測試案例沒有在測它們聲稱要測的東西。",
+        "level": 0
+      },
+      {
+        "text": "Cause:",
+        "level": 0
+      },
+      {
+        "text": "邊界條件在 validator 執行前就被自動排除 → 測試永遠通過",
+        "level": 0
+      },
+      {
+        "text": "Fix:",
+        "level": 0
+      },
+      {
+        "text": "重新設計測試，讓邊界條件存在時真的會失敗",
+        "level": 0
+      },
+      {
+        "text": "Lesson:",
+        "level": 0
+      },
+      {
+        "text": "從未失敗的測試什麼都證明不了。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "20",
+    "bullets": [
+      {
+        "text": "執行與風險",
+        "level": 0
+      },
+      {
+        "text": "改變了什麼：測試設計哲學",
+        "level": 0
+      },
+      {
+        "text": "一個測試至少要失敗過一次，才算是有效的。",
+        "level": 0
+      },
+      {
+        "text": "▸  如果一個測試從未變紅，你不知道它在守護什麼",
+        "level": 0
+      },
+      {
+        "text": "▸  應用在 CI：常見錯誤案例必須拒絕錯誤答案 — 不只是接受正確答案",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "21",
+    "bullets": [
+      {
+        "text": "成果",
+        "level": 0
+      },
+      {
+        "text": "北極星指標",
+        "level": 0
+      },
+      {
+        "text": "WLCL",
+        "level": 0
+      },
+      {
+        "text": "Weekly Learners Completing a Lesson（每週完成一課的學習者數）",
+        "level": 0
+      },
+      {
+        "text": "目前無法量測 — 無後端、無分析",
+        "level": 0
+      },
+      {
+        "text": "結構性原因：零後端架構無法收集使用數據。這是已知、已接受的取捨。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "22",
+    "bullets": [
+      {
+        "text": "成果",
+        "level": 0
+      },
+      {
+        "text": "成果數字",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "門課程",
+        "level": 0
+      },
+      {
+        "text": "332",
+        "level": 0
+      },
+      {
+        "text": "道題目",
+        "level": 0
+      },
+      {
+        "text": "204",
+        "level": 0
+      },
+      {
+        "text": "範例\n納入 CI",
+        "level": 0
+      },
+      {
+        "text": "3",
+        "level": 0
+      },
+      {
+        "text": "個實戰題\n已上線",
+        "level": 0
+      },
+      {
+        "text": "每次 commit 跑 CI · 7 層錯誤回饋 · 零後端",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "23",
+    "bullets": [
+      {
+        "text": "成果",
+        "level": 0
+      },
+      {
+        "text": "商業價值",
+        "level": 0
+      },
+      {
+        "text": "▸  展示 0→1 產品 Ownership：問題定義 → 架構 → 內容 → CI → 部署，一人跑完",
+        "level": 0
+      },
+      {
+        "text": "▸  內容設計能力：332 道題由具評量設計背景（助教＋老師）的人出題",
+        "level": 0
+      },
+      {
+        "text": "▸  批改系統設計：驗收標準以產品決策定義，而非技術選型",
+        "level": 0
+      },
+      {
+        "text": "作品集訊號：個人端對端產品 Ownership",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "24",
+    "bullets": [
+      {
+        "text": "成果",
+        "level": 0
+      },
+      {
+        "text": "誠信邊界",
+        "level": 0
+      },
+      {
+        "text": "What we can claim:",
+        "level": 0
+      },
+      {
+        "text": "✅  18 門課、332 題、204 範例 — CI 驗證",
+        "level": 0
+      },
+      {
+        "text": "✅  批改邏輯：比結果集，7 層回饋",
+        "level": 0
+      },
+      {
+        "text": "✅  已部署上線：schooling.jason0308p.workers.dev",
+        "level": 0
+      },
+      {
+        "text": "What we cannot claim:",
+        "level": 0
+      },
+      {
+        "text": "❌  無使用者數、無完課率、無留存（無後端）",
+        "level": 0
+      },
+      {
+        "text": "❌  無學習成效數據、無 A/B 測試、無用戶訪談",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "25",
+    "bullets": [
+      {
+        "text": "PM 能力",
+        "level": 0
+      },
+      {
+        "text": "PM 能力：定義「對」",
+        "level": 0
+      },
+      {
+        "text": "比結果集 = 定義驗收標準",
+        "level": 0
+      },
+      {
+        "text": "▸  不是「如何實作批改」— 而是「什麼算通過」",
+        "level": 0
+      },
+      {
+        "text": "▸  同等能力：撰寫驗收標準、定義成功指標、設定完成條件",
+        "level": 0
+      },
+      {
+        "text": "「批改器」是規格書，不是函式。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "26",
+    "bullets": [
+      {
+        "text": "PM 能力",
+        "level": 0
+      },
+      {
+        "text": "PM 能力：測試有效性",
+        "level": 0
+      },
+      {
+        "text": "從未失敗的測試什麼都證明不了",
+        "level": 0
+      },
+      {
+        "text": "▸  應用在 CI：常見錯誤答案必須被拒絕，不只接受正確答案",
+        "level": 0
+      },
+      {
+        "text": "▸  應用在產品：如果你的指標只會上升，你可能根本沒在量測任何東西",
+        "level": 0
+      },
+      {
+        "text": "同理：只會上升的 KPI 可能根本不是 KPI。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "27",
+    "bullets": [
+      {
+        "text": "PM 能力",
+        "level": 0
+      },
+      {
+        "text": "跨職能對應",
+        "level": 0
+      },
+      {
+        "text": "▸  內容設計 ≈ PRD + 使用者故事撰寫",
+        "level": 0
+      },
+      {
+        "text": "▸  批改系統 ≈ 驗收標準 + QA 定義",
+        "level": 0
+      },
+      {
+        "text": "▸  CI 流水線 ≈ 發布關卡 + 回歸測試 Ownership",
+        "level": 0
+      },
+      {
+        "text": "一個人。全部角色。同樣的產品判斷。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "28",
+    "bullets": [
+      {
+        "text": "PM 能力",
+        "level": 0
+      },
+      {
+        "text": "Top 5 面試 Q&A",
+        "level": 0
+      },
+      {
+        "text": "Q: 有多少使用者？  零可量測數字 — 刻意無後端的設計。我能談架構決策，不能談使用者指標。",
+        "level": 0
+      },
+      {
+        "text": "Q: 為什麼不做後端？  零維運成本、無隱私責任、不綁平台。代價：不能跨裝置同步、無分析。",
+        "level": 0
+      },
+      {
+        "text": "Q: 為何比結果集而非比字串？  同一個正確查詢有 10+ 種合法寫法。比字串必然誤殺。信任一旦破壞不可復原。",
+        "level": 0
+      },
+      {
+        "text": "Q: 公開答案不是問題嗎？  刻意開放。作品集設計。不適合付費閉門內容 — 邊界有文件記載。",
+        "level": 0
+      },
+      {
+        "text": "Q: 最大的遺憾？  內容規模走在使用者驗證前面。18 門課做完了，卻沒有一個真實使用者完課。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "29",
+    "bullets": [
+      {
+        "text": "附錄",
+        "level": 0
+      },
+      {
+        "text": "截圖",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot]",
+        "level": 0
+      },
+      {
+        "text": "課程列表畫面",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot]",
+        "level": 0
+      },
+      {
+        "text": "SQL 練習題 + 7 層錯誤回饋",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot]",
+        "level": 0
+      },
+      {
+        "text": "CI 驗證輸出（全綠）",
+        "level": 0
+      },
+      {
+        "text": "schooling.jason0308p.workers.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "30",
+    "bullets": [
+      {
+        "text": "附錄",
+        "level": 0
+      },
+      {
+        "text": "課程清單 — 全部 18 門",
+        "level": 0
+      },
+      {
+        "text": "01. SQL 基礎  [SQL]",
+        "level": 0
+      },
+      {
+        "text": "02. PM 用 SQL  [SQL / PM]",
+        "level": 0
+      },
+      {
+        "text": "03. SQL 面試題  [SQL]",
+        "level": 0
+      },
+      {
+        "text": "04. Excel 轉 SQL  [SQL]",
+        "level": 0
+      },
+      {
+        "text": "05. BigQuery + GA4  [分析]",
+        "level": 0
+      },
+      {
+        "text": "06. 成長分析  [分析]",
+        "level": 0
+      },
+      {
+        "text": "07. Looker Studio  [分析]",
+        "level": 0
+      },
+      {
+        "text": "08. PRD 撰寫  [PM]",
+        "level": 0
+      },
+      {
+        "text": "09. AI 工作術  [AI / PM]",
+        "level": 0
+      },
+      {
+        "text": "10. Prompt Engineering  [AI]",
+        "level": 0
+      },
+      {
+        "text": "11. DA 實戰題  [DA / 實戰]",
+        "level": 0
+      },
+      {
+        "text": "12. DS 實戰題  [DS / 實戰]",
+        "level": 0
+      },
+      {
+        "text": "13. 統計實戰題  [統計 / 實戰]",
+        "level": 0
+      },
+      {
+        "text": "14. GA4 深度  [分析]",
+        "level": 0
+      },
+      {
+        "text": "15. Python 數據分析  [Python]",
+        "level": 0
+      },
+      {
+        "text": "16. 資料結構與演算法  [CS]",
+        "level": 0
+      },
+      {
+        "text": "17. 產品分析  [PM / 分析]",
+        "level": 0
+      },
+      {
+        "text": "18. SQL 進階模式  [SQL]",
+        "level": 0
+      }
+    ]
+  }
+]

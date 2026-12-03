@@ -1,0 +1,463 @@
+[
+  {
+    "title": "Portfolio Demo",
+    "bullets": [
+      {
+        "text": "Interactive PM work showcase — built, deployed, and secured.",
+        "level": 0
+      },
+      {
+        "text": "Frontend  ·  Security  ·  Portfolio  ·  Demo",
+        "level": 0
+      },
+      {
+        "text": "https://portfolio-demo-3pp.pages.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Table of Contents",
+    "bullets": [
+      {
+        "text": "Section 1 — Overview (Slides 1–3)",
+        "level": 0
+      },
+      {
+        "text": "Section 2 — Problem (Slides 4–8)",
+        "level": 0
+      },
+      {
+        "text": "Section 3 — Approach & Design (Slides 9–15)",
+        "level": 0
+      },
+      {
+        "text": "Section 4 — Execution & Risk (Slides 16–20)",
+        "level": 0
+      },
+      {
+        "text": "Section 5 — Results (Slides 21–24)",
+        "level": 0
+      },
+      {
+        "text": "Section 6 — PM Skills (Slides 25–28)",
+        "level": 0
+      },
+      {
+        "text": "Section 7 — Appendix (Slides 29–30)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "At a Glance",
+    "bullets": [
+      {
+        "text": "2 Homepages: tech narrative (index.html) + PM narrative (index-pm.html)",
+        "level": 0
+      },
+      {
+        "text": "6 Interactive Demos: LINE AI, GA4+GSC+GTM, E-commerce SEO/GEO, Taiwan Stock, Schooling, Portfolio itself",
+        "level": 0
+      },
+      {
+        "text": "8 Documented Bugs  ·  Whitelist Deploy  ·  Live at portfolio-demo-3pp.pages.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Context",
+    "bullets": [
+      {
+        "text": "PM portfolios are typically static PDFs — no live evidence of product thinking",
+        "level": 0
+      },
+      {
+        "text": "Interactive demos require deployable code, infrastructure, and runtime maintenance",
+        "level": 0
+      },
+      {
+        "text": "The gap: build a portfolio that proves PM ownership without just listing tool names",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "The Problem",
+    "bullets": [
+      {
+        "text": "Deploying carelessly exposes private files — resume drafts, old previews, internal docs",
+        "level": 0
+      },
+      {
+        "text": "No homepage link ≠ no access; direct URL paths bypass all navigation guards",
+        "level": 0
+      },
+      {
+        "text": "Security and visibility must be designed together, not bolted on after launch",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Stakeholders",
+    "bullets": [
+      {
+        "text": "PM (Jason): needs to show real work depth without a Zoom call",
+        "level": 0
+      },
+      {
+        "text": "Recruiter: needs to evaluate quickly — 2 minutes, no sign-in, no install",
+        "level": 0
+      },
+      {
+        "text": "Interviewer: needs depth — architecture decisions, bugs, honest limitations",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Discovery: The Exposure Risk",
+    "bullets": [
+      {
+        "text": "Original deploy: wrangler pages deploy . (entire working directory)",
+        "level": 0
+      },
+      {
+        "text": "Result: resume drafts and old previews accessible via direct URL — no homepage link needed",
+        "level": 0
+      },
+      {
+        "text": "Identified post-launch through manual path testing; prompted a full deploy redesign",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Problem Frame",
+    "bullets": [
+      {
+        "text": "How to show real PM work depth…",
+        "level": 0
+      },
+      {
+        "text": "…without exposing private artifacts to anyone with a URL",
+        "level": 0
+      },
+      {
+        "text": "→ Solution space: controlled public surface + verified whitelist deploy",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Options Considered",
+    "bullets": []
+  },
+  {
+    "title": "Decision: Interactive Demos + Whitelist Deploy",
+    "bullets": [
+      {
+        "text": "Show work depth via live demos — not screenshots, not PDFs",
+        "level": 0
+      },
+      {
+        "text": "Control public surface via tools/build-public.py — only whitelisted paths ship",
+        "level": 0
+      },
+      {
+        "text": "Document every bug and limitation — honesty is a PM signal, not a weakness",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Architecture",
+    "bullets": [
+      {
+        "text": "2 Homepages: index.html (tech narrative) · index-pm.html (PM narrative) — same 6 project cards",
+        "level": 0
+      },
+      {
+        "text": "Case study reader: case-study.html?doc=<id> — whitelist, Markdown subset, XSS-safe (HTML escaped then formatted)",
+        "level": 0
+      },
+      {
+        "text": "6 Demo folders, each self-contained — no shared state, independent deploy unit",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Security Design",
+    "bullets": [
+      {
+        "text": "tools/build-public.py: explicit whitelist — only listed paths copied to dist/",
+        "level": 0
+      },
+      {
+        "text": "404.html: custom error page prevents SPA fallback from serving excluded paths",
+        "level": 0
+      },
+      {
+        "text": "Post-deploy verification: curl each excluded path → 404, included path → 200",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Demo Design Principle",
+    "bullets": [
+      {
+        "text": "Interaction result is the hero: live output, real data, working UI — in the first viewport",
+        "level": 0
+      },
+      {
+        "text": "Process diagrams are secondary: lower visual weight, collapsed by default where possible",
+        "level": 0
+      },
+      {
+        "text": "One PM signal per demo: what decision was made, why, and how it was verified",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "⚠ SECURITY BUG — Deployment Exposure",
+    "bullets": [
+      {
+        "text": "Root cause: wrangler pages deploy . deploys the ENTIRE working directory — all files are accessible by URL",
+        "level": 0
+      },
+      {
+        "text": "Fix: tools/build-public.py whitelist (copy only listed paths) + 404.html SPA fallback prevention",
+        "level": 0
+      },
+      {
+        "text": "Residual risk: GitHub public history + old Cloudflare URLs remain — cannot be purged retroactively",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Known Security Gaps",
+    "bullets": [
+      {
+        "text": "No CSP (Content Security Policy) — XSS risk if user input is ever added to Markdown renderer",
+        "level": 0
+      },
+      {
+        "text": "No X-Frame-Options / X-Content-Type-Options headers — clickjacking and MIME-sniffing risks",
+        "level": 0
+      },
+      {
+        "text": "Markdown renderer: safe for static content only — HTML is escaped before formatting, but no sanitization library",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "8 Bugs Documented",
+    "bullets": []
+  },
+  {
+    "title": "Bug Deep Dive 1: CSS Override Order",
+    "bullets": [
+      {
+        "text": "Root cause: same CSS class declared twice in stylesheet — second declaration silently overwrote the first",
+        "level": 0
+      },
+      {
+        "text": "Symptom: style appeared correct in isolation but broke in combination with another component",
+        "level": 0
+      },
+      {
+        "text": "Fix: delete the stale first rule; lesson: CSS cascade order is execution order, not authoring order",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Bug Deep Dive 2: Button Removal Broke Lock",
+    "bullets": [
+      {
+        "text": "Root cause: btn.disabled was used as the lock flag — removing the button destroyed the lock state",
+        "level": 0
+      },
+      {
+        "text": "Symptom: concurrent requests could fire after button was removed from DOM during refactor",
+        "level": 0
+      },
+      {
+        "text": "Fix: independent boolean flowBusy — UI state and business state must never share the same variable",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Deployment Verification Protocol",
+    "bullets": [
+      {
+        "text": "After every deploy: curl each excluded path → expect 404, not 200 or redirect",
+        "level": 0
+      },
+      {
+        "text": "curl each included path → expect 200 with correct content-type",
+        "level": 0
+      },
+      {
+        "text": "Spot-check: load case-study.html?doc= with invalid ID → verify no path traversal, correct error page",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "What Changed",
+    "bullets": []
+  },
+  {
+    "title": "North Star",
+    "bullets": [
+      {
+        "text": "A recruiter or interviewer can evaluate PM work without asking for a Zoom call",
+        "level": 0
+      },
+      {
+        "text": "Target: 2 minutes to form a signal on PM ownership, frontend comfort, security awareness",
+        "level": 0
+      },
+      {
+        "text": "Success measure: interviewer has specific questions about documented decisions, not generic ones",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Results",
+    "bullets": [
+      {
+        "text": "2 Homepages live (tech + PM narrative) — same 6 project cards, different story arcs",
+        "level": 0
+      },
+      {
+        "text": "6 Demos deployed with whitelist build — no private file exposed in current deploy",
+        "level": 0
+      },
+      {
+        "text": "8 Bugs documented with root cause, fix, and lesson — zero hidden under 'misc fixes'",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Business Impact",
+    "bullets": [
+      {
+        "text": "Demonstrates frontend PM ownership: built, deployed, secured, documented",
+        "level": 0
+      },
+      {
+        "text": "Security awareness: found and fixed a real exposure risk, documented residual gaps",
+        "level": 0
+      },
+      {
+        "text": "Documentation discipline: 8 bugs with root cause — shows how this PM handles failure, not just success",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Honest Boundaries",
+    "bullets": [
+      {
+        "text": "This is a demo/portfolio site — not a product with real users or production SLA",
+        "level": 0
+      },
+      {
+        "text": "Shopify, LINE, GA4 demos use synthetic or redacted data — no real customer PII",
+        "level": 0
+      },
+      {
+        "text": "GitHub public history cannot be purged — old file versions remain in commit history",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM Skill: Security Boundary",
+    "bullets": [
+      {
+        "text": "Deploy method matters as much as content — the attack surface is the deploy surface",
+        "level": 0
+      },
+      {
+        "text": "Security is a build-time decision, not a runtime patch — whitelist before deploy, not after",
+        "level": 0
+      },
+      {
+        "text": "Residual risk must be named, not hidden — GitHub history and old CDN URLs are permanent",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM Skill: Documentation Discipline",
+    "bullets": [
+      {
+        "text": "8 real bugs documented — with root cause, not just 'fixed a bug'",
+        "level": 0
+      },
+      {
+        "text": "Every lesson is generalized: 'State and UI must never share the same variable' — not 'fixed btn.disabled'",
+        "level": 0
+      },
+      {
+        "text": "UIUX_WORKLOG.md: living record — decisions, bugs, security notes, deploy history",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Cross-Functional Signal",
+    "bullets": [
+      {
+        "text": "Self-contained project: strategy → design → build → deploy → security → documentation",
+        "level": 0
+      },
+      {
+        "text": "Equivalent skills shown: stakeholder framing, options analysis, risk management, verification",
+        "level": 0
+      },
+      {
+        "text": "No team = higher standard for documentation: every decision must be traceable without a meeting record",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Top 5 Interview Q&A",
+    "bullets": []
+  },
+  {
+    "title": "Screenshots",
+    "bullets": [
+      {
+        "text": "Live site: https://portfolio-demo-3pp.pages.dev",
+        "level": 0
+      },
+      {
+        "text": "Tech homepage (index.html) · PM homepage (index-pm.html) · Case study reader",
+        "level": 0
+      },
+      {
+        "text": "[ Screenshots available live — visit URL above or see attached images ]",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "File Whitelist & Excluded Paths",
+    "bullets": []
+  }
+]

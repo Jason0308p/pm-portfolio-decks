@@ -1,0 +1,860 @@
+[
+  {
+    "title": "Taiwan Stock Sentiment System",
+    "bullets": [
+      {
+        "text": "9 sources · rule-filter + LLM · daily HTML report · 6 months continuous",
+        "level": 0
+      },
+      {
+        "text": "AI  ·  Pipeline  ·  Data  ·  Personal Project",
+        "level": 0
+      },
+      {
+        "text": "Jason · 2026",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Table of Contents",
+    "bullets": [
+      {
+        "text": "1  Overview ·················· Slide 1–3",
+        "level": 0
+      },
+      {
+        "text": "2  Problem & Context ········· Slide 4–8",
+        "level": 0
+      },
+      {
+        "text": "3  Approach & Design ········· Slide 9–15",
+        "level": 0
+      },
+      {
+        "text": "4  Execution & Risk ·········· Slide 16–20",
+        "level": 0
+      },
+      {
+        "text": "5  Results ··················· Slide 21–24",
+        "level": 0
+      },
+      {
+        "text": "6  PM Skills ················· Slide 25–28",
+        "level": 0
+      },
+      {
+        "text": "7  Appendix ·················· Slide 29–30",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Project at a Glance",
+    "bullets": [
+      {
+        "text": "185",
+        "level": 0
+      },
+      {
+        "text": "Daily Reports",
+        "level": 0
+      },
+      {
+        "text": "69,712",
+        "level": 0
+      },
+      {
+        "text": "Posts Processed",
+        "level": 0
+      },
+      {
+        "text": "70,831",
+        "level": 0
+      },
+      {
+        "text": "Sentiment Scores",
+        "level": 0
+      },
+      {
+        "text": "9",
+        "level": 0
+      },
+      {
+        "text": "Data Sources",
+        "level": 0
+      },
+      {
+        "text": "61",
+        "level": 0
+      },
+      {
+        "text": "Stocks / 26 Sectors",
+        "level": 0
+      },
+      {
+        "text": "6 Mo",
+        "level": 0
+      },
+      {
+        "text": "Continuous Run",
+        "level": 0
+      },
+      {
+        "text": "Running since 2026-05-21  ·  13 D1 tables synced  ·  Email OTP + HMAC-signed sessions",
+        "level": 0
+      },
+      {
+        "text": "Hypothesis tested: estimated 60-80% rule-layer savings → actual 17% → pivoted cost lever to per-call overhead (-80%)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "§2  Problem & Context",
+    "bullets": [
+      {
+        "text": "Taiwan Retail Investor Culture",
+        "level": 0
+      },
+      {
+        "text": "Taiwan has 11M+ retail brokerage accounts — one of the highest penetration rates in Asia.",
+        "level": 0
+      },
+      {
+        "text": "Financial discussion is fragmented: PTT stock boards, LINE groups, YouTube財經 channels, news sites.",
+        "level": 0
+      },
+      {
+        "text": "Noise is structural: irony, memes, sector slang, and context-dependent tone dominate the signal.",
+        "level": 0
+      },
+      {
+        "text": "⚠  Chinese financial irony: '這價位也敢追' (you dare chase at this price?) — keywords show neutral, context is bearish.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "The Problem",
+    "bullets": [
+      {
+        "text": "No structured daily signal from 9 unstructured sources",
+        "level": 0
+      },
+      {
+        "text": "• Manual reading of 9 sources = 2+ hours per day, still no clear directional answer",
+        "level": 0
+      },
+      {
+        "text": "• Goal: directional sentiment change per stock/sector across 5 time windows — not an exact score",
+        "level": 0
+      },
+      {
+        "text": "• Personal project → cost is a real hard constraint, not a PowerPoint word",
+        "level": 0
+      },
+      {
+        "text": "Decision frame:  Can tolerate imprecise per-post scoring  ·  Cannot tolerate data gaps  ·  Cannot tolerate runaway cost",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Stakeholder Map",
+    "bullets": [
+      {
+        "text": "Solo PM-Engineer — Personal Project, No Commercial Users",
+        "level": 0
+      },
+      {
+        "text": "• One person: define the problem, choose sources, design architecture, write code, ship, operate",
+        "level": 0
+      },
+      {
+        "text": "• No budget, no PM stakeholder approval, no QA team — 'cost' is cash out of pocket, every day",
+        "level": 0
+      },
+      {
+        "text": "• This shapes every trade-off: a commercial team might add annotators; I chose to define away the accuracy requirement",
+        "level": 0
+      },
+      {
+        "text": "PM skill demonstrated: defining the smallest solvable problem given real resource constraints",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Discovery",
+    "bullets": [
+      {
+        "text": "What sources exist, why each is noisy, what a good digest looks like",
+        "level": 0
+      },
+      {
+        "text": "Sources audited: PTT (bbs), LINE group summaries, YouTube財經 channels (audio), Cnyes news, structured broker REST APIs, community forums",
+        "level": 0
+      },
+      {
+        "text": "Noise pattern per source:",
+        "level": 0
+      },
+      {
+        "text": "PTT / forums: heavy irony, memes, context-dependent polarity",
+        "level": 0
+      },
+      {
+        "text": "YouTube: no subtitles on live replays, quota risk, needs ASR fallback (faster-whisper)",
+        "level": 0
+      },
+      {
+        "text": "News APIs: structured but delayed; Cloudflare WAF on some endpoints",
+        "level": 0
+      },
+      {
+        "text": "Good digest definition: 5 time windows (today / 3d / 7d / 30d / 60d), per-stock + per-sector, trend direction, not absolute score",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Problem Frame",
+    "bullets": [
+      {
+        "text": "9 raw feeds  →  one actionable daily HTML report",
+        "level": 0
+      },
+      {
+        "text": "• Collect: 9 connectors, failure-isolated, each source tagged with health status",
+        "level": 0
+      },
+      {
+        "text": "• Score: rule pre-filter → LLM batch re-score (Claude) for ambiguous posts",
+        "level": 0
+      },
+      {
+        "text": "• Report: pre-aggregated SQL → 5-window HTML report, Cloudflare Workers + D1",
+        "level": 0
+      },
+      {
+        "text": "Key design constraint: 'one missing source today' is acceptable; 'no report today' is not.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "§3  Approach & Design",
+    "bullets": [
+      {
+        "text": "Options Considered",
+        "level": 0
+      },
+      {
+        "text": "Option A — Single LLM call per post: simple, accurate, expensive at scale (rejected: cost too high daily)",
+        "level": 0
+      },
+      {
+        "text": "Option B — Rule-filter then LLM: cheap first pass, model only for ambiguous posts (selected)",
+        "level": 0
+      },
+      {
+        "text": "Option C — Multi-tier with embeddings: more accurate, much more complex, overkill for directional signal",
+        "level": 0
+      },
+      {
+        "text": "Decision driver: cost must be manageable for a solo personal project running every day indefinitely.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Decision: Rule-First Because Cost Matters",
+    "bullets": [
+      {
+        "text": "Dictionary prescorer → Claude batch re-score",
+        "level": 0
+      },
+      {
+        "text": "• Strong sentiment signals (clear positive/negative keywords): rule layer decides directly",
+        "level": 0
+      },
+      {
+        "text": "• Ambiguous / context-dependent posts: sent to Claude in batch (cost amortized over batch size)",
+        "level": 0
+      },
+      {
+        "text": "• Claude selected for Chinese-language contextual understanding — outperforms keyword matching on irony and metaphor",
+        "level": 0
+      },
+      {
+        "text": "Design intent: rule layer handles the cheap cases, model handles what it's actually good at.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "⚠  HYPOTHESIS FAILURE  —  The Most Important Slide",
+    "bullets": [
+      {
+        "text": "Estimated: rule layer skips 60–80% of posts (saves 60–80% LLM cost)",
+        "level": 0
+      },
+      {
+        "text": "Actual result: rule layer skipped only  17%",
+        "level": 0
+      },
+      {
+        "text": "Root cause: Chinese financial discussion relies on context, irony, and metaphor — not keywords.",
+        "level": 0
+      },
+      {
+        "text": "'這價位也敢追'  =  bearish sarcasm. No keyword flags it.",
+        "level": 0
+      },
+      {
+        "text": "Pivot: I did NOT tune the dictionary harder (diminishing returns on a structurally limited approach).",
+        "level": 0
+      },
+      {
+        "text": "New lever: per-call fixed overhead.  33K → 6K tokens per call  =  –80%  (beats the original 60-80% goal).",
+        "level": 0
+      },
+      {
+        "text": "⚑  I stopped using '60–80% savings' anywhere because it was an unmet estimate.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Architecture",
+    "bullets": [
+      {
+        "text": "9 Connectors  →  Rule Router  →  LLM Scoring  →  HTML Report  →  Cloudflare",
+        "level": 0
+      },
+      {
+        "text": "[Collect]  9 connectors: PTT, LINE, YouTube, Cnyes, broker APIs … each failure-isolated with health tag",
+        "level": 0
+      },
+      {
+        "text": "[Score]    Rule prescorer  →  Claude batch API  →  SQLite / D1 (13 tables)",
+        "level": 0
+      },
+      {
+        "text": "[Report]   Pre-aggregated SQL → 5-window HTML → Cloudflare Workers / D1 / KV",
+        "level": 0
+      },
+      {
+        "text": "[Auth]     Email OTP + HMAC-signed sessions (whitelist-only access)",
+        "level": 0
+      },
+      {
+        "text": "[Sched]    APScheduler — 5 intervals per day: today / 3d / 7d / 30d / 60d",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Data Flow & Failure Isolation",
+    "bullets": [
+      {
+        "text": "Each source feeds independently; a failed source is tagged, skipped, and never blocks the daily report",
+        "level": 0
+      },
+      {
+        "text": "• YouTube: subtitle API first → yt-dlp audio + faster-whisper ASR fallback",
+        "level": 0
+      },
+      {
+        "text": "• Cnyes news: REST API (analyzed public web client request flow, avoids HTML parsing)",
+        "level": 0
+      },
+      {
+        "text": "• PTT / forums: Playwright scraping, Cloudflare-blocked sources downgraded, not force-broken",
+        "level": 0
+      },
+      {
+        "text": "• All writes: upsert by post ID → no duplicate sentiment scores on scheduler reruns",
+        "level": 0
+      },
+      {
+        "text": "Philosophy: 'missing one source today' is acceptable; 'no report today' is a system failure.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Technical Decision 1 — YouTube Quota Bug",
+    "bullets": [
+      {
+        "text": "Symptom: 3–10 subtitle fetches fail per run",
+        "level": 0
+      },
+      {
+        "text": "Wrong hypothesis 1:  yt-dlp version incompatibility  →  updated → still failed",
+        "level": 0
+      },
+      {
+        "text": "Wrong hypothesis 2:  YouTube client-side blocking  →  tested 8 client configs → still failed",
+        "level": 0
+      },
+      {
+        "text": "Root cause found:  cache cleared on each run → already-fetched videos re-downloaded every day → hits quota ceiling daily",
+        "level": 0
+      },
+      {
+        "text": "Fix: persistent cache between runs. Quota usage dropped. 3–10 failures per run is now a known, bounded gap.",
+        "level": 0
+      },
+      {
+        "text": "PM lesson: document each dead-end before the next hypothesis. Prevents revisiting the same wrong path.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Technical Decision 2 — Cost Optimization",
+    "bullets": [
+      {
+        "text": "Reduced fixed per-call overhead:  33K → 6K tokens  (–80%)",
+        "level": 0
+      },
+      {
+        "text": "• Waste identified: each LLM call resent large fixed prompt + full context on every invocation",
+        "level": 0
+      },
+      {
+        "text": "• This fixed overhead was the real cost lever — not the number of posts sent to the model",
+        "level": 0
+      },
+      {
+        "text": "• Separately: report query pre-aggregated — 750 DB queries per report → 1 query, generation time seconds → 0.01s",
+        "level": 0
+      },
+      {
+        "text": "Important distinction: per-call overhead dropped 80%, not total token volume — be precise when asked.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "§4  Execution & Risk",
+    "bullets": [
+      {
+        "text": "Security Design",
+        "level": 0
+      },
+      {
+        "text": "• Access: Email OTP verification + HMAC-signed sessions — whitelist-only",
+        "level": 0
+      },
+      {
+        "text": "• Runtime: Cloudflare Workers + D1 + KV — no self-hosted server to maintain or secure",
+        "level": 0
+      },
+      {
+        "text": "• Auto-deploy: report and API updated on each pipeline run via Workers deploy action",
+        "level": 0
+      },
+      {
+        "text": "Design principle: capability-minimization over behavior-limiting. The serverless layer cannot do what it doesn't have access to.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Risk Register",
+    "bullets": [
+      {
+        "text": "Silent source failures are the top risk",
+        "level": 0
+      },
+      {
+        "text": "Risk 1 — Source silently fails: mitigated by health tags + failure isolation (each source independent)",
+        "level": 0
+      },
+      {
+        "text": "Risk 2 — YouTube quota: 3–10 subtitle failures per run, known and bounded, not fully fixed",
+        "level": 0
+      },
+      {
+        "text": "Risk 3 — Dedup gaps: post-ID upsert implemented but dedup coverage not measured",
+        "level": 0
+      },
+      {
+        "text": "Risk 4 — Cloudflare WAF blocks: some sources blocked, downgraded to lower priority, not force-bypassed",
+        "level": 0
+      },
+      {
+        "text": "Active monitoring: each daily run logs source health; gaps visible in report coverage.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Testing & Validation",
+    "bullets": [
+      {
+        "text": "Honest: only 6 manual labels — cannot claim any accuracy rate",
+        "level": 0
+      },
+      {
+        "text": "• Sentiment validation: 6 manually labeled samples — directionally checked, statistically meaningless",
+        "level": 0
+      },
+      {
+        "text": "• Why not label more: cost of annotating a representative sample vs. the design decision to target direction, not accuracy",
+        "level": 0
+      },
+      {
+        "text": "• Volume consistency: DB row counts matched report output each run",
+        "level": 0
+      },
+      {
+        "text": "If this were a commercial product: labeling 200–300 posts for direction agreement rate would be a launch prerequisite.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Failure Case — YouTube Quota (Full Timeline)",
+    "bullets": [
+      {
+        "text": "Symptom → Wrong H1 → Wrong H2 → Root Cause",
+        "level": 0
+      },
+      {
+        "text": "Symptom: 3–10 subtitle fetch failures per daily run, inconsistent pattern",
+        "level": 0
+      },
+      {
+        "text": "H1 (Wrong): yt-dlp version incompatibility — updated library — still failed",
+        "level": 0
+      },
+      {
+        "text": "H2 (Wrong): YouTube client-side blocking — tested 8 client configurations — still failed",
+        "level": 0
+      },
+      {
+        "text": "Root cause: cache directory wiped on each run → videos re-downloaded from scratch daily → daily quota hit",
+        "level": 0
+      },
+      {
+        "text": "Learning: document and close each dead-end before forming the next hypothesis. This prevents cycling.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "What Changed — Before & After",
+    "bullets": [
+      {
+        "text": "BEFORE:  Assumed 60–80% rule-layer skip rate  →  cost lever was 'make rules better'",
+        "level": 0
+      },
+      {
+        "text": "AFTER:  Real skip rate = 17%  →  cost lever shifted to per-call fixed overhead  →  33K → 6K tokens (–80%)",
+        "level": 0
+      },
+      {
+        "text": "The –80% per-call overhead reduction exceeds what the original 60–80% skip rate would have achieved.",
+        "level": 0
+      },
+      {
+        "text": "Changed behavior: I no longer write '60-80% savings' anywhere because it was an unmet estimate, not a result.",
+        "level": 0
+      },
+      {
+        "text": "PM discipline: measure the actual lever, not the designed-for lever.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "§5  Results",
+    "bullets": [
+      {
+        "text": "North Star + KPIs",
+        "level": 0
+      },
+      {
+        "text": "North Star: completeness of daily report — all 9 sources contributing each day",
+        "level": 0
+      },
+      {
+        "text": "KPI 1 — Cost per report: LLM + infra cost per daily run (Cloudflare Workers free tier)",
+        "level": 0
+      },
+      {
+        "text": "KPI 2 — Source coverage: how many of 9 connectors contributed posts each day",
+        "level": 0
+      },
+      {
+        "text": "Non-KPI (intentional): sentiment accuracy rate — not measured; system is positioned as directional tool",
+        "level": 0
+      },
+      {
+        "text": "If going commercial: accuracy benchmark on 200+ labeled posts would be the first launch gate.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Results (Verified Numbers)",
+    "bullets": [
+      {
+        "text": "185  daily reports  ·  6 months continuous  (since 2026-05-21)",
+        "level": 0
+      },
+      {
+        "text": "69,712  posts processed  ·  70,831  sentiment scores",
+        "level": 0
+      },
+      {
+        "text": "61  stocks tracked  ·  26  sectors",
+        "level": 0
+      },
+      {
+        "text": "9  active data sources  ·  13  D1 tables synced",
+        "level": 0
+      },
+      {
+        "text": "Per-call overhead –80% (33K→6K tokens)  ·  Report generation ~0.01s (pre-aggregated)",
+        "level": 0
+      },
+      {
+        "text": "All numbers verified from DB (sentiment.db). No estimated or marketing figures.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Business Impact",
+    "bullets": [
+      {
+        "text": "Personal research tool — NOT investment advice",
+        "level": 0
+      },
+      {
+        "text": "• Information noise reduction: replaces 2+ hours/day of manual source scanning with one structured daily digest",
+        "level": 0
+      },
+      {
+        "text": "• Trend awareness: 5-window view makes sentiment trajectory visible over days/weeks — helps me know what questions to ask",
+        "level": 0
+      },
+      {
+        "text": "• Demonstrated PM skill: cost governance under real constraints, hypothesis testing, data-driven pivots",
+        "level": 0
+      },
+      {
+        "text": "⚠  This system does not produce trading signals. It surfaces discussion direction — input to research, not to orders.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Honest Boundaries",
+    "bullets": [
+      {
+        "text": "What I will not claim",
+        "level": 0
+      },
+      {
+        "text": "• No accuracy rate: only 6 manually labeled samples — statistically meaningless. Would need 200+ to claim direction agreement.",
+        "level": 0
+      },
+      {
+        "text": "• No commercial deployment: personal tool only, whitelist access, no external users",
+        "level": 0
+      },
+      {
+        "text": "• YouTube still has 3–10 subtitle failures per run: known gap, not fully resolved",
+        "level": 0
+      },
+      {
+        "text": "• Dedup coverage not measured: post-ID upsert implemented, but no audit of cross-source duplicate rate",
+        "level": 0
+      },
+      {
+        "text": "Data governance discipline: I stopped using '60-80% savings' — it was an unmet estimate.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "§6  PM Skills",
+    "bullets": [
+      {
+        "text": "PM Skill: Hypothesis-Driven Debugging",
+        "level": 0
+      },
+      {
+        "text": "• Two wrong hypotheses before finding the YouTube quota root cause — documented each pivot",
+        "level": 0
+      },
+      {
+        "text": "• Rule-layer assumption failed at 17% (vs. 60-80%) — did not retrofit data to fit the design; pivoted the cost lever",
+        "level": 0
+      },
+      {
+        "text": "• Documentation of dead-ends prevents revisiting the same wrong path in future debugging sessions",
+        "level": 0
+      },
+      {
+        "text": "Pattern across projects: I use rules first to cheaply test, not to believe them. When rules fail, I find the structural reason.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM Skill: Cost Governance",
+    "bullets": [
+      {
+        "text": "Measured actual vs. estimated, found the real lever, pivoted",
+        "level": 0
+      },
+      {
+        "text": "• Estimated lever: rule-layer skip rate (60-80%) → Actual: 17% → not cost-effective to tune dictionary",
+        "level": 0
+      },
+      {
+        "text": "• Real lever found: per-call fixed overhead (prompt + context resent every call)",
+        "level": 0
+      },
+      {
+        "text": "• Result: –80% per-call overhead (33K→6K tokens) — better than the original target",
+        "level": 0
+      },
+      {
+        "text": "• Governed by measuring cost components, not by estimating at design time",
+        "level": 0
+      },
+      {
+        "text": "Cost is a product constraint, not a post-launch problem.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Cross-Functional Equivalent (Solo Project)",
+    "bullets": [
+      {
+        "text": "What I decided NOT to build — and why",
+        "level": 0
+      },
+      {
+        "text": "• Did not pursue 80+ source coverage: only the stable ~20 matter; maintenance cost >> coverage benefit",
+        "level": 0
+      },
+      {
+        "text": "• Did not build accuracy validation: 6 labeled samples is not enough — consciously deferred, not forgotten",
+        "level": 0
+      },
+      {
+        "text": "• Did not force-break WAF-blocked sources: downgrade instead of arms race",
+        "level": 0
+      },
+      {
+        "text": "If in a team: accuracy benchmark, source SLA review, and labeling sprint would be first roadmap items.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Top 5 Interview Q&A",
+    "bullets": [
+      {
+        "text": "Q1: Why did the rule layer only save 17%?  →  Chinese financial irony/context can't be keyword-matched. Opportunity cost of further tuning < pivot to per-call overhead.",
+        "level": 0
+      },
+      {
+        "text": "Q2: Is the sentiment accurate?  →  No accuracy measurement — only 6 labeled samples. System is positioned as a directional trend tool, not a scorer.",
+        "level": 0
+      },
+      {
+        "text": "Q3: How was the 33K→6K token reduction measured?  →  Per-call fixed overhead comparison (prompt + context). NOT total token volume — clarify this explicitly.",
+        "level": 0
+      },
+      {
+        "text": "Q4: How many sources — I've seen 83 and 9?  →  Framework supports 80+; 9 stably running. I prefer the 9 figure because those are real, in-production connectors.",
+        "level": 0
+      },
+      {
+        "text": "Q5: If this becomes a product, what's first?  →  Accuracy benchmark on 200+ labeled posts before any further model/prompt change. Then source SLA.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "§7  Appendix — Screenshots",
+    "bullets": [
+      {
+        "text": "[Placeholder — Insert actual screenshots here]",
+        "level": 0
+      },
+      {
+        "text": "Suggested screenshots:",
+        "level": 0
+      },
+      {
+        "text": "1. Daily HTML report output (5-window view, one stock / one sector)",
+        "level": 0
+      },
+      {
+        "text": "2. ECharts sentiment trend chart (60-day view)",
+        "level": 0
+      },
+      {
+        "text": "3. Cloudflare Workers dashboard (uptime / D1 query count)",
+        "level": 0
+      },
+      {
+        "text": "4. Source health log (showing one failure-isolated connector flagged, rest running)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Source Breakdown — 9 Active Connectors",
+    "bullets": [
+      {
+        "text": "Source                    Type                  Coverage",
+        "level": 0
+      },
+      {
+        "text": "PTT Stockboard            BBS forum             High-volume retail opinion, heavy irony",
+        "level": 0
+      },
+      {
+        "text": "LINE group summaries      Messaging             Curated retail investor chat signals",
+        "level": 0
+      },
+      {
+        "text": "YouTube 財經 channels     Video / ASR           Expert commentary, faster-whisper fallback",
+        "level": 0
+      },
+      {
+        "text": "Cnyes (鉅亨網) news        REST API              Structured financial news, low HTML-parse risk",
+        "level": 0
+      },
+      {
+        "text": "Broker commentary feeds   Mixed                 Analyst / institutional tone",
+        "level": 0
+      },
+      {
+        "text": "Community finance forums  Web scrape            Sector-specific discussion threads",
+        "level": 0
+      },
+      {
+        "text": "+ 3 additional connectors (details available on request)",
+        "level": 0
+      },
+      {
+        "text": "Total: 69,712 posts processed over 185 runs (avg ~377 posts/day)",
+        "level": 0
+      }
+    ]
+  }
+]

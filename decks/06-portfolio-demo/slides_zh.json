@@ -1,0 +1,463 @@
+[
+  {
+    "title": "Portfolio Demo",
+    "bullets": [
+      {
+        "text": "可互動的 PM 作品展示平台 — 自建、部署、安全加固。",
+        "level": 0
+      },
+      {
+        "text": "前端技術  ·  安全設計  ·  作品集  ·  實機展示",
+        "level": 0
+      },
+      {
+        "text": "https://portfolio-demo-3pp.pages.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "目錄",
+    "bullets": [
+      {
+        "text": "第一節 — 概覽（投影片 1–3）",
+        "level": 0
+      },
+      {
+        "text": "第二節 — 問題（投影片 4–8）",
+        "level": 0
+      },
+      {
+        "text": "第三節 — 方案與設計（投影片 9–15）",
+        "level": 0
+      },
+      {
+        "text": "第四節 — 執行與風險（投影片 16–20）",
+        "level": 0
+      },
+      {
+        "text": "第五節 — 成果（投影片 21–24）",
+        "level": 0
+      },
+      {
+        "text": "第六節 — PM 能力（投影片 25–28）",
+        "level": 0
+      },
+      {
+        "text": "第七節 — 附錄（投影片 29–30）",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "一眼看清楚",
+    "bullets": [
+      {
+        "text": "2 個首頁：技術敘事（index.html）＋ PM 敘事（index-pm.html）",
+        "level": 0
+      },
+      {
+        "text": "6 個互動 Demo：LINE AI、GA4+GSC+GTM、電商 SEO/GEO、台股輿情、Schooling、作品集本身",
+        "level": 0
+      },
+      {
+        "text": "8 個已記錄的 Bug  ·  白名單部署  ·  線上網址：portfolio-demo-3pp.pages.dev",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "背景",
+    "bullets": [
+      {
+        "text": "PM 作品集通常是靜態 PDF — 無法展示真實的產品思考與執行能力",
+        "level": 0
+      },
+      {
+        "text": "互動 Demo 需要可部署的程式碼、基礎設施與運維維護",
+        "level": 0
+      },
+      {
+        "text": "問題核心：如何打造一個能證明 PM 主導權的作品集，而不只是列出工具名稱",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "問題",
+    "bullets": [
+      {
+        "text": "輕率部署會暴露私密檔案 — 履歷草稿、舊預覽頁、內部文件",
+        "level": 0
+      },
+      {
+        "text": "首頁沒有連結 ≠ 無法存取；直接輸入 URL 路徑可繞過所有導覽防護",
+        "level": 0
+      },
+      {
+        "text": "安全性與可見度必須一起設計，不能事後補救",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "利害關係人",
+    "bullets": [
+      {
+        "text": "PM（Jason）：需要在不需要 Zoom 通話的情況下展示真實工作深度",
+        "level": 0
+      },
+      {
+        "text": "招募者：需要快速評估 — 2 分鐘、無需登入、無需安裝",
+        "level": 0
+      },
+      {
+        "text": "面試官：需要深度 — 架構決策、Bug 記錄、誠實的限制說明",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "發現：暴露風險",
+    "bullets": [
+      {
+        "text": "原始部署方式：wrangler pages deploy .（整個工作目錄）",
+        "level": 0
+      },
+      {
+        "text": "結果：履歷草稿與舊預覽頁可透過直接 URL 存取 — 完全不需要首頁連結",
+        "level": 0
+      },
+      {
+        "text": "上線後透過手動路徑測試發現；促使全面重新設計部署流程",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "問題框架",
+    "bullets": [
+      {
+        "text": "如何展示真實的 PM 工作深度……",
+        "level": 0
+      },
+      {
+        "text": "……卻不讓任何知道 URL 的人存取私密檔案",
+        "level": 0
+      },
+      {
+        "text": "→ 解法空間：受控的公開介面 ＋ 經過驗證的白名單部署",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "評估過的選項",
+    "bullets": []
+  },
+  {
+    "title": "決策：互動 Demo ＋ 白名單部署",
+    "bullets": [
+      {
+        "text": "透過即時 Demo 展示工作深度 — 不用截圖，不用 PDF",
+        "level": 0
+      },
+      {
+        "text": "透過 tools/build-public.py 控制公開介面 — 只有白名單路徑才會上線",
+        "level": 0
+      },
+      {
+        "text": "記錄每一個 Bug 與限制 — 誠實是 PM 信號，不是弱點",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "架構",
+    "bullets": [
+      {
+        "text": "2 個首頁：index.html（技術敘事）· index-pm.html（PM 敘事）— 相同的 6 個專案卡片",
+        "level": 0
+      },
+      {
+        "text": "案例研究閱讀器：case-study.html?doc=<id> — 白名單、Markdown 子集、防 XSS（先 HTML 轉義再格式化）",
+        "level": 0
+      },
+      {
+        "text": "6 個 Demo 資料夾，各自獨立 — 無共享狀態，各為獨立部署單元",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "安全設計",
+    "bullets": [
+      {
+        "text": "tools/build-public.py：明確白名單 — 只有列出的路徑才會被複製到 dist/",
+        "level": 0
+      },
+      {
+        "text": "404.html：自訂錯誤頁面，防止 SPA fallback 服務被排除的路徑",
+        "level": 0
+      },
+      {
+        "text": "部署後驗證：curl 每個被排除的路徑 → 404，被包含的路徑 → 200",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Demo 設計原則",
+    "bullets": [
+      {
+        "text": "互動結果是主角：即時輸出、真實資料、可用 UI — 在第一個可視區域內",
+        "level": 0
+      },
+      {
+        "text": "流程圖是配角：視覺重量較低，盡可能預設折疊",
+        "level": 0
+      },
+      {
+        "text": "每個 Demo 傳達一個 PM 信號：做了什麼決策、為什麼、如何驗證",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "⚠ 安全 Bug — 部署暴露",
+    "bullets": [
+      {
+        "text": "根本原因：wrangler pages deploy . 部署整個工作目錄 — 所有檔案均可透過 URL 存取",
+        "level": 0
+      },
+      {
+        "text": "修正：tools/build-public.py 白名單（只複製列出的路徑）＋ 404.html 防 SPA fallback",
+        "level": 0
+      },
+      {
+        "text": "殘留風險：GitHub 公開歷史 ＋ 舊 Cloudflare URL 仍然存在 — 無法追溯清除",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "已知安全缺口",
+    "bullets": [
+      {
+        "text": "無 CSP（內容安全政策）— 若 Markdown 渲染器未來接受使用者輸入，存在 XSS 風險",
+        "level": 0
+      },
+      {
+        "text": "無 X-Frame-Options / X-Content-Type-Options 標頭 — 存在點擊劫持與 MIME 嗅探風險",
+        "level": 0
+      },
+      {
+        "text": "Markdown 渲染器：僅對靜態內容安全 — HTML 在格式化前已轉義，但無消毒函式庫",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "8 個 Bug 完整記錄",
+    "bullets": []
+  },
+  {
+    "title": "Bug 深探 1：CSS 覆寫順序",
+    "bullets": [
+      {
+        "text": "根本原因：同一個 CSS class 在樣式表中宣告兩次 — 第二個宣告靜默覆寫第一個",
+        "level": 0
+      },
+      {
+        "text": "症狀：樣式在單獨測試時看起來正確，但與其他元件組合時出現問題",
+        "level": 0
+      },
+      {
+        "text": "修正：刪除過時的第一條規則；教訓：CSS 瀑布順序是執行順序，不是撰寫順序",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Bug 深探 2：按鈕移除破壞鎖定機制",
+    "bullets": [
+      {
+        "text": "根本原因：btn.disabled 被用作鎖定旗標 — 移除按鈕就摧毀了鎖定狀態",
+        "level": 0
+      },
+      {
+        "text": "症狀：重構期間從 DOM 移除按鈕後，可能觸發並發請求",
+        "level": 0
+      },
+      {
+        "text": "修正：獨立布林值 flowBusy — UI 狀態與業務狀態絕不能共用同一個變數",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "部署驗證流程",
+    "bullets": [
+      {
+        "text": "每次部署後：curl 每個被排除的路徑 → 預期 404，不接受 200 或重新導向",
+        "level": 0
+      },
+      {
+        "text": "curl 每個被包含的路徑 → 預期 200 且 content-type 正確",
+        "level": 0
+      },
+      {
+        "text": "抽查：用無效 ID 載入 case-study.html?doc= → 驗證無路徑遍歷，錯誤頁面正確",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "改變了什麼",
+    "bullets": []
+  },
+  {
+    "title": "北極星指標",
+    "bullets": [
+      {
+        "text": "招募者或面試官能在不需要 Zoom 通話的情況下評估 PM 工作",
+        "level": 0
+      },
+      {
+        "text": "目標：2 分鐘內建立對 PM 主導權、前端能力、安全意識的判斷",
+        "level": 0
+      },
+      {
+        "text": "成功指標：面試官對記錄的決策提出具體問題，而非通用問題",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "成果",
+    "bullets": [
+      {
+        "text": "2 個首頁已上線（技術 ＋ PM 敘事）— 相同的 6 個專案卡片，不同的故事脈絡",
+        "level": 0
+      },
+      {
+        "text": "6 個 Demo 透過白名單建置部署 — 目前部署中無私密檔案暴露",
+        "level": 0
+      },
+      {
+        "text": "8 個 Bug 均記錄根本原因、修正方式與教訓 — 零個藏在「雜項修正」裡",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "商業影響",
+    "bullets": [
+      {
+        "text": "展示前端 PM 主導權：自建、部署、安全加固、文件記錄",
+        "level": 0
+      },
+      {
+        "text": "安全意識：發現並修正真實暴露風險，記錄殘留缺口",
+        "level": 0
+      },
+      {
+        "text": "文件記錄紀律：8 個 Bug 附根本原因 — 展示這位 PM 如何面對失敗，不只是成功",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "誠實的邊界",
+    "bullets": [
+      {
+        "text": "這是 Demo／作品集網站 — 不是有真實使用者或生產 SLA 的產品",
+        "level": 0
+      },
+      {
+        "text": "Shopify、LINE、GA4 Demo 使用合成或脫敏資料 — 無真實客戶個資",
+        "level": 0
+      },
+      {
+        "text": "GitHub 公開歷史無法清除 — 舊版本檔案仍存在於 commit 歷史中",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM 能力：安全邊界",
+    "bullets": [
+      {
+        "text": "部署方式和內容一樣重要 — 攻擊介面就是部署介面",
+        "level": 0
+      },
+      {
+        "text": "安全性是建置時的決策，不是運行時的補丁 — 部署前先白名單，不是事後補救",
+        "level": 0
+      },
+      {
+        "text": "殘留風險必須點名，不能隱藏 — GitHub 歷史與舊 CDN URL 是永久的",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM 能力：文件記錄紀律",
+    "bullets": [
+      {
+        "text": "8 個真實 Bug 均有記錄 — 附根本原因，不只是「修了一個 Bug」",
+        "level": 0
+      },
+      {
+        "text": "每個教訓都通用化：「狀態與 UI 絕不能共用同一個變數」— 不是「修了 btn.disabled」",
+        "level": 0
+      },
+      {
+        "text": "UIUX_WORKLOG.md：活的記錄 — 決策、Bug、安全備註、部署歷史",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "跨功能信號",
+    "bullets": [
+      {
+        "text": "自主完整專案：策略 → 設計 → 建置 → 部署 → 安全 → 文件記錄",
+        "level": 0
+      },
+      {
+        "text": "等效能力展示：利害關係人框架、選項分析、風險管理、驗證",
+        "level": 0
+      },
+      {
+        "text": "無團隊 = 更高的文件標準：每個決策都必須可追溯，沒有會議記錄可依賴",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "面試最常問的 5 個問題",
+    "bullets": []
+  },
+  {
+    "title": "截圖",
+    "bullets": [
+      {
+        "text": "線上網址：https://portfolio-demo-3pp.pages.dev",
+        "level": 0
+      },
+      {
+        "text": "技術首頁（index.html）· PM 首頁（index-pm.html）· 案例研究閱讀器",
+        "level": 0
+      },
+      {
+        "text": "[ 截圖可透過上方網址即時查看，或參見附件圖片 ]",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "檔案白名單與排除路徑",
+    "bullets": []
+  }
+]

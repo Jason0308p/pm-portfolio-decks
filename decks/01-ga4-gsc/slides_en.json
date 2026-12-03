@@ -1,0 +1,1304 @@
+[
+  {
+    "title": "1",
+    "bullets": [
+      {
+        "text": "GA4 × GSC × GTM",
+        "level": 0
+      },
+      {
+        "text": "Cross-Source Analytics Dashboard + GTM MCP Server",
+        "level": 0
+      },
+      {
+        "text": "Unified GA4 / GSC / GTM data pipeline — 9-tab dashboard, 20 action items, AI with no publish rights",
+        "level": 0
+      },
+      {
+        "text": "MarTech",
+        "level": 0
+      },
+      {
+        "text": "Analytics",
+        "level": 0
+      },
+      {
+        "text": "GTM",
+        "level": 0
+      },
+      {
+        "text": "AI Governance",
+        "level": 0
+      },
+      {
+        "text": "Python",
+        "level": 0
+      },
+      {
+        "text": "Jason Chen  |  PM × MarTech × AI",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "2",
+    "bullets": [
+      {
+        "text": "Table of Contents",
+        "level": 0
+      },
+      {
+        "text": "01  Overview",
+        "level": 0
+      },
+      {
+        "text": "02  Problem & Context",
+        "level": 0
+      },
+      {
+        "text": "03  Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "04  Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "05  Results",
+        "level": 0
+      },
+      {
+        "text": "06  PM Skills  +  Appendix",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "3",
+    "bullets": [
+      {
+        "text": "Section 1 — Overview",
+        "level": 0
+      },
+      {
+        "text": "Project at a Glance",
+        "level": 0
+      },
+      {
+        "text": "19×",
+        "level": 0
+      },
+      {
+        "text": "form_submit over-count",
+        "level": 0
+      },
+      {
+        "text": "29",
+        "level": 0
+      },
+      {
+        "text": "GTM tags (0 zombie)",
+        "level": 0
+      },
+      {
+        "text": "20",
+        "level": 0
+      },
+      {
+        "text": "action items",
+        "level": 0
+      },
+      {
+        "text": "9",
+        "level": 0
+      },
+      {
+        "text": "dashboard tabs",
+        "level": 0
+      },
+      {
+        "text": "36",
+        "level": 0
+      },
+      {
+        "text": "auto-audited files",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "4",
+    "bullets": [
+      {
+        "text": "Section 2 — Problem & Context",
+        "level": 0
+      },
+      {
+        "text": "Business Context",
+        "level": 0
+      },
+      {
+        "text": "▸  B2B gift company — high-value, low-frequency B2B orders via website + LINE inquiry",
+        "level": 0
+      },
+      {
+        "text": "▸  Three siloed backends: GA4 (behavior) | GSC (search) | GTM (tracking config)",
+        "level": 0
+      },
+      {
+        "text": "▸  No one answered questions: opening 3 tools to answer 1 question = nobody does it",
+        "level": 0
+      },
+      {
+        "text": "WHY IT MATTERS",
+        "level": 0
+      },
+      {
+        "text": "Inquiry rate is the company's North Star — if the measurement is wrong, every content and ad decision is wrong.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "5",
+    "bullets": [
+      {
+        "text": "Section 2 — Problem & Context",
+        "level": 0
+      },
+      {
+        "text": "Problem Statement",
+        "level": 0
+      },
+      {
+        "text": "8,085",
+        "level": 0
+      },
+      {
+        "text": "GA4 form_submit (90 days)",
+        "level": 0
+      },
+      {
+        "text": "≠",
+        "level": 0
+      },
+      {
+        "text": "419",
+        "level": 0
+      },
+      {
+        "text": "Real inquiries (LINE CTA clicks)",
+        "level": 0
+      },
+      {
+        "text": "form_submit fires on search bars, filters, newsletter sign-ups — not only inquiry forms.",
+        "level": 0
+      },
+      {
+        "text": "▸  Inquiry page = only 5.4% of all form_submit events",
+        "level": 0
+      },
+      {
+        "text": "▸  Every dashboard built on form_submit is 19× off",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "6",
+    "bullets": [
+      {
+        "text": "Section 2 — Problem & Context",
+        "level": 0
+      },
+      {
+        "text": "Stakeholder Map",
+        "level": 0
+      },
+      {
+        "text": "Marketing",
+        "level": 0
+      },
+      {
+        "text": "Sees wrong numbers → misallocates ad budget",
+        "level": 0
+      },
+      {
+        "text": "Sales",
+        "level": 0
+      },
+      {
+        "text": "Acts on over-counted inquiry volume → wrong priority",
+        "level": 0
+      },
+      {
+        "text": "PM (me)",
+        "level": 0
+      },
+      {
+        "text": "Defines metrics → first to notice 19× gap",
+        "level": 0
+      },
+      {
+        "text": "▸  All three are downstream of the same broken metric",
+        "level": 0
+      },
+      {
+        "text": "▸  Fixing the metric = fixing three teams' decision inputs simultaneously",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "7",
+    "bullets": [
+      {
+        "text": "Section 2 — Problem & Context",
+        "level": 0
+      },
+      {
+        "text": "How I Found It — Discovery Process",
+        "level": 0
+      },
+      {
+        "text": "1",
+        "level": 0
+      },
+      {
+        "text": "Pulled per-page trigger breakdown from GA4",
+        "level": 0
+      },
+      {
+        "text": "2",
+        "level": 0
+      },
+      {
+        "text": "Sorted by page — inquiry page appeared 437 times",
+        "level": 0
+      },
+      {
+        "text": "3",
+        "level": 0
+      },
+      {
+        "text": "Total form_submit = 8,085 → 437/8,085 = 5.4%",
+        "level": 0
+      },
+      {
+        "text": "4",
+        "level": 0
+      },
+      {
+        "text": "Cross-checked LINE CTA clicks → 419 real inquiries",
+        "level": 0
+      },
+      {
+        "text": "▸  Annotated every dashboard where form_submit appeared as 'inquiry' with a warning footnote",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "8",
+    "bullets": [
+      {
+        "text": "Section 2 — Problem & Context",
+        "level": 0
+      },
+      {
+        "text": "Problem Frame",
+        "level": 0
+      },
+      {
+        "text": "If form_submit = inquiry → every downstream decision is wrong",
+        "level": 0
+      },
+      {
+        "text": "▸  Problem: GA4 built-in event fires on ANY form interaction — not just inquiries",
+        "level": 0
+      },
+      {
+        "text": "▸  Impact: Metric governance failure at the source; no filtering at report level fixes it",
+        "level": 0
+      },
+      {
+        "text": "▸  HMW: Redefine 'inquiry' as a closed set of intent signals with no ambiguity",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "9",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Options Compared",
+        "level": 0
+      },
+      {
+        "text": "Option",
+        "level": 0
+      },
+      {
+        "text": "Definition",
+        "level": 0
+      },
+      {
+        "text": "Effort",
+        "level": 0
+      },
+      {
+        "text": "Accuracy",
+        "level": 0
+      },
+      {
+        "text": "Chosen?",
+        "level": 0
+      },
+      {
+        "text": "A — Built-in",
+        "level": 0
+      },
+      {
+        "text": "form_submit as-is",
+        "level": 0
+      },
+      {
+        "text": "Zero",
+        "level": 0
+      },
+      {
+        "text": "❌ 19× off",
+        "level": 0
+      },
+      {
+        "text": "B — Page filter",
+        "level": 0
+      },
+      {
+        "text": "form_submit + page = inquiry",
+        "level": 0
+      },
+      {
+        "text": "Low",
+        "level": 0
+      },
+      {
+        "text": "⚠️ still dirty",
+        "level": 0
+      },
+      {
+        "text": "C — 4 LINE CTAs",
+        "level": 0
+      },
+      {
+        "text": "CHAT/HEADER/FOOTER/PRODUCT_MID",
+        "level": 0
+      },
+      {
+        "text": "Medium",
+        "level": 0
+      },
+      {
+        "text": "✅ closed set",
+        "level": 0
+      },
+      {
+        "text": "✅ Selected",
+        "level": 0
+      },
+      {
+        "text": "▸  Option C = closed definition: every trigger is a known intent signal",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "10",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Decision: Why Option C",
+        "level": 0
+      },
+      {
+        "text": "Closed definition: if it's not one of the 4 LINE CTA buttons, it's not an inquiry.",
+        "level": 0
+      },
+      {
+        "text": "▸  Avoids false positives by design — no post-hoc filtering required",
+        "level": 0
+      },
+      {
+        "text": "▸  Every trigger maps to a specific UI element: CHAT / HEADER / FOOTER / PRODUCT_MID",
+        "level": 0
+      },
+      {
+        "text": "▸  Hover events excluded: intent = click, not curiosity",
+        "level": 0
+      },
+      {
+        "text": "Trade-off accepted: misses any new LINE entry point added without updating the event schema.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "11",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Event Schema: 4 LINE CTA Buttons",
+        "level": 0
+      },
+      {
+        "text": "LINE_CHAT",
+        "level": 0
+      },
+      {
+        "text": "Floating chat widget — always visible",
+        "level": 0
+      },
+      {
+        "text": "LINE_HEADER",
+        "level": 0
+      },
+      {
+        "text": "Header CTA — primary nav position",
+        "level": 0
+      },
+      {
+        "text": "LINE_FOOTER",
+        "level": 0
+      },
+      {
+        "text": "Footer CTA — end-of-page intent",
+        "level": 0
+      },
+      {
+        "text": "LINE_PRODUCT_MID",
+        "level": 0
+      },
+      {
+        "text": "Mid-page product CTA — in-context",
+        "level": 0
+      },
+      {
+        "text": "Hover events explicitly excluded — click = declared intent",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "12",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "System Architecture",
+        "level": 0
+      },
+      {
+        "text": "TRACKING LAYER",
+        "level": 0
+      },
+      {
+        "text": "dataLayer → GTM (29 tags / 18 GA4 events) → GA4",
+        "level": 0
+      },
+      {
+        "text": "DATA LAYER",
+        "level": 0
+      },
+      {
+        "text": "GA4 Data API (service account) + GSC API (OAuth) → 36 JSON files",
+        "level": 0
+      },
+      {
+        "text": "PRESENTATION LAYER",
+        "level": 0
+      },
+      {
+        "text": "9-tab HTML dashboard (Plotly) — compiled artifact, no manual edits",
+        "level": 0
+      },
+      {
+        "text": "GOVERNANCE LAYER",
+        "level": 0
+      },
+      {
+        "text": "GTM MCP Server (15 tools) — read + draft only, NO publish",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "13",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Data Flow: 36 Files → 9 Tabs",
+        "level": 0
+      },
+      {
+        "text": "GA4 Data API + GSC API + GTM API",
+        "level": 0
+      },
+      {
+        "text": "↓  Python scripts (30 / 90 / 180-day windows, sampling flag + rate limiting)",
+        "level": 0
+      },
+      {
+        "text": "↓  36 JSON files (freshness-audited on each run)",
+        "level": 0
+      },
+      {
+        "text": "↓  HTML dashboard — 9 tabs rendered by Python, no manual HTML edits",
+        "level": 0
+      },
+      {
+        "text": "↓  20 action items (priority / evidence / verification / owner)",
+        "level": 0
+      },
+      {
+        "text": "▸  Freshness check: compare file mtime vs expected cadence — stale files flagged in audit log",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "14",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Tech Decision 1: GTM MCP Server",
+        "level": 0
+      },
+      {
+        "text": "OAuth scope: tagmanager.readonly + tagmanager.edit.containers — NO publish",
+        "level": 0
+      },
+      {
+        "text": "▸  15 tools: query container state, compare versions, write workspace drafts",
+        "level": 0
+      },
+      {
+        "text": "▸  Capability minimization: publish excluded at OAuth scope level — not a behavioral guardrail",
+        "level": 0
+      },
+      {
+        "text": "▸  GTM publish = irreversible change to production tracking; wrong tracking = data permanently corrupted",
+        "level": 0
+      },
+      {
+        "text": "Human gate on the last step — AI does 80% of query + draft work, human presses publish.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "15",
+    "bullets": [
+      {
+        "text": "Section 3 — Approach & Design",
+        "level": 0
+      },
+      {
+        "text": "Tech Decision 2: Dashboard as Compiled Artifact",
+        "level": 0
+      },
+      {
+        "text": "BEFORE",
+        "level": 0
+      },
+      {
+        "text": "Manual HTML edits → drift between code and display → silent bugs",
+        "level": 0
+      },
+      {
+        "text": "AFTER",
+        "level": 0
+      },
+      {
+        "text": "All changes via Python script → HTML is output, not source → no drift",
+        "level": 0
+      },
+      {
+        "text": "▸  Dashboard deployed as Claude Artifact (local HTML file) — no server dependency",
+        "level": 0
+      },
+      {
+        "text": "▸  Regenerate from scratch on each data refresh — always in sync",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "16",
+    "bullets": [
+      {
+        "text": "Section 4 — Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Launch Approach: No Silent Failures",
+        "level": 0
+      },
+      {
+        "text": "1",
+        "level": 0
+      },
+      {
+        "text": "Read online value BEFORE publish",
+        "level": 0
+      },
+      {
+        "text": "2",
+        "level": 0
+      },
+      {
+        "text": "Write workspace draft via MCP",
+        "level": 0
+      },
+      {
+        "text": "3",
+        "level": 0
+      },
+      {
+        "text": "Human review of diff — approve or discard",
+        "level": 0
+      },
+      {
+        "text": "4",
+        "level": 0
+      },
+      {
+        "text": "Publish manually",
+        "level": 0
+      },
+      {
+        "text": "5",
+        "level": 0
+      },
+      {
+        "text": "Read back after publish — confirm change landed",
+        "level": 0
+      },
+      {
+        "text": "▸  Steps 1 & 5 are non-negotiable — they're the difference between silent failure and detected failure",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "17",
+    "bullets": [
+      {
+        "text": "Section 4 — Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Risk Matrix",
+        "level": 0
+      },
+      {
+        "text": "Risk",
+        "level": 0
+      },
+      {
+        "text": "Severity",
+        "level": 0
+      },
+      {
+        "text": "Mitigation",
+        "level": 0
+      },
+      {
+        "text": "Wrong metric definition",
+        "level": 0
+      },
+      {
+        "text": "HIGH",
+        "level": 0
+      },
+      {
+        "text": "Closed event set (4 LINE CTAs) + annotate all existing dashboards",
+        "level": 0
+      },
+      {
+        "text": "Stale data in dashboard",
+        "level": 0
+      },
+      {
+        "text": "MED",
+        "level": 0
+      },
+      {
+        "text": "36-file freshness audit on every run; stale = flagged",
+        "level": 0
+      },
+      {
+        "text": "AI publishes wrong config",
+        "level": 0
+      },
+      {
+        "text": "HIGH",
+        "level": 0
+      },
+      {
+        "text": "OAuth scope excludes publish — capability floor, not guardrail",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "18",
+    "bullets": [
+      {
+        "text": "Section 4 — Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Validation: How I Verified Each Tab",
+        "level": 0
+      },
+      {
+        "text": "▸  36-file freshness check: file mtime vs expected cadence → stale files flagged",
+        "level": 0
+      },
+      {
+        "text": "▸  Cross-source date alignment: GA4 and GSC date ranges matched before dashboard render",
+        "level": 0
+      },
+      {
+        "text": "▸  Sampling flag check: GA4 responses with isDataSampled=true flagged with ⚠️ in UI",
+        "level": 0
+      },
+      {
+        "text": "3-tier data trust label:",
+        "level": 0
+      },
+      {
+        "text": "✅  API direct, unsampled — verified",
+        "level": 0
+      },
+      {
+        "text": "⚠️  GA4 sampled — trend only",
+        "level": 0
+      },
+      {
+        "text": "📌  User-reported — explicitly labelled",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "19",
+    "bullets": [
+      {
+        "text": "Section 4 — Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Honest Gap — What This System Doesn't Track",
+        "level": 0
+      },
+      {
+        "text": "⚠️  The dashboard has zero analytics on itself",
+        "level": 0
+      },
+      {
+        "text": "▸  No tracking of who uses the dashboard, which tabs are viewed, or if action items are acted on",
+        "level": 0
+      },
+      {
+        "text": "▸  20 action items are defined — zero are tracked for execution status",
+        "level": 0
+      },
+      {
+        "text": "▸  This is a known gap, not an oversight — self-instrumentation is the next phase",
+        "level": 0
+      },
+      {
+        "text": "Why I'm saying this: a PM who doesn't know the boundary of their own measurement is a risk.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "20",
+    "bullets": [
+      {
+        "text": "Section 4 — Execution & Risk",
+        "level": 0
+      },
+      {
+        "text": "Before → After",
+        "level": 0
+      },
+      {
+        "text": "BEFORE",
+        "level": 0
+      },
+      {
+        "text": "▸  form_submit = 'inquiry' (8,085 events/90d)",
+        "level": 0
+      },
+      {
+        "text": "▸  One metric for search bar + filter + newsletter + real inquiry",
+        "level": 0
+      },
+      {
+        "text": "▸  No per-trigger breakdown visible",
+        "level": 0
+      },
+      {
+        "text": "AFTER",
+        "level": 0
+      },
+      {
+        "text": "▸  4 LINE CTA clicks = inquiry (419 events/90d)",
+        "level": 0
+      },
+      {
+        "text": "▸  Each trigger maps to exactly one intent signal",
+        "level": 0
+      },
+      {
+        "text": "▸  Per-button breakdown in dashboard Tab 3",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "21",
+    "bullets": [
+      {
+        "text": "Section 5 — Results",
+        "level": 0
+      },
+      {
+        "text": "North Star + KPI Framework",
+        "level": 0
+      },
+      {
+        "text": "⭐  North Star: LINE inquiry rate per 1,000 sessions",
+        "level": 0
+      },
+      {
+        "text": "▸  CTR by page — which content drives LINE CTA clicks",
+        "level": 0
+      },
+      {
+        "text": "▸  Search query coverage — are inquiry-intent queries ranking?",
+        "level": 0
+      },
+      {
+        "text": "▸  Ad channel efficiency — cost per verified LINE inquiry click",
+        "level": 0
+      },
+      {
+        "text": "All KPIs use the 4 LINE CTA events as the common denominator — no form_submit anywhere.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "22",
+    "bullets": [
+      {
+        "text": "Section 5 — Results",
+        "level": 0
+      },
+      {
+        "text": "Results",
+        "level": 0
+      },
+      {
+        "text": "29",
+        "level": 0
+      },
+      {
+        "text": "GTM tags (0 zombie)",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "GA4 event tags",
+        "level": 0
+      },
+      {
+        "text": "20",
+        "level": 0
+      },
+      {
+        "text": "action items\n(priority / evidence / verification / owner)",
+        "level": 0
+      },
+      {
+        "text": "36",
+        "level": 0
+      },
+      {
+        "text": "auto-audited files",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "23",
+    "bullets": [
+      {
+        "text": "Section 5 — Results",
+        "level": 0
+      },
+      {
+        "text": "Business Impact",
+        "level": 0
+      },
+      {
+        "text": "▸  Decision framework rebuilt: inquiry = 4 LINE CTA clicks, documented and enforced",
+        "level": 0
+      },
+      {
+        "text": "▸  Metric governance: form_submit annotated in every dashboard where it appeared as inquiry",
+        "level": 0
+      },
+      {
+        "text": "▸  Operational coverage: 20 action items with priority / evidence / verification / owner field",
+        "level": 0
+      },
+      {
+        "text": "No conversion uplift claimed. This is measurement infrastructure — the value is 'questions can now be answered.'",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "24",
+    "bullets": [
+      {
+        "text": "Section 5 — Results",
+        "level": 0
+      },
+      {
+        "text": "Honest Boundary",
+        "level": 0
+      },
+      {
+        "text": "⚠️  What this project does NOT have",
+        "level": 0
+      },
+      {
+        "text": "▸  No post-launch business metrics (conversion rate, revenue uplift)",
+        "level": 0
+      },
+      {
+        "text": "▸  No execution tracking — 20 action items are defined, none tracked for completion",
+        "level": 0
+      },
+      {
+        "text": "▸  Draft workspace only — not live on production until human approves each change",
+        "level": 0
+      },
+      {
+        "text": "Stating this explicitly is the PM's job — not the engineer's.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "25",
+    "bullets": [
+      {
+        "text": "Section 6 — PM Skills",
+        "level": 0
+      },
+      {
+        "text": "PM Skill: Metric Governance",
+        "level": 0
+      },
+      {
+        "text": "Discovered 19× overcount → redefined inquiry → annotated every downstream dashboard",
+        "level": 0
+      },
+      {
+        "text": "▸  Did not start with 'what can GA4 track' — started with 'what decision does this metric serve'",
+        "level": 0
+      },
+      {
+        "text": "▸  Discovered the gap by pulling per-page trigger breakdown — systematic audit, not luck",
+        "level": 0
+      },
+      {
+        "text": "▸  Closed definition prevents metric drift: any new LINE entry point must update the event schema first",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "26",
+    "bullets": [
+      {
+        "text": "Section 6 — PM Skills",
+        "level": 0
+      },
+      {
+        "text": "PM Skill: AI Risk Design",
+        "level": 0
+      },
+      {
+        "text": "OAuth scope = capability floor, not ceiling.  No delete tool even though scope allows it.",
+        "level": 0
+      },
+      {
+        "text": "▸  Design principle: reversible actions → automation OK; irreversible actions → human gate",
+        "level": 0
+      },
+      {
+        "text": "▸  GTM publish excluded at infrastructure level — not prompt-level instruction to the AI",
+        "level": 0
+      },
+      {
+        "text": "▸  Wrong draft stays in workspace (discardable) — wrong publish corrupts production data permanently",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "27",
+    "bullets": [
+      {
+        "text": "Section 6 — PM Skills",
+        "level": 0
+      },
+      {
+        "text": "Cross-functional: Who Sees What",
+        "level": 0
+      },
+      {
+        "text": "Marketing",
+        "level": 0
+      },
+      {
+        "text": "Reads dashboard\nTabs 1-4 (traffic, inquiry, CTR)",
+        "level": 0
+      },
+      {
+        "text": "PM (me)",
+        "level": 0
+      },
+      {
+        "text": "Defines events, sets KPIs\nOwns event schema & action items",
+        "level": 0
+      },
+      {
+        "text": "Engineer",
+        "level": 0
+      },
+      {
+        "text": "Implements GTM tags\nReviews workspace draft before publish",
+        "level": 0
+      },
+      {
+        "text": "▸  All three consume the same data pipeline — single source of truth prevents version drift",
+        "level": 0
+      },
+      {
+        "text": "▸  PM is the bridge between business question (marketing) and implementation (engineer)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "28",
+    "bullets": [
+      {
+        "text": "Section 6 — PM Skills",
+        "level": 0
+      },
+      {
+        "text": "Top 5 Interview Q&A",
+        "level": 0
+      },
+      {
+        "text": "Q1: Business impact?",
+        "level": 0
+      },
+      {
+        "text": "No conversion numbers — this is measurement infrastructure. Value = questions can be answered.",
+        "level": 0
+      },
+      {
+        "text": "Q2: Why no publish in MCP?",
+        "level": 0
+      },
+      {
+        "text": "GTM publish is irreversible; wrong tracking = data permanently corrupted. Capability floor.",
+        "level": 0
+      },
+      {
+        "text": "Q3: 19× overcount — how did you find it?",
+        "level": 0
+      },
+      {
+        "text": "Per-page trigger breakdown audit. Inquiry page = 5.4% of form_submit events.",
+        "level": 0
+      },
+      {
+        "text": "Q4: Can someone take over?",
+        "level": 0
+      },
+      {
+        "text": "Dashboard + scripts yes; MCP intent must be documented — why no publish must survive handover.",
+        "level": 0
+      },
+      {
+        "text": "Q5: What would you do differently?",
+        "level": 0
+      },
+      {
+        "text": "Define 'trusted data' criteria first; run stakeholder interviews before instrumentation.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "29",
+    "bullets": [
+      {
+        "text": "Section 7 — Appendix",
+        "level": 0
+      },
+      {
+        "text": "Screenshots (Placeholder)",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot placeholder]",
+        "level": 0
+      },
+      {
+        "text": "Dashboard — Tab 1: GA4 Overview (9-tab HTML)",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot placeholder]",
+        "level": 0
+      },
+      {
+        "text": "GTM Container — 29 tags breakdown",
+        "level": 0
+      },
+      {
+        "text": "[Screenshot placeholder]",
+        "level": 0
+      },
+      {
+        "text": "Action Items — 20 rows × 6 fields",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "30",
+    "bullets": [
+      {
+        "text": "Section 7 — Appendix",
+        "level": 0
+      },
+      {
+        "text": "Technical Appendix",
+        "level": 0
+      },
+      {
+        "text": "GTM Container Breakdown",
+        "level": 0
+      },
+      {
+        "text": "GA4 Event Tags",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "Google Ads Tags",
+        "level": 0
+      },
+      {
+        "text": "7",
+        "level": 0
+      },
+      {
+        "text": "Config Tags",
+        "level": 0
+      },
+      {
+        "text": "4",
+        "level": 0
+      },
+      {
+        "text": "Total",
+        "level": 0
+      },
+      {
+        "text": "29",
+        "level": 0
+      },
+      {
+        "text": "Data File List (sample)",
+        "level": 0
+      },
+      {
+        "text": "ga4_traffic_30d.json",
+        "level": 0
+      },
+      {
+        "text": "ga4_events_90d.json",
+        "level": 0
+      },
+      {
+        "text": "gsc_queries_30d.json",
+        "level": 0
+      },
+      {
+        "text": "gsc_pages_90d.json",
+        "level": 0
+      },
+      {
+        "text": "gtm_container_snapshot.json",
+        "level": 0
+      },
+      {
+        "text": "action_items.json",
+        "level": 0
+      },
+      {
+        "text": "... 30 more files (total 36)",
+        "level": 0
+      }
+    ]
+  }
+]

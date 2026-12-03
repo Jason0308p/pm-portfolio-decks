@@ -1,0 +1,620 @@
+[
+  {
+    "title": "Shopify E-commerce Ops Automation",
+    "bullets": [
+      {
+        "text": "Safe batch operations at scale — 14,317 products, 148 compliant delistings, 0 errors",
+        "level": 0
+      },
+      {
+        "text": "E-commerce  ·  Ops  ·  Shopify  ·  Technical PM",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Table of Contents",
+    "bullets": [
+      {
+        "text": "Section 1 — Overview (Slides 1–3)",
+        "level": 0
+      },
+      {
+        "text": "Section 2 — Problem & Context (Slides 4–8)",
+        "level": 0
+      },
+      {
+        "text": "Section 3 — Approach & Design (Slides 9–15)",
+        "level": 0
+      },
+      {
+        "text": "Section 4 — Execution & Risk (Slides 16–20)",
+        "level": 0
+      },
+      {
+        "text": "Section 5 — Results (Slides 21–24)",
+        "level": 0
+      },
+      {
+        "text": "Section 6 — PM Skills & Interview Q&A (Slides 25–28)",
+        "level": 0
+      },
+      {
+        "text": "Section 7 — Appendix (Slides 29–30)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "At a Glance",
+    "bullets": [
+      {
+        "text": "14,317  active products on live Shopify store (syf.tw)",
+        "level": 0
+      },
+      {
+        "text": "148 BSMI compliance delistings  ·  3.4 min  ·  0 errors",
+        "level": 0
+      },
+      {
+        "text": "Search noise cut 35%  (359 → 232 results for target query)",
+        "level": 0
+      },
+      {
+        "text": "236 auditable ops  ·  204 record.json  ·  81 date directories",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Context: B2B Gift E-commerce",
+    "bullets": [
+      {
+        "text": "Company: traditional printing → B2B customized gift e-commerce",
+        "level": 0
+      },
+      {
+        "text": "Live store syf.tw: 14,317 ACTIVE products — changes have real consequences",
+        "level": 0
+      },
+      {
+        "text": "Operations: product listing/delisting, pricing, collection covers, SEO fields, cross-system sync",
+        "level": 0
+      },
+      {
+        "text": "Compliance: BSMI inspection law — non-compliant products MUST be delisted (legal liability)",
+        "level": 0
+      },
+      {
+        "text": "Scale reality: at thousands of SKUs, manual ops become impossible to track, verify, or audit",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "The Problem: Three Layers",
+    "bullets": [
+      {
+        "text": "Layer 1 — Scale kills manual ops: ~14.4 sec/product × thousands = impossible to complete + no audit trail",
+        "level": 0
+      },
+      {
+        "text": "Layer 2 — Cross-system inconsistency: Yi Da (source of truth) vs Shopify (storefront) drift apart; pricing conflicts",
+        "level": 0
+      },
+      {
+        "text": "Layer 3 — Compliance is a hard deadline: BSMI delisting is irreversible; wrong delist = live product disappears from store",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Stakeholders & Pain Points",
+    "bullets": []
+  },
+  {
+    "title": "Discovery: Mapping Operational Dimensions",
+    "bullets": [
+      {
+        "text": "Inventoried 16 operational dimensions across the store",
+        "level": 0
+      },
+      {
+        "text": "Prioritized by: irreversibility × legal risk × scale impact",
+        "level": 0
+      },
+      {
+        "text": "Top risks identified: BSMI compliance delisting (irreversible + legal), cross-system sync (data integrity)",
+        "level": 0
+      },
+      {
+        "text": "Build-vs-buy: checked Shopify App Store first — existing apps cannot connect to internal Yi Da system",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Problem Frame: Every Change Is a Risk",
+    "bullets": [
+      {
+        "text": "Without auditable pipelines: who changed what, when, and was it verified?",
+        "level": 0
+      },
+      {
+        "text": "Every batch write on a live store is irreversible in practice — wrong delist = revenue impact",
+        "level": 0
+      },
+      {
+        "text": "The real requirement: safe batch write with dry-run + human gate + verification — not just speed",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Options Considered: Manual → Scripts → App",
+    "bullets": []
+  },
+  {
+    "title": "Key Decision: Parallel Processing + Dry-Run + Human Gate",
+    "bullets": [
+      {
+        "text": "Speed without safety is worse than slow: parallel GraphQL batching cuts time, human gate prevents catastrophic errors",
+        "level": 0
+      },
+      {
+        "text": "Dry-run first: generate change manifest (what WILL change) → human reviews → then execute",
+        "level": 0
+      },
+      {
+        "text": "No custom app / long-lived token on production: Shopify CLI only — no persistent write credentials on live store",
+        "level": 0
+      },
+      {
+        "text": "Trade-off accepted: cannot fully automate (human must be present) — in exchange: zero standing write access",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Change Pipeline: 7-Stage Safety Protocol",
+    "bullets": [
+      {
+        "text": "① Read state  →  fetch current data before any write",
+        "level": 0
+      },
+      {
+        "text": "② Minimal delta  →  only compute what actually needs to change",
+        "level": 0
+      },
+      {
+        "text": "③ Named backup  →  snapshot current state before executing",
+        "level": 0
+      },
+      {
+        "text": "④ Dry-run  →  produce full change manifest, no writes yet",
+        "level": 0
+      },
+      {
+        "text": "⑤ Human approval  →  ops/compliance team reviews manifest",
+        "level": 0
+      },
+      {
+        "text": "⑥ Execute  →  batch write against Shopify Admin API",
+        "level": 0
+      },
+      {
+        "text": "⑦ Verify online  →  read-back sample check; API 200 ≠ data correct",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Architecture Overview",
+    "bullets": [
+      {
+        "text": "Data Sources:  Yi Da low-code (source of truth)  ·  Shopify Admin API (storefront)",
+        "level": 0
+      },
+      {
+        "text": "Batch layer:  Python scripts + GraphQL  ·  12-step upsert pipeline  ·  idempotent (re-runnable)",
+        "level": 0
+      },
+      {
+        "text": "Internal tool:  React Router v7 + Polaris UI  ·  Prisma ORM  ·  human-gate approval flows",
+        "level": 0
+      },
+      {
+        "text": "Auditability:  236 action directories  ·  204 record.json files  ·  81 date directories  ·  every op has executable artifact",
+        "level": 0
+      },
+      {
+        "text": "No custom app on production: Shopify CLI only  —  zero persistent write credentials",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Search Governance: Synonym Library + Score Reranking",
+    "bullets": [
+      {
+        "text": "Problem: search over-recall — one query returned 359 results (too much noise for customers)",
+        "level": 0
+      },
+      {
+        "text": "Approach: built synonym dictionary (227 sets / 1,387 terms) + field weight tuning on Shopify's native search",
+        "level": 0
+      },
+      {
+        "text": "IMPORTANT: This is NOT a custom search backend — governance on top of Shopify's existing mechanism",
+        "level": 0
+      },
+      {
+        "text": "Result: target query 359 → 232 (−35% noise reduction); no click-rate or conversion data collected",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "⚠ FAILURE CASE — SKU-Pattern Search (Read This)",
+    "bullets": [
+      {
+        "text": "DEPLOYED: Jun 25  |  REMOVED: Jul 13  |  LIFESPAN: 18 days",
+        "level": 0
+      },
+      {
+        "text": "What failed: 3 defects in real query-log data that were not anticipated during design",
+        "level": 0
+      },
+      {
+        "text": "Root cause: wrote the rules BEFORE analyzing query logs — built assumptions about what customers search, not what they actually searched",
+        "level": 0
+      },
+      {
+        "text": "What I kept: full 7-section history file preserved as a reference — not deleted, not hidden",
+        "level": 0
+      },
+      {
+        "text": "Lesson: query-log analysis must precede any search rule authoring. No exceptions.",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "GraphQL Optimization: Alias Batching",
+    "bullets": [
+      {
+        "text": "Problem: fetching 360 collections required 360 separate API calls → rate limit risk + latency",
+        "level": 0
+      },
+      {
+        "text": "Solution: GraphQL alias batching — combine multiple queries into one request using aliases",
+        "level": 0
+      },
+      {
+        "text": "Before:  360 collections  ×  1 call each  =  360 calls",
+        "level": 0
+      },
+      {
+        "text": "After:   360 collections  ÷  ~20 per batch  =  ~18 calls",
+        "level": 0
+      },
+      {
+        "text": "Impact: ~95% reduction in API calls for collection data fetching",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "BSMI Compliance Workflow: 148 SKUs / 3.4 min / 0 Errors",
+    "bullets": [
+      {
+        "text": "① Dry-run: generate delisting candidate list — NO writes",
+        "level": 0
+      },
+      {
+        "text": "② Human review: ops + compliance team verifies list (I write code, I don't judge BSMI compliance)",
+        "level": 0
+      },
+      {
+        "text": "③ Execute: batch delist confirmed SKUs via Shopify CLI",
+        "level": 0
+      },
+      {
+        "text": "④ Sample verify: read back status — API 200 ≠ product delisted; must confirm",
+        "level": 0
+      },
+      {
+        "text": "Result: 148 SKUs / 3.4 minutes / 0 errors  — zero errors is VERIFIED, not assumed",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Risk Matrix",
+    "bullets": []
+  },
+  {
+    "title": "Auditability: Every Op Has a Paper Trail",
+    "bullets": [
+      {
+        "text": "236 action directories  ·  204 record.json files  ·  81 date directories",
+        "level": 0
+      },
+      {
+        "text": "Every operation produces: executable artifact (re-runnable script) + decision record (why + what + verified)",
+        "level": 0
+      },
+      {
+        "text": "Pattern: read state → delta → backup → dry-run → approve → execute → verify — applies to ALL irreversible ops",
+        "level": 0
+      },
+      {
+        "text": "Auditability means: anyone can answer 'what changed on date X, who approved, was it verified?'",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Intentionally NOT Automated: Yi Da J3 Field",
+    "bullets": [
+      {
+        "text": "Yi Da J3 field: internal low-code field for string updates — unstable API behavior for batch writes",
+        "level": 0
+      },
+      {
+        "text": "Decision: explicitly flagged in code comment — this field stays manual",
+        "level": 0
+      },
+      {
+        "text": "Why this matters: a silent-fail automation on a live store is MORE dangerous than a documented manual step",
+        "level": 0
+      },
+      {
+        "text": "PM principle: knowing what NOT to automate is as important as knowing what to automate",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Before → After: BSMI Compliance Process",
+    "bullets": []
+  },
+  {
+    "title": "North Star + KPIs",
+    "bullets": [
+      {
+        "text": "North Star: every change on the live store is auditable, verifiable, and reversible where possible",
+        "level": 0
+      },
+      {
+        "text": "KPI 1 — Compliance coverage: 100% of identified BSMI non-compliant SKUs delisted and verified",
+        "level": 0
+      },
+      {
+        "text": "KPI 2 — Search precision: result count reduced for over-recall queries (proxy metric)",
+        "level": 0
+      },
+      {
+        "text": "KPI 3 — Ops throughput: batch ops feasible at full 14,317-product scale (was not feasible before)",
+        "level": 0
+      },
+      {
+        "text": "Honest gap: no click-rate / conversion data for search; speed measured per-operation, not end-to-end",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Results",
+    "bullets": [
+      {
+        "text": "14,317 products managed with auditable batch tooling on live production store",
+        "level": 0
+      },
+      {
+        "text": "199 compliant delistings across 4 batches (148 + 32 + 8 + 11)  ·  0 errors across all runs",
+        "level": 0
+      },
+      {
+        "text": "Search noise –35%: target query 359 → 232 results  ·  227 synonym sets / 1,387 terms",
+        "level": 0
+      },
+      {
+        "text": "236 auditable operations with full decision trail",
+        "level": 0
+      },
+      {
+        "text": "GraphQL optimization: 360 collection calls → ~18 batched alias calls (~95% reduction)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Business Impact",
+    "bullets": [
+      {
+        "text": "Compliance risk eliminated: 199 BSMI-flagged SKUs delisted and verified — company no longer exposed to that category of legal liability",
+        "level": 0
+      },
+      {
+        "text": "Ops capacity multiplied: batch tooling makes full-store maintenance feasible at 14,317-product scale",
+        "level": 0
+      },
+      {
+        "text": "Repeatable process: ops team has a documented, re-runnable pipeline — not dependent on tribal knowledge",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Honest Boundaries",
+    "bullets": [
+      {
+        "text": "Search improvement is for ONE target query — not claimed as sitewide search quality improvement",
+        "level": 0
+      },
+      {
+        "text": "SKU-pattern search was DEPLOYED then REMOVED (Jun 25 → Jul 13) — not presented as a live feature",
+        "level": 0
+      },
+      {
+        "text": "Speed improvement is per-operation (14.4s → 1.4s), not end-to-end pipeline time (dry-run + human gate not counted)",
+        "level": 0
+      },
+      {
+        "text": "No conversion rate / click-rate data for search changes — cannot claim revenue impact",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM Skill: Risk-First Ops Design",
+    "bullets": [
+      {
+        "text": "Every irreversible action gets a dry-run + human gate — no exceptions",
+        "level": 0
+      },
+      {
+        "text": "BSMI delisting: I write the code; I do NOT judge what is compliant — that decision belongs to domain experts",
+        "level": 0
+      },
+      {
+        "text": "Designed for 'worst case is recoverable': delist = status change (reversible), not delete (not reversible)",
+        "level": 0
+      },
+      {
+        "text": "Pattern applied consistently: every batch op in the system follows the same 7-stage safety protocol",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "PM Skill: Knowing What NOT to Automate",
+    "bullets": [
+      {
+        "text": "Yi Da J3 field: explicitly kept manual and flagged in code comment — not a TODO, a decision",
+        "level": 0
+      },
+      {
+        "text": "Shopify CLI over custom app: accepted reduced automation in exchange for no standing write credentials",
+        "level": 0
+      },
+      {
+        "text": "Some Shopify operations: no safe batch path exists → kept manual + documented → never simulated clicks on production",
+        "level": 0
+      },
+      {
+        "text": "PM principle: a documented manual step is safer than a silent-fail automation on a live $14K-product store",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Cross-Functional Work",
+    "bullets": [
+      {
+        "text": "Ops team adoption: human gate built into the pipeline — compliance review is a step, not an afterthought",
+        "level": 0
+      },
+      {
+        "text": "Compliance boundary: I explicitly do not make BSMI compliance judgments — that is the compliance team's role",
+        "level": 0
+      },
+      {
+        "text": "Shopify constraint navigation: no custom app by design; found CLI-based path that satisfies both security and functionality",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Top 5 Interview Q&A",
+    "bullets": [
+      {
+        "text": "Q1: How do you ensure 0 errors on irreversible ops?  →  4-stage: dry-run → human review → execute → read-back verify",
+        "level": 0
+      },
+      {
+        "text": "Q2: Why no custom app / long-lived token?  →  one-person project, no key rotation, no code review — CLI trades automation for safety",
+        "level": 0
+      },
+      {
+        "text": "Q3: SKU-pattern search failed — what did you learn?  →  rule authoring MUST follow query-log analysis, not precede it",
+        "level": 0
+      },
+      {
+        "text": "Q4: Search improved — did it increase revenue?  →  no; measured result-count only; no click-rate or conversion data",
+        "level": 0
+      },
+      {
+        "text": "Q5: Is this PM work or engineering?  →  PM decisions: build-vs-buy, risk design, what NOT to automate, compliance boundary — code is the execution medium",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Appendix: Screenshots",
+    "bullets": [
+      {
+        "text": "[ Internal system — cannot show live screenshots ]",
+        "level": 0
+      },
+      {
+        "text": "What would be shown if available:",
+        "level": 0
+      },
+      {
+        "text": "→ Shopify Admin batch operation log (236 action directories)",
+        "level": 0
+      },
+      {
+        "text": "→ BSMI compliance dry-run manifest (148 SKUs with status)",
+        "level": 0
+      },
+      {
+        "text": "→ Yi Da ↔ Shopify sync dashboard (12-step upsert progress)",
+        "level": 0
+      },
+      {
+        "text": "→ Search result comparison: before (359) vs after (232)",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "Appendix: 16 Operational Dimensions",
+    "bullets": [
+      {
+        "text": "1. Product listing / delisting (batch)      2. BSMI compliance delisting (legal)",
+        "level": 0
+      },
+      {
+        "text": "3. Pricing updates (Shopify + Yi Da sync)   4. Cross-system sync (Yi Da → Shopify)",
+        "level": 0
+      },
+      {
+        "text": "5. Collection cover image management       6. SEO field management (title/meta)",
+        "level": 0
+      },
+      {
+        "text": "7. Metafield structure design              8. Search synonym governance",
+        "level": 0
+      },
+      {
+        "text": "9. Search field weight tuning             10. B2B storefront redesign",
+        "level": 0
+      },
+      {
+        "text": "11. Theme customization (Liquid)          12. Performance audit (Lighthouse)",
+        "level": 0
+      },
+      {
+        "text": "13. GraphQL API optimization              14. Ops audit trail / record keeping",
+        "level": 0
+      },
+      {
+        "text": "15. Internal tooling (React Router app)   16. Yi Da OpenAPI integration",
+        "level": 0
+      }
+    ]
+  }
+]

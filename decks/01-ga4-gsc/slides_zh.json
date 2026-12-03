@@ -1,0 +1,1304 @@
+[
+  {
+    "title": "1",
+    "bullets": [
+      {
+        "text": "GA4 × GSC × GTM",
+        "level": 0
+      },
+      {
+        "text": "跨源數據儀表板 + GTM MCP Server",
+        "level": 0
+      },
+      {
+        "text": "整合 GA4／GSC／GTM 三源資料，9分頁儀表板，20項行動清單，AI 只寫草稿不發布",
+        "level": 0
+      },
+      {
+        "text": "MarTech",
+        "level": 0
+      },
+      {
+        "text": "Analytics",
+        "level": 0
+      },
+      {
+        "text": "GTM",
+        "level": 0
+      },
+      {
+        "text": "AI Governance",
+        "level": 0
+      },
+      {
+        "text": "Python",
+        "level": 0
+      },
+      {
+        "text": "Jason Chen  |  PM × MarTech × AI",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "2",
+    "bullets": [
+      {
+        "text": "目錄",
+        "level": 0
+      },
+      {
+        "text": "01  總覽",
+        "level": 0
+      },
+      {
+        "text": "02  問題與背景",
+        "level": 0
+      },
+      {
+        "text": "03  方法與設計",
+        "level": 0
+      },
+      {
+        "text": "04  執行與風險",
+        "level": 0
+      },
+      {
+        "text": "05  成果",
+        "level": 0
+      },
+      {
+        "text": "06  PM 能力  +  附錄",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "3",
+    "bullets": [
+      {
+        "text": "第一節 — 總覽",
+        "level": 0
+      },
+      {
+        "text": "專案一覽",
+        "level": 0
+      },
+      {
+        "text": "19×",
+        "level": 0
+      },
+      {
+        "text": "form_submit 高估倍數",
+        "level": 0
+      },
+      {
+        "text": "29",
+        "level": 0
+      },
+      {
+        "text": "GTM 標籤（0殭屍）",
+        "level": 0
+      },
+      {
+        "text": "20",
+        "level": 0
+      },
+      {
+        "text": "行動清單項目",
+        "level": 0
+      },
+      {
+        "text": "9",
+        "level": 0
+      },
+      {
+        "text": "儀表板分頁",
+        "level": 0
+      },
+      {
+        "text": "36",
+        "level": 0
+      },
+      {
+        "text": "自動審核檔案",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "4",
+    "bullets": [
+      {
+        "text": "第二節 — 問題與背景",
+        "level": 0
+      },
+      {
+        "text": "商業背景",
+        "level": 0
+      },
+      {
+        "text": "▸  B2B 禮贈品公司 — 透過網站與 LINE 詢價的高單價低頻訂單",
+        "level": 0
+      },
+      {
+        "text": "▸  三個孤立後台：GA4（行為）| GSC（搜尋）| GTM（追蹤設定）",
+        "level": 0
+      },
+      {
+        "text": "▸  沒人回答問題：回答一個問題要開三個後台，結果沒人開",
+        "level": 0
+      },
+      {
+        "text": "為何重要",
+        "level": 0
+      },
+      {
+        "text": "詢價率是公司北極星指標 — 量測錯誤，所有內容與廣告決策就跟著錯。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "5",
+    "bullets": [
+      {
+        "text": "第二節 — 問題與背景",
+        "level": 0
+      },
+      {
+        "text": "問題陳述",
+        "level": 0
+      },
+      {
+        "text": "8,085",
+        "level": 0
+      },
+      {
+        "text": "GA4 form_submit（90天）",
+        "level": 0
+      },
+      {
+        "text": "≠",
+        "level": 0
+      },
+      {
+        "text": "419",
+        "level": 0
+      },
+      {
+        "text": "實際詢價（LINE CTA 點擊）",
+        "level": 0
+      },
+      {
+        "text": "form_submit 也觸發於搜尋欄、篩選器、電子報訂閱 — 不只是詢價表單。",
+        "level": 0
+      },
+      {
+        "text": "▸  詢價頁僅佔所有 form_submit 的 5.4%",
+        "level": 0
+      },
+      {
+        "text": "▸  每一張以 form_submit 建的報表都高估 19 倍",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "6",
+    "bullets": [
+      {
+        "text": "第二節 — 問題與背景",
+        "level": 0
+      },
+      {
+        "text": "利害關係人地圖",
+        "level": 0
+      },
+      {
+        "text": "行銷",
+        "level": 0
+      },
+      {
+        "text": "看到錯誤數字 → 廣告預算分配偏差",
+        "level": 0
+      },
+      {
+        "text": "業務",
+        "level": 0
+      },
+      {
+        "text": "依高估詢價量決定優先順序 → 資源錯置",
+        "level": 0
+      },
+      {
+        "text": "PM（我）",
+        "level": 0
+      },
+      {
+        "text": "定義指標 → 最先發現 19 倍差距",
+        "level": 0
+      },
+      {
+        "text": "▸  三個角色都是同一個壞指標的下游",
+        "level": 0
+      },
+      {
+        "text": "▸  修正指標 = 同時修正三個團隊的決策輸入",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "7",
+    "bullets": [
+      {
+        "text": "第二節 — 問題與背景",
+        "level": 0
+      },
+      {
+        "text": "我怎麼發現的 — 探索過程",
+        "level": 0
+      },
+      {
+        "text": "1",
+        "level": 0
+      },
+      {
+        "text": "從 GA4 拉取每頁觸發明細",
+        "level": 0
+      },
+      {
+        "text": "2",
+        "level": 0
+      },
+      {
+        "text": "按頁面排序 — 詢價頁出現 437 次",
+        "level": 0
+      },
+      {
+        "text": "3",
+        "level": 0
+      },
+      {
+        "text": "form_submit 總計 8,085 → 437/8,085 = 5.4%",
+        "level": 0
+      },
+      {
+        "text": "4",
+        "level": 0
+      },
+      {
+        "text": "交叉比對 LINE CTA 點擊 → 419 次真實詢價",
+        "level": 0
+      },
+      {
+        "text": "▸  在所有以 form_submit 代表詢價的報表加上警示註記",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "8",
+    "bullets": [
+      {
+        "text": "第二節 — 問題與背景",
+        "level": 0
+      },
+      {
+        "text": "問題框架",
+        "level": 0
+      },
+      {
+        "text": "如果 form_submit = 詢價 → 所有下游決策都是錯的",
+        "level": 0
+      },
+      {
+        "text": "▸  問題：GA4 內建事件觸發於任何表單互動 — 不只是詢價",
+        "level": 0
+      },
+      {
+        "text": "▸  影響：指標治理在源頭失效；報表層的篩選無法修復根本問題",
+        "level": 0
+      },
+      {
+        "text": "▸  HMW：將「詢價」重新定義為一組封閉的意圖訊號，消除歧義",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "9",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "方案比較",
+        "level": 0
+      },
+      {
+        "text": "方案",
+        "level": 0
+      },
+      {
+        "text": "定義",
+        "level": 0
+      },
+      {
+        "text": "成本",
+        "level": 0
+      },
+      {
+        "text": "準確性",
+        "level": 0
+      },
+      {
+        "text": "選擇？",
+        "level": 0
+      },
+      {
+        "text": "A — 內建",
+        "level": 0
+      },
+      {
+        "text": "form_submit 原樣",
+        "level": 0
+      },
+      {
+        "text": "無",
+        "level": 0
+      },
+      {
+        "text": "❌ 高估 19 倍",
+        "level": 0
+      },
+      {
+        "text": "B — 頁面篩選",
+        "level": 0
+      },
+      {
+        "text": "form_submit + 頁面=詢價",
+        "level": 0
+      },
+      {
+        "text": "低",
+        "level": 0
+      },
+      {
+        "text": "⚠️ 仍有雜訊",
+        "level": 0
+      },
+      {
+        "text": "C — 4 LINE CTA",
+        "level": 0
+      },
+      {
+        "text": "CHAT/HEADER/FOOTER/PRODUCT_MID",
+        "level": 0
+      },
+      {
+        "text": "中",
+        "level": 0
+      },
+      {
+        "text": "✅ 封閉定義",
+        "level": 0
+      },
+      {
+        "text": "✅ 選此",
+        "level": 0
+      },
+      {
+        "text": "▸  選項 C = 封閉定義：每個觸發都是已知意圖訊號",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "10",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "決策：為何選擇選項 C",
+        "level": 0
+      },
+      {
+        "text": "封閉定義：不是 4 個 LINE CTA 按鈕之一，就不是詢價。",
+        "level": 0
+      },
+      {
+        "text": "▸  設計上避免誤報 — 無需事後篩選",
+        "level": 0
+      },
+      {
+        "text": "▸  每個觸發都對應一個具體 UI 元素：CHAT / HEADER / FOOTER / PRODUCT_MID",
+        "level": 0
+      },
+      {
+        "text": "▸  排除 hover 事件：意圖 = 點擊，而非好奇瀏覽",
+        "level": 0
+      },
+      {
+        "text": "接受的取捨：若新增 LINE 入口但未更新事件架構，將漏計該入口。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "11",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "事件架構：4 個 LINE CTA 按鈕",
+        "level": 0
+      },
+      {
+        "text": "LINE_CHAT",
+        "level": 0
+      },
+      {
+        "text": "浮動聊天按鈕 — 全站可見",
+        "level": 0
+      },
+      {
+        "text": "LINE_HEADER",
+        "level": 0
+      },
+      {
+        "text": "頁首 CTA — 主導覽位置",
+        "level": 0
+      },
+      {
+        "text": "LINE_FOOTER",
+        "level": 0
+      },
+      {
+        "text": "頁尾 CTA — 頁面末端意圖",
+        "level": 0
+      },
+      {
+        "text": "LINE_PRODUCT_MID",
+        "level": 0
+      },
+      {
+        "text": "產品頁中段 CTA — 情境內",
+        "level": 0
+      },
+      {
+        "text": "明確排除 hover 事件 — 點擊 = 宣示意圖",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "12",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "系統架構",
+        "level": 0
+      },
+      {
+        "text": "追蹤層",
+        "level": 0
+      },
+      {
+        "text": "dataLayer → GTM (29 標籤 / 18 GA4 事件) → GA4",
+        "level": 0
+      },
+      {
+        "text": "取數層",
+        "level": 0
+      },
+      {
+        "text": "GA4 Data API（服務帳號）+ GSC API（OAuth）→ 36 個 JSON 檔",
+        "level": 0
+      },
+      {
+        "text": "呈現層",
+        "level": 0
+      },
+      {
+        "text": "9 分頁 HTML 儀表板（Plotly）— 編譯成品，無手動編輯",
+        "level": 0
+      },
+      {
+        "text": "治理層",
+        "level": 0
+      },
+      {
+        "text": "GTM MCP Server（15 工具）— 只讀 + 草稿，不可發布",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "13",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "資料流：36 個檔案 → 9 個分頁",
+        "level": 0
+      },
+      {
+        "text": "GA4 Data API + GSC API + GTM API",
+        "level": 0
+      },
+      {
+        "text": "↓  Python 腳本（30 / 90 / 180 天區間，抽樣旗標 + 配額節流）",
+        "level": 0
+      },
+      {
+        "text": "↓  36 個 JSON 檔案（每次執行自動審核新鮮度）",
+        "level": 0
+      },
+      {
+        "text": "↓  HTML 儀表板 — 9 個分頁由 Python 渲染，不手動編輯 HTML",
+        "level": 0
+      },
+      {
+        "text": "↓  20 項行動清單（優先序 / 佐證 / 驗收 / 負責人）",
+        "level": 0
+      },
+      {
+        "text": "▸  新鮮度檢查：比對檔案修改時間與預期週期 — 過期檔案記入審核日誌",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "14",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "技術決策 1：GTM MCP Server",
+        "level": 0
+      },
+      {
+        "text": "OAuth 範圍：tagmanager.readonly + tagmanager.edit.containers — 不含發布",
+        "level": 0
+      },
+      {
+        "text": "▸  15 個工具：查詢容器狀態、比對版本、寫入 workspace 草稿",
+        "level": 0
+      },
+      {
+        "text": "▸  能力最小化：在 OAuth 範圍層就不給發布 — 而非行為護欄",
+        "level": 0
+      },
+      {
+        "text": "▸  GTM 發布 = 不可逆地改變正式追蹤；追蹤錯誤 = 數據永久損壞",
+        "level": 0
+      },
+      {
+        "text": "最後一步留人工關卡 — AI 完成 80% 查詢與草稿，人工按發布。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "15",
+    "bullets": [
+      {
+        "text": "第三節 — 方法與設計",
+        "level": 0
+      },
+      {
+        "text": "技術決策 2：儀表板為編譯成品",
+        "level": 0
+      },
+      {
+        "text": "之前",
+        "level": 0
+      },
+      {
+        "text": "手動編輯 HTML → 程式碼與顯示不一致 → 靜默錯誤",
+        "level": 0
+      },
+      {
+        "text": "之後",
+        "level": 0
+      },
+      {
+        "text": "所有變更透過 Python 腳本 → HTML 是輸出非來源 → 無漂移",
+        "level": 0
+      },
+      {
+        "text": "▸  儀表板以 Claude Artifact（本地 HTML）部署 — 無伺服器依賴",
+        "level": 0
+      },
+      {
+        "text": "▸  每次資料更新時從頭重新產生 — 永遠同步",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "16",
+    "bullets": [
+      {
+        "text": "第四節 — 執行與風險",
+        "level": 0
+      },
+      {
+        "text": "上線策略：不允許靜默失敗",
+        "level": 0
+      },
+      {
+        "text": "1",
+        "level": 0
+      },
+      {
+        "text": "發布前讀取線上值",
+        "level": 0
+      },
+      {
+        "text": "2",
+        "level": 0
+      },
+      {
+        "text": "透過 MCP 寫入 workspace 草稿",
+        "level": 0
+      },
+      {
+        "text": "3",
+        "level": 0
+      },
+      {
+        "text": "人工審核差異 — 核准或捨棄",
+        "level": 0
+      },
+      {
+        "text": "4",
+        "level": 0
+      },
+      {
+        "text": "手動發布",
+        "level": 0
+      },
+      {
+        "text": "5",
+        "level": 0
+      },
+      {
+        "text": "發布後讀回 — 確認變更已生效",
+        "level": 0
+      },
+      {
+        "text": "▸  步驟 1 與 5 不可省略 — 是靜默失敗與可偵測失敗的分界",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "17",
+    "bullets": [
+      {
+        "text": "第四節 — 執行與風險",
+        "level": 0
+      },
+      {
+        "text": "風險矩陣",
+        "level": 0
+      },
+      {
+        "text": "風險",
+        "level": 0
+      },
+      {
+        "text": "嚴重度",
+        "level": 0
+      },
+      {
+        "text": "緩解方案",
+        "level": 0
+      },
+      {
+        "text": "錯誤指標定義",
+        "level": 0
+      },
+      {
+        "text": "高",
+        "level": 0
+      },
+      {
+        "text": "封閉事件集（4 LINE CTA）+ 標注所有現有報表",
+        "level": 0
+      },
+      {
+        "text": "儀表板資料過期",
+        "level": 0
+      },
+      {
+        "text": "中",
+        "level": 0
+      },
+      {
+        "text": "每次執行審核 36 檔新鮮度；過期 = 標記警示",
+        "level": 0
+      },
+      {
+        "text": "AI 發布錯誤設定",
+        "level": 0
+      },
+      {
+        "text": "高",
+        "level": 0
+      },
+      {
+        "text": "OAuth 範圍不含發布 — 能力底限而非護欄",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "18",
+    "bullets": [
+      {
+        "text": "第四節 — 執行與風險",
+        "level": 0
+      },
+      {
+        "text": "驗收：我如何驗證每個分頁",
+        "level": 0
+      },
+      {
+        "text": "▸  36 檔新鮮度檢查：檔案修改時間 vs 預期週期 → 過期檔案標記",
+        "level": 0
+      },
+      {
+        "text": "▸  跨源日期對齊：儀表板渲染前確認 GA4 與 GSC 日期範圍一致",
+        "level": 0
+      },
+      {
+        "text": "▸  抽樣旗標檢查：GA4 回傳 isDataSampled=true 時在 UI 標示 ⚠️",
+        "level": 0
+      },
+      {
+        "text": "三級資料可信度標記：",
+        "level": 0
+      },
+      {
+        "text": "✅  API 直接回傳，未抽樣 — 已驗證",
+        "level": 0
+      },
+      {
+        "text": "⚠️  GA4 抽樣 — 僅供趨勢參考",
+        "level": 0
+      },
+      {
+        "text": "📌  使用者回報 — 明確標示",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "19",
+    "bullets": [
+      {
+        "text": "第四節 — 執行與風險",
+        "level": 0
+      },
+      {
+        "text": "誠實缺口 — 這套系統不追蹤的事",
+        "level": 0
+      },
+      {
+        "text": "⚠️  儀表板本身沒有任何自我監測分析",
+        "level": 0
+      },
+      {
+        "text": "▸  沒有追蹤誰在使用儀表板、哪些分頁被查看、行動清單是否被執行",
+        "level": 0
+      },
+      {
+        "text": "▸  定義了 20 項行動清單 — 無一追蹤執行狀態",
+        "level": 0
+      },
+      {
+        "text": "▸  這是已知缺口，非疏漏 — 自我監測是下一階段工作",
+        "level": 0
+      },
+      {
+        "text": "為何主動說明：不清楚自身量測邊界的 PM 本身就是一個風險。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "20",
+    "bullets": [
+      {
+        "text": "第四節 — 執行與風險",
+        "level": 0
+      },
+      {
+        "text": "前 → 後",
+        "level": 0
+      },
+      {
+        "text": "之前",
+        "level": 0
+      },
+      {
+        "text": "▸  form_submit = '詢價'（8,085次/90天）",
+        "level": 0
+      },
+      {
+        "text": "▸  搜尋欄 + 篩選器 + 電子報 + 真實詢價 共用同一指標",
+        "level": 0
+      },
+      {
+        "text": "▸  無法查看每個觸發器的明細",
+        "level": 0
+      },
+      {
+        "text": "之後",
+        "level": 0
+      },
+      {
+        "text": "▸  4 個 LINE CTA 點擊 = 詢價（419次/90天）",
+        "level": 0
+      },
+      {
+        "text": "▸  每個觸發器對應唯一的意圖訊號",
+        "level": 0
+      },
+      {
+        "text": "▸  儀表板分頁 3 顯示每個按鈕明細",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "21",
+    "bullets": [
+      {
+        "text": "第五節 — 成果",
+        "level": 0
+      },
+      {
+        "text": "北極星指標 + KPI 框架",
+        "level": 0
+      },
+      {
+        "text": "⭐  北極星：每千次工作階段的 LINE 詢價率",
+        "level": 0
+      },
+      {
+        "text": "▸  各頁點閱率 — 哪些內容驅動 LINE CTA 點擊",
+        "level": 0
+      },
+      {
+        "text": "▸  搜尋查詢覆蓋率 — 詢價意圖查詢是否有排名？",
+        "level": 0
+      },
+      {
+        "text": "▸  廣告頻道效率 — 每次已驗證 LINE 詢價點擊成本",
+        "level": 0
+      },
+      {
+        "text": "所有 KPI 使用 4 個 LINE CTA 事件作為共同分母 — 完全不使用 form_submit。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "22",
+    "bullets": [
+      {
+        "text": "第五節 — 成果",
+        "level": 0
+      },
+      {
+        "text": "成果",
+        "level": 0
+      },
+      {
+        "text": "29",
+        "level": 0
+      },
+      {
+        "text": "GTM 標籤（0殭屍）",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "GA4 事件標籤",
+        "level": 0
+      },
+      {
+        "text": "20",
+        "level": 0
+      },
+      {
+        "text": "行動清單\n（優先序 / 佐證 / 驗收 / 負責人）",
+        "level": 0
+      },
+      {
+        "text": "36",
+        "level": 0
+      },
+      {
+        "text": "自動審核檔案",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "23",
+    "bullets": [
+      {
+        "text": "第五節 — 成果",
+        "level": 0
+      },
+      {
+        "text": "商業影響",
+        "level": 0
+      },
+      {
+        "text": "▸  決策框架重建：詢價 = 4 個 LINE CTA 點擊，已文件化並強制執行",
+        "level": 0
+      },
+      {
+        "text": "▸  指標治理：所有以 form_submit 代表詢價的報表均已加上警示標注",
+        "level": 0
+      },
+      {
+        "text": "▸  作業覆蓋：20 項行動清單，每項含優先序、佐證、驗收標準、負責人",
+        "level": 0
+      },
+      {
+        "text": "不宣稱轉換率提升。這是量測基礎設施 — 價值在於「問題現在可以被回答」。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "24",
+    "bullets": [
+      {
+        "text": "第五節 — 成果",
+        "level": 0
+      },
+      {
+        "text": "誠實邊界",
+        "level": 0
+      },
+      {
+        "text": "⚠️  這個專案沒有的東西",
+        "level": 0
+      },
+      {
+        "text": "▸  無上線後的業務成效指標（轉換率、營收提升）",
+        "level": 0
+      },
+      {
+        "text": "▸  無執行追蹤 — 20 項行動清單已定義，無一追蹤完成狀態",
+        "level": 0
+      },
+      {
+        "text": "▸  僅有草稿 workspace — 每次變更需人工核准才上線",
+        "level": 0
+      },
+      {
+        "text": "明確陳述這些邊界是 PM 的工作 — 不是工程師的。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "25",
+    "bullets": [
+      {
+        "text": "第六節 — PM 能力",
+        "level": 0
+      },
+      {
+        "text": "PM 能力：指標治理",
+        "level": 0
+      },
+      {
+        "text": "發現 19 倍高估 → 重新定義詢價 → 標注每一個下游報表",
+        "level": 0
+      },
+      {
+        "text": "▸  不從「GA4 能追什麼」開始 — 從「這個指標服務哪個決策」開始",
+        "level": 0
+      },
+      {
+        "text": "▸  透過逐頁觸發明細審計發現差距 — 系統性審計，非偶然",
+        "level": 0
+      },
+      {
+        "text": "▸  封閉定義防止指標漂移：任何新 LINE 入口都必須先更新事件架構",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "26",
+    "bullets": [
+      {
+        "text": "第六節 — PM 能力",
+        "level": 0
+      },
+      {
+        "text": "PM 能力：AI 風險設計",
+        "level": 0
+      },
+      {
+        "text": "OAuth 範圍 = 能力底限，非上限。範圍允許刪除，但不建此工具。",
+        "level": 0
+      },
+      {
+        "text": "▸  設計原則：可逆動作 → 自動化；不可逆動作 → 人工關卡",
+        "level": 0
+      },
+      {
+        "text": "▸  GTM 發布在基礎設施層就排除 — 而非對 AI 的提示詞指令",
+        "level": 0
+      },
+      {
+        "text": "▸  錯誤草稿留在 workspace（可丟棄）— 錯誤發布永久損壞正式資料",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "27",
+    "bullets": [
+      {
+        "text": "第六節 — PM 能力",
+        "level": 0
+      },
+      {
+        "text": "跨部門：誰看什麼",
+        "level": 0
+      },
+      {
+        "text": "行銷",
+        "level": 0
+      },
+      {
+        "text": "讀取儀表板\n分頁 1-4（流量、詢價、CTR）",
+        "level": 0
+      },
+      {
+        "text": "PM（我）",
+        "level": 0
+      },
+      {
+        "text": "定義事件、設定 KPI\n擁有事件架構與行動清單",
+        "level": 0
+      },
+      {
+        "text": "工程師",
+        "level": 0
+      },
+      {
+        "text": "實作 GTM 標籤\n發布前審核 workspace 草稿",
+        "level": 0
+      },
+      {
+        "text": "▸  三個角色使用相同資料管線 — 單一真實來源防止版本漂移",
+        "level": 0
+      },
+      {
+        "text": "▸  PM 是商業問題（行銷）與實作（工程師）之間的橋梁",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "28",
+    "bullets": [
+      {
+        "text": "第六節 — PM 能力",
+        "level": 0
+      },
+      {
+        "text": "Top 5 面試問答",
+        "level": 0
+      },
+      {
+        "text": "Q1: 商業成效？",
+        "level": 0
+      },
+      {
+        "text": "無轉換率數字 — 這是量測基礎設施。價值 = 問題現在可以被回答。",
+        "level": 0
+      },
+      {
+        "text": "Q2: 為何 MCP 不含發布？",
+        "level": 0
+      },
+      {
+        "text": "GTM 發布不可逆；追蹤錯誤 = 資料永久損壞。能力底限設計。",
+        "level": 0
+      },
+      {
+        "text": "Q3: 19倍高估 — 怎麼發現的？",
+        "level": 0
+      },
+      {
+        "text": "逐頁觸發明細審計。詢價頁僅佔 form_submit 的 5.4%。",
+        "level": 0
+      },
+      {
+        "text": "Q4: 別人能接手嗎？",
+        "level": 0
+      },
+      {
+        "text": "儀表板與腳本可以；MCP 意圖必須文件化 — 不含發布的原因要寫進文件才能存活交接。",
+        "level": 0
+      },
+      {
+        "text": "Q5: 重做會改什麼？",
+        "level": 0
+      },
+      {
+        "text": "先定義「可信資料」標準；埋點前先做利害關係人訪談。",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "29",
+    "bullets": [
+      {
+        "text": "第七節 — 附錄",
+        "level": 0
+      },
+      {
+        "text": "截圖（待置入）",
+        "level": 0
+      },
+      {
+        "text": "[截圖待置入]",
+        "level": 0
+      },
+      {
+        "text": "儀表板 — 分頁 1：GA4 概覽（9分頁 HTML）",
+        "level": 0
+      },
+      {
+        "text": "[截圖待置入]",
+        "level": 0
+      },
+      {
+        "text": "GTM 容器 — 29 標籤明細",
+        "level": 0
+      },
+      {
+        "text": "[截圖待置入]",
+        "level": 0
+      },
+      {
+        "text": "行動清單 — 20 行 × 6 欄位",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "title": "30",
+    "bullets": [
+      {
+        "text": "第七節 — 附錄",
+        "level": 0
+      },
+      {
+        "text": "技術附錄",
+        "level": 0
+      },
+      {
+        "text": "GTM 容器明細",
+        "level": 0
+      },
+      {
+        "text": "GA4 事件標籤",
+        "level": 0
+      },
+      {
+        "text": "18",
+        "level": 0
+      },
+      {
+        "text": "Google Ads 標籤",
+        "level": 0
+      },
+      {
+        "text": "7",
+        "level": 0
+      },
+      {
+        "text": "設定標籤",
+        "level": 0
+      },
+      {
+        "text": "4",
+        "level": 0
+      },
+      {
+        "text": "合計",
+        "level": 0
+      },
+      {
+        "text": "29",
+        "level": 0
+      },
+      {
+        "text": "資料檔案清單（節錄）",
+        "level": 0
+      },
+      {
+        "text": "ga4_traffic_30d.json",
+        "level": 0
+      },
+      {
+        "text": "ga4_events_90d.json",
+        "level": 0
+      },
+      {
+        "text": "gsc_queries_30d.json",
+        "level": 0
+      },
+      {
+        "text": "gsc_pages_90d.json",
+        "level": 0
+      },
+      {
+        "text": "gtm_container_snapshot.json",
+        "level": 0
+      },
+      {
+        "text": "action_items.json",
+        "level": 0
+      },
+      {
+        "text": "...再加 30 個檔案（共 36 個）",
+        "level": 0
+      }
+    ]
+  }
+]

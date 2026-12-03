@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deck Viewer</title>
+<style>
+  :root {
+    --bg: #0d1117; --bg2: #161b22; --border: #30363d;
+    --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+  /* TOP BAR */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 20px; height: 52px; border-bottom: 1px solid var(--border);
+    background: var(--bg2); flex-shrink: 0; gap: 12px;
+  }
+  .topbar-left { display: flex; align-items: center; gap: 12px; }
+  .back-btn { color: var(--muted); text-decoration: none; font-size: 20px; padding: 4px; transition: color .2s; }
+  .back-btn:hover { color: var(--text); }
+  .deck-title { font-size: 14px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 300px; }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .lang-toggle { display: flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+  .lang-opt { padding: 5px 10px; font-size: 12px; cursor: pointer; color: var(--muted); background: transparent; border: none; transition: all .15s; }
+  .lang-opt.active { background: var(--accent); color: #0d1117; font-weight: 600; }
+  .fullscreen-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; transition: all .2s; }
+  .fullscreen-btn:hover { color: var(--text); border-color: var(--text); }
+
+  /* SLIDE AREA */
+  .slide-area {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden; background: #000;
+    cursor: pointer;
+  }
+  .slide-img {
+    max-width: 100%; max-height: 100%; object-fit: contain;
+    transition: opacity .15s;
+    user-select: none;
+  }
+  .slide-img.hidden { opacity: 0; }
+
+  /* PREV / NEXT ZONES */
+  .nav-zone {
+    position: absolute; top: 0; height: 100%; width: 20%;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity .2s; cursor: pointer;
+  }
+  .nav-zone:hover { opacity: 1; }
+  .nav-zone.prev { left: 0; background: linear-gradient(to right, rgba(0,0,0,.5), transparent); }
+  .nav-zone.next { right: 0; background: linear-gradient(to left, rgba(0,0,0,.5), transparent); }
+  .nav-arrow { font-size: 32px; color: rgba(255,255,255,.8); }
+
+  /* BOTTOM BAR */
+  .bottombar {
+    display: flex; align-items: center; justify-content: center;
+    gap: 16px; padding: 10px 20px; height: 48px;
+    border-top: 1px solid var(--border); background: var(--bg2); flex-shrink: 0;
+  }
+  .slide-counter { font-size: 13px; color: var(--muted); min-width: 60px; text-align: center; }
+  .progress { flex: 1; max-width: 300px; height: 3px; background: var(--border); border-radius: 2px; overflow: hidden; }
+  .progress-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width .2s; }
+  .nav-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); width: 32px; height: 32px; border-radius: 6px; cursor: pointer; font-size: 14px; display: flex; align-items: center; justify-content: center; transition: all .15s; }
+  .nav-btn:hover:not(:disabled) { background: var(--bg2); color: var(--text); border-color: var(--text); }
+  .nav-btn:disabled { opacity: .3; cursor: default; }
+
+  /* LOADING */
+  .loading { position: absolute; color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 600px) {
+    .deck-title { max-width: 150px; }
+    .topbar { padding: 0 12px; }
+    .nav-zone { width: 15%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-left">
+    <a href="index.html" class="back-btn">←</a>
+    <div class="deck-title" id="deck-title">Loading...</div>
+  </div>
+  <div class="topbar-right">
+    <div class="lang-toggle">
+      <button class="lang-opt" id="btn-en" onclick="setLang('en')">EN</button>
+      <button class="lang-opt" id="btn-zh" onclick="setLang('zh')">中文</button>
+    </div>
+    <button class="fullscreen-btn" onclick="toggleFullscreen()">⛶ Fullscreen</button>
+  </div>
+</div>
+
+<div class="slide-area" id="slide-area">
+  <span class="loading" id="loading">Loading slides...</span>
+  <img class="slide-img hidden" id="slide-img" alt="Slide">
+  <div class="nav-zone prev" onclick="prevSlide()"><span class="nav-arrow">‹</span></div>
+  <div class="nav-zone next" onclick="nextSlide()"><span class="nav-arrow">›</span></div>
+</div>
+
+<div class="bottombar">
+  <button class="nav-btn" id="btn-prev" onclick="prevSlide()">‹</button>
+  <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+  <div class="slide-counter" id="slide-counter">— / —</div>
+  <button class="nav-btn" id="btn-next" onclick="nextSlide()">›</button>
+</div>
+
+<script>
+const params = new URLSearchParams(location.search);
+let deckId = params.get('deck') || '01-ga4-gsc';
+let lang = params.get('lang') || 'en';
+let currentSlide = 1;
+let totalSlides = 0;
+let deckMeta = null;
+let preloaded = {};
+
+async function init() {
+  const res = await fetch('decks/decks.json');
+  const decks = await res.json();
+  deckMeta = decks.find(d => d.id === deckId);
+  if (!deckMeta) { document.getElementById('loading').textContent = 'Deck not found.'; return; }
+
+  document.title = lang === 'en' ? deckMeta.title_en : deckMeta.title_zh;
+  document.getElementById('deck-title').textContent = lang === 'en' ? deckMeta.title_en : deckMeta.title_zh;
+
+  totalSlides = lang === 'en' ? deckMeta.slides_en : deckMeta.slides_zh;
+
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+
+  await loadSlide(1);
+  preloadAhead();
+}
+
+function slideUrl(n) {
+  return `decks/${deckId}/${lang}/slide-${String(n).padStart(2,'0')}.png`;
+}
+
+async function loadSlide(n) {
+  if (n < 1 || n > totalSlides) return;
+  currentSlide = n;
+  updateUI();
+
+  const img = document.getElementById('slide-img');
+  const loading = document.getElementById('loading');
+
+  if (preloaded[n]) {
+    img.src = preloaded[n].src;
+    img.classList.remove('hidden');
+    loading.style.display = 'none';
+    return;
+  }
+
+  img.classList.add('hidden');
+  loading.style.display = 'block';
+  loading.textContent = `Loading slide ${n}...`;
+
+  const url = slideUrl(n);
+  const image = new Image();
+  image.onload = () => {
+    preloaded[n] = image;
+    img.src = url;
+    img.classList.remove('hidden');
+    loading.style.display = 'none';
+    preloadAhead();
+  };
+  image.onerror = () => {
+    loading.textContent = `Slide ${n} not found. (PNG not generated yet)`;
+  };
+  image.src = url;
+}
+
+function preloadAhead() {
+  for (let i = currentSlide + 1; i <= Math.min(currentSlide + 3, totalSlides); i++) {
+    if (!preloaded[i]) {
+      const img = new Image();
+      img.src = slideUrl(i);
+      img.onload = () => { preloaded[i] = img; };
+    }
+  }
+}
+
+function updateUI() {
+  document.getElementById('slide-counter').textContent = `${currentSlide} / ${totalSlides}`;
+  document.getElementById('progress-fill').style.width = `${(currentSlide / totalSlides) * 100}%`;
+  document.getElementById('btn-prev').disabled = currentSlide <= 1;
+  document.getElementById('btn-next').disabled = currentSlide >= totalSlides;
+}
+
+function prevSlide() { if (currentSlide > 1) loadSlide(currentSlide - 1); }
+function nextSlide() { if (currentSlide < totalSlides) loadSlide(currentSlide + 1); }
+
+function setLang(l) {
+  lang = l;
+  preloaded = {};
+  currentSlide = 1;
+  totalSlides = l === 'en' ? deckMeta.slides_en : deckMeta.slides_zh;
+  document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  document.getElementById('btn-zh').classList.toggle('active', l === 'zh');
+  history.replaceState(null, '', `?deck=${deckId}&lang=${l}`);
+  loadSlide(1);
+}
+
+function toggleFullscreen() {
+  if (!document.fullscreenElement) {
+    document.getElementById('slide-area').requestFullscreen();
+  } else {
+    document.exitFullscreen();
+  }
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') nextSlide();
+  if (e.key === 'ArrowLeft'  || e.key === 'ArrowUp')   prevSlide();
+  if (e.key === 'f' || e.key === 'F') toggleFullscreen();
+});
+
+// Touch swipe
+let touchX = 0;
+document.getElementById('slide-area').addEventListener('touchstart', e => { touchX = e.touches[0].clientX; });
+document.getElementById('slide-area').addEventListener('touchend', e => {
+  const dx = touchX - e.changedTouches[0].clientX;
+  if (Math.abs(dx) > 50) dx > 0 ? nextSlide() : prevSlide();
+});
+
+init();
+</script>
+</body>
+</html>

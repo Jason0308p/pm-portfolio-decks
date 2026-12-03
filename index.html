@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jason Chen | PM Portfolio</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --bg2: #161b22;
+    --bg3: #21262d;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; min-height: 100vh; }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(13,17,23,0.85); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 32px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px;
+  }
+  .nav-logo { font-size: 15px; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 10px; }
+  .nav-logo span { color: var(--muted); font-weight: 400; }
+  .nav-links { display: flex; gap: 24px; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color .2s; }
+  .nav-links a:hover { color: var(--text); }
+
+  /* HERO */
+  .hero {
+    padding: 80px 32px 60px;
+    max-width: 900px; margin: 0 auto;
+  }
+  .hero h1 { font-size: 42px; font-weight: 700; line-height: 1.2; margin-bottom: 16px; }
+  .hero h1 span { color: var(--accent); }
+  .hero p { font-size: 17px; color: var(--muted); line-height: 1.6; max-width: 600px; }
+  .hero-tags { margin-top: 20px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .tag { background: var(--bg3); border: 1px solid var(--border); border-radius: 20px; padding: 4px 12px; font-size: 12px; color: var(--muted); }
+
+  /* GRID */
+  .decks-section { padding: 0 32px 80px; max-width: 1100px; margin: 0 auto; }
+  .section-title { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .decks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+
+  /* CARD */
+  .deck-card {
+    background: var(--bg2); border: 1px solid var(--border); border-radius: 12px;
+    overflow: hidden; cursor: pointer;
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+    text-decoration: none; color: inherit;
+    display: flex; flex-direction: column;
+  }
+  .deck-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,.4); border-color: var(--accent); }
+  .card-accent { height: 4px; }
+  .card-body { padding: 24px; flex: 1; }
+  .card-tags { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+  .card-tag { background: var(--bg3); border: 1px solid var(--border); border-radius: 4px; padding: 2px 8px; font-size: 11px; color: var(--muted); }
+  .card-title { font-size: 17px; font-weight: 600; margin-bottom: 8px; line-height: 1.3; }
+  .card-tagline { font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .card-footer { padding: 16px 24px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
+  .lang-toggle { display: flex; gap: 6px; }
+  .lang-btn {
+    padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 500; cursor: pointer;
+    border: 1px solid var(--border); background: transparent; color: var(--muted);
+    transition: all .2s; text-decoration: none;
+  }
+  .lang-btn:hover, .lang-btn.active { background: var(--accent); border-color: var(--accent); color: #0d1117; }
+  .open-btn { font-size: 12px; color: var(--accent); display: flex; align-items: center; gap: 4px; }
+  .open-btn::after { content: '→'; }
+
+  /* FOOTER */
+  footer { border-top: 1px solid var(--border); padding: 32px; text-align: center; color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 600px) {
+    nav { padding: 0 16px; }
+    .hero { padding: 48px 16px 40px; }
+    .hero h1 { font-size: 28px; }
+    .decks-section { padding: 0 16px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Jason Chen <span>| PM Portfolio</span></div>
+  <div class="nav-links">
+    <a href="https://portfolio-demo-3pp.pages.dev" target="_blank">Portfolio Site</a>
+    <a href="https://schooling.jason0308p.workers.dev" target="_blank">Schooling</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>PM Case Studies<br><span>& Project Decks</span></h1>
+  <p>Six production projects across AI, MarTech, and e-commerce. Each deck shows the problem, the decision, the architecture, and the numbers — including what failed and why.</p>
+  <div class="hero-tags">
+    <span class="tag">AI Product</span>
+    <span class="tag">MarTech & Analytics</span>
+    <span class="tag">E-commerce Operations</span>
+    <span class="tag">System Design</span>
+    <span class="tag">Data Governance</span>
+  </div>
+</div>
+
+<div class="decks-section">
+  <div class="section-title">6 Projects</div>
+  <div class="decks-grid" id="decks-grid">
+    <!-- populated by JS -->
+  </div>
+</div>
+
+<footer>
+  Jason Chen · Technical PM · AI × MarTech × E-commerce
+</footer>
+
+<script>
+fetch('decks/decks.json')
+  .then(r => r.json())
+  .then(decks => {
+    const grid = document.getElementById('decks-grid');
+    decks.forEach(d => {
+      grid.innerHTML += `
+        <div class="deck-card" onclick="open('viewer.html?deck=${d.id}&lang=en','_self')">
+          <div class="card-accent" style="background:${d.color}"></div>
+          <div class="card-body">
+            <div class="card-tags">
+              ${d.tags.map(t => `<span class="card-tag">${t}</span>`).join('')}
+            </div>
+            <div class="card-title" id="title-${d.id}">${d.title_en}</div>
+            <div class="card-tagline" id="tagline-${d.id}">${d.tagline_en}</div>
+          </div>
+          <div class="card-footer">
+            <div class="lang-toggle">
+              <a class="lang-btn active" href="viewer.html?deck=${d.id}&lang=en" onclick="event.stopPropagation()">EN</a>
+              <a class="lang-btn" href="viewer.html?deck=${d.id}&lang=zh" onclick="event.stopPropagation()">中文</a>
+            </div>
+            <div class="open-btn">View deck</div>
+          </div>
+        </div>`;
+    });
+  });
+</script>
+</body>
+</html>

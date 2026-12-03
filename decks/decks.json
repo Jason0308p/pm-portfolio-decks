@@ -1,0 +1,68 @@
+[
+  {
+    "id": "01-ga4-gsc",
+    "title_en": "GA4 × GSC Analytics Pipeline",
+    "title_zh": "GA4×GSC 跨源數據儀表板",
+    "tagline_en": "Rebuilt conversion truth from 19× over-counted GA4 data",
+    "tagline_zh": "發現詢價指標被高估19倍，重建指標體系",
+    "tags": ["MarTech", "Analytics", "GTM"],
+    "color": "#00b4d8",
+    "slides_en": 8,
+    "slides_zh": 8
+  },
+  {
+    "id": "02-taiwan-stock",
+    "title_en": "Taiwan Stock Sentiment Analytics",
+    "title_zh": "台股輿情分析系統",
+    "tagline_en": "185 daily reports, 9 sources, 6 months uninterrupted",
+    "tagline_zh": "185份日報，9個來源，連續運作6個月",
+    "tags": ["AI", "Pipeline", "Data"],
+    "color": "#06d6a0",
+    "slides_en": 8,
+    "slides_zh": 8
+  },
+  {
+    "id": "03-schooling",
+    "title_en": "Schooling — Interactive Learning Platform",
+    "title_zh": "Schooling — 職場技能學習平台",
+    "tagline_en": "Zero-backend SQL & analytics learning. 18 courses, 332 questions.",
+    "tagline_zh": "純靜態、零安裝，18門課 / 332題 / 線上可用",
+    "tags": ["0→1", "Education", "Product"],
+    "color": "#f72585",
+    "slides_en": 8,
+    "slides_zh": 8
+  },
+  {
+    "id": "04-shopify",
+    "title_en": "Shopify Search Governance & Ops Automation",
+    "title_zh": "Shopify 搜尋治理與營運自動化",
+    "tagline_en": "14,317 products, search results −35%, compliance automation",
+    "tagline_zh": "14,317件商品，搜尋結果-35%，BSMI合規自動化",
+    "tags": ["E-commerce", "Ops", "Shopify"],
+    "color": "#ff6b35",
+    "slides_en": 8,
+    "slides_zh": 8
+  },
+  {
+    "id": "05-line-ai",
+    "title_en": "LINE AI Pricing Assistant",
+    "title_zh": "LINE AI 報價客服原型",
+    "tagline_en": "RAG prototype halted by principled data quality decision",
+    "tagline_zh": "四層檢索階梯，因資料品質不足主動喊停",
+    "tags": ["AI", "RAG", "Product Decision"],
+    "color": "#8338ec",
+    "slides_en": 8,
+    "slides_zh": 8
+  },
+  {
+    "id": "06-portfolio-demo",
+    "title_en": "Portfolio Demo Site",
+    "title_zh": "作品集展示站",
+    "tagline_en": "Security boundary fix: whitelist deploy replaced open upload",
+    "tagline_zh": "白名單發布修復安全邊界，8條真實除錯紀錄",
+    "tags": ["Frontend", "Security", "Portfolio"],
+    "color": "#4361ee",
+    "slides_en": 8,
+    "slides_zh": 8
+  }
+]

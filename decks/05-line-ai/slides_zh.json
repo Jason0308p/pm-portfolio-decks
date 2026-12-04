@@ -10,7 +10,8 @@
         "text": "AI  |  RAG  |  產品決策  |  B2B",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "目錄",
@@ -43,11 +44,13 @@
         "text": "7  附錄 — 截圖、Schema、檢索細節",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "一頁總覽",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "背景：B2B 客製化禮贈品報價",
@@ -64,7 +67,8 @@
         "text": "主要渠道：LINE 官方帳號是主要客戶接觸點；幾乎所有詢問都是「這個多少錢？」",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "問題：報價既慢又危險",
@@ -81,11 +85,13 @@
         "text": "零容錯要求：問題不能定義為「回應更快」，必須定義為「在不可錯報價格的前提下，能自動回答多少比例的詢價？」",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "利害關係人地圖",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "發現：盤點詢價流程",
@@ -102,15 +108,18 @@
         "text": "關鍵發現：資料完備度從未被量化過 — 這個 2.45% 數字成為所有後續決策的轉折點",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "問題框架：速度 vs. 安全",
-    "bullets": []
+    "bullets": [],
+    "type": "comparison"
   },
   {
     "title": "方案比較",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "決策：混合 RAG 加價格隔離",
@@ -127,11 +136,13 @@
         "text": "無精確 SKU 命中 → 拒答並轉人工。這是架構層的限制，不是提示詞裡的一句叮嚀。",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "四層降級檢索",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "系統架構",
@@ -152,11 +163,13 @@
         "text": "LINE → Webhook → HMAC 驗簽 → Debounce → 路由器 → 四層降級 → 價格閘 → Gemini 模板 → 回覆",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "價格隔離設計",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "轉人工設計：這是核心功能，不是備援",
@@ -173,11 +186,13 @@
         "text": "設計原則：知道何時閉嘴的系統，比覆蓋率高但偶爾猜錯的系統更有價值。業務信任它，才會真正用它。",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "防幻覺三層機制",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "測試設計：/test-chat 與正式邏輯共用",
@@ -194,11 +209,13 @@
         "text": "pytest 38 passed / 1 failed（自測值；所有 session 均為模擬流量，非真實 LINE 使用者）",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "風險：測試 / 正式邏輯共用",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "已知安全缺口：驗簽繞過",
@@ -215,7 +232,8 @@
         "text": "狀態：已文件化；修正方式為啟動時要求 LINE_CHANNEL_SECRET，缺少則 fail-fast — 喊停決定前未實作",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "⛔ 喊停決定：為什麼我停下來",
@@ -232,11 +250,13 @@
         "text": "產品判斷：停下來 IS 正確決定。在 B2B 情境中推出一個會錯報價格的系統，比不推出更糟。喊停是我提出的建議，有佐證資料。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "刻意不做的部分（有意識的範疇決策）",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "北極星指標",
@@ -253,11 +273,13 @@
         "text": "誠實立場：原型在喊停前，沒有任何這些指標得到真實流量的量測",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "成果：原型已驗證",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "商業影響：避免推出一個有問題的系統",
@@ -274,11 +296,13 @@
         "text": "揭露了：上游資料品質缺口（2.45% 精確覆蓋率） — 這個發現本身對運營部門就有獨立的行動價值，不依賴 AI 專案",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "誠實邊界：這是什麼，不是什麼",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "PM 能力展示：零容錯需求定義",
@@ -295,7 +319,8 @@
         "text": "轉人工是不可協商的：100% 無覆蓋案例必須轉人工，絕不允許任何推測式 AI 答案通過",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "PM 能力展示：有原則的喊停",
@@ -312,15 +337,18 @@
         "text": "如果重做：資料完備度門檻會是第一步 — 在寫任何檢索邏輯之前，先量測「有多少比例的詢價量有完整的可安全報價資料」",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "跨部門協作說明",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "高頻面試題 Top 5 Q&A",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "截圖",
@@ -337,10 +365,12 @@
         "text": "【預留位置：架構圖或 LINE webhook 流程圖】",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "附錄：技術細節",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   }
 ]

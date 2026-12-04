@@ -14,7 +14,8 @@
         "text": "Jason · 2026",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "Table of Contents",
@@ -47,7 +48,8 @@
         "text": "7  Appendix ·················· Slide 29–30",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Project at a Glance",
@@ -83,8 +85,17 @@
       {
         "text": "6 Mo",
         "level": 0
+      },
+      {
+        "text": "Continuous Run",
+        "level": 0
+      },
+      {
+        "text": "Running since 2026-05-21  ·  13 D1 tables synced  ·  Email OTP + HMAC-signed sessions",
+        "level": 0
       }
-    ]
+    ],
+    "type": "numbers"
   },
   {
     "title": "§2  Problem & Context",
@@ -109,7 +120,8 @@
         "text": "⚠  Chinese financial irony: '這價位也敢追' (you dare chase at this price?) — keywords show neutral, context is bearish.",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "The Problem",
@@ -134,7 +146,8 @@
         "text": "Decision frame:  Can tolerate imprecise per-post scoring  ·  Cannot tolerate data gaps  ·  Cannot tolerate runaway cost",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "Stakeholder Map",
@@ -159,7 +172,8 @@
         "text": "PM skill demonstrated: defining the smallest solvable problem given real resource constraints",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Discovery",
@@ -192,7 +206,8 @@
         "text": "Good digest definition: 5 time windows (today / 3d / 7d / 30d / 60d), per-stock + per-sector, trend direction, not absolute score",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Problem Frame",
@@ -217,7 +232,8 @@
         "text": "Key design constraint: 'one missing source today' is acceptable; 'no report today' is not.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "§3  Approach & Design",
@@ -242,7 +258,8 @@
         "text": "Decision driver: cost must be manageable for a solo personal project running every day indefinitely.",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "Decision: Rule-First Because Cost Matters",
@@ -267,7 +284,8 @@
         "text": "Design intent: rule layer handles the cheap cases, model handles what it's actually good at.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "⚠  HYPOTHESIS FAILURE  —  The Most Important Slide",
@@ -300,7 +318,8 @@
         "text": "⚑  I stopped using '60–80% savings' anywhere because it was an unmet estimate.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Architecture",
@@ -329,7 +348,8 @@
         "text": "[Sched]    APScheduler — 5 intervals per day: today / 3d / 7d / 30d / 60d",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Data Flow & Failure Isolation",
@@ -358,7 +378,8 @@
         "text": "Philosophy: 'missing one source today' is acceptable; 'no report today' is a system failure.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Technical Decision 1 — YouTube Quota Bug",
@@ -387,7 +408,8 @@
         "text": "PM lesson: document each dead-end before the next hypothesis. Prevents revisiting the same wrong path.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Technical Decision 2 — Cost Optimization",
@@ -412,7 +434,8 @@
         "text": "Important distinction: per-call overhead dropped 80%, not total token volume — be precise when asked.",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "§4  Execution & Risk",
@@ -437,7 +460,8 @@
         "text": "Design principle: capability-minimization over behavior-limiting. The serverless layer cannot do what it doesn't have access to.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Risk Register",
@@ -466,7 +490,8 @@
         "text": "Active monitoring: each daily run logs source health; gaps visible in report coverage.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Testing & Validation",
@@ -491,7 +516,8 @@
         "text": "If this were a commercial product: labeling 200–300 posts for direction agreement rate would be a launch prerequisite.",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "Failure Case — YouTube Quota (Full Timeline)",
@@ -520,7 +546,8 @@
         "text": "Learning: document and close each dead-end before forming the next hypothesis. This prevents cycling.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "What Changed — Before & After",
@@ -545,7 +572,8 @@
         "text": "PM discipline: measure the actual lever, not the designed-for lever.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "§5  Results",
@@ -574,7 +602,8 @@
         "text": "If going commercial: accuracy benchmark on 200+ labeled posts would be the first launch gate.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Results (Verified Numbers)",
@@ -603,7 +632,8 @@
         "text": "All numbers verified from DB (sentiment.db). No estimated or marketing figures.",
         "level": 0
       }
-    ]
+    ],
+    "type": "numbers"
   },
   {
     "title": "Business Impact",
@@ -628,7 +658,8 @@
         "text": "⚠  This system does not produce trading signals. It surfaces discussion direction — input to research, not to orders.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Honest Boundaries",
@@ -657,7 +688,8 @@
         "text": "Data governance discipline: I stopped using '60-80% savings' — it was an unmet estimate.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "§6  PM Skills",
@@ -682,7 +714,8 @@
         "text": "Pattern across projects: I use rules first to cheaply test, not to believe them. When rules fail, I find the structural reason.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "PM Skill: Cost Governance",
@@ -711,7 +744,8 @@
         "text": "Cost is a product constraint, not a post-launch problem.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Cross-Functional Equivalent (Solo Project)",
@@ -736,7 +770,8 @@
         "text": "If in a team: accuracy benchmark, source SLA review, and labeling sprint would be first roadmap items.",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "Top 5 Interview Q&A",
@@ -761,7 +796,8 @@
         "text": "Q5: If this becomes a product, what's first?  →  Accuracy benchmark on 200+ labeled posts before any further model/prompt change. Then source SLA.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "§7  Appendix — Screenshots",
@@ -790,7 +826,8 @@
         "text": "4. Source health log (showing one failure-isolated connector flagged, rest running)",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Source Breakdown — 9 Active Connectors",
@@ -826,7 +863,12 @@
       {
         "text": "+ 3 additional connectors (details available on request)",
         "level": 0
+      },
+      {
+        "text": "Total: 69,712 posts processed over 185 runs (avg ~377 posts/day)",
+        "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   }
 ]

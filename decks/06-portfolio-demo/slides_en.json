@@ -14,7 +14,8 @@
         "text": "https://portfolio-demo-3pp.pages.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "Table of Contents",
@@ -47,7 +48,8 @@
         "text": "Section 7 — Appendix (Slides 29–30)",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "At a Glance",
@@ -64,7 +66,8 @@
         "text": "8 Documented Bugs  ·  Whitelist Deploy  ·  Live at portfolio-demo-3pp.pages.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Context",
@@ -81,7 +84,8 @@
         "text": "The gap: build a portfolio that proves PM ownership without just listing tool names",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "The Problem",
@@ -98,7 +102,8 @@
         "text": "Security and visibility must be designed together, not bolted on after launch",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "Stakeholders",
@@ -115,7 +120,8 @@
         "text": "Interviewer: needs depth — architecture decisions, bugs, honest limitations",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Discovery: The Exposure Risk",
@@ -132,7 +138,8 @@
         "text": "Identified post-launch through manual path testing; prompted a full deploy redesign",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "Problem Frame",
@@ -149,11 +156,13 @@
         "text": "→ Solution space: controlled public surface + verified whitelist deploy",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "Options Considered",
-    "bullets": []
+    "bullets": [],
+    "type": "comparison"
   },
   {
     "title": "Decision: Interactive Demos + Whitelist Deploy",
@@ -170,7 +179,8 @@
         "text": "Document every bug and limitation — honesty is a PM signal, not a weakness",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Architecture",
@@ -187,7 +197,8 @@
         "text": "6 Demo folders, each self-contained — no shared state, independent deploy unit",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Security Design",
@@ -204,7 +215,8 @@
         "text": "Post-deploy verification: curl each excluded path → 404, included path → 200",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Demo Design Principle",
@@ -221,7 +233,8 @@
         "text": "One PM signal per demo: what decision was made, why, and how it was verified",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "⚠ SECURITY BUG — Deployment Exposure",
@@ -238,7 +251,8 @@
         "text": "Residual risk: GitHub public history + old Cloudflare URLs remain — cannot be purged retroactively",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Known Security Gaps",
@@ -255,11 +269,13 @@
         "text": "Markdown renderer: safe for static content only — HTML is escaped before formatting, but no sanitization library",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "8 Bugs Documented",
-    "bullets": []
+    "bullets": [],
+    "type": "failure"
   },
   {
     "title": "Bug Deep Dive 1: CSS Override Order",
@@ -276,7 +292,8 @@
         "text": "Fix: delete the stale first rule; lesson: CSS cascade order is execution order, not authoring order",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Bug Deep Dive 2: Button Removal Broke Lock",
@@ -293,7 +310,8 @@
         "text": "Fix: independent boolean flowBusy — UI state and business state must never share the same variable",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Deployment Verification Protocol",
@@ -310,11 +328,13 @@
         "text": "Spot-check: load case-study.html?doc= with invalid ID → verify no path traversal, correct error page",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "What Changed",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "North Star",
@@ -331,7 +351,8 @@
         "text": "Success measure: interviewer has specific questions about documented decisions, not generic ones",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "Results",
@@ -348,7 +369,8 @@
         "text": "8 Bugs documented with root cause, fix, and lesson — zero hidden under 'misc fixes'",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Business Impact",
@@ -365,7 +387,8 @@
         "text": "Documentation discipline: 8 bugs with root cause — shows how this PM handles failure, not just success",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Honest Boundaries",
@@ -382,7 +405,8 @@
         "text": "GitHub public history cannot be purged — old file versions remain in commit history",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM Skill: Security Boundary",
@@ -399,7 +423,8 @@
         "text": "Residual risk must be named, not hidden — GitHub history and old CDN URLs are permanent",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM Skill: Documentation Discipline",
@@ -416,7 +441,8 @@
         "text": "UIUX_WORKLOG.md: living record — decisions, bugs, security notes, deploy history",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Cross-Functional Signal",
@@ -433,11 +459,13 @@
         "text": "No team = higher standard for documentation: every decision must be traceable without a meeting record",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "Top 5 Interview Q&A",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Screenshots",
@@ -454,10 +482,12 @@
         "text": "[ Screenshots available live — visit URL above or see attached images ]",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "File Whitelist & Excluded Paths",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   }
 ]

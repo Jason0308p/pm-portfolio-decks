@@ -18,7 +18,8 @@
         "text": "schooling.jason0308p.workers.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "總覽",
@@ -54,8 +55,17 @@
       {
         "text": "S4 執行與風險",
         "level": 0
+      },
+      {
+        "text": "安全邊界・部署・兩個已知 Bug 與修正・課題",
+        "level": 0
+      },
+      {
+        "text": "S5 成果",
+        "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "總覽",
@@ -84,7 +94,8 @@
         "text": "schooling.jason0308p.workers.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "問題",
@@ -109,7 +120,8 @@
         "text": "💡 問題空間：寫出第一個查詢之前的阻力",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "問題",
@@ -134,7 +146,8 @@
         "text": "⚠️ 核心缺陷：比字串 ≠ 判斷正確性",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "問題",
@@ -159,7 +172,8 @@
         "text": "👤 1 位建造者，0 筆可量測的使用者數據 — 誠實框架",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "問題",
@@ -184,7 +198,8 @@
         "text": "🔍 洞察：批改本身就是產品，不只是功能",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "問題",
@@ -205,7 +220,8 @@
         "text": "這個重新定義驅動了後續所有的技術選擇。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "方案與設計",
@@ -238,7 +254,8 @@
         "text": "執行兩個查詢\n比對輸出資料表\n✅ 採用",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "方案與設計",
@@ -263,7 +280,8 @@
         "text": "Cost: 接受「難看但正確」的答案 — 刻意如此；用「其他正確寫法」教最佳實踐",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "方案與設計",
@@ -299,8 +317,17 @@
       {
         "text": "UI 畫面層",
         "level": 0
+      },
+      {
+        "text": "Shell · 各頁 view · 可重用元件\n唯一碰 DOM 的層",
+        "level": 0
+      },
+      {
+        "text": "依賴方向：UI → Engine → Content。反向禁止。",
+        "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "方案與設計",
@@ -325,7 +352,8 @@
         "text": "🔧 無後端 = 零維運成本、零隱私責任、不綁平台",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "方案與設計",
@@ -361,8 +389,17 @@
       {
         "text": "grader\n（純函式）",
         "level": 0
+      },
+      {
+        "text": "→",
+        "level": 0
+      },
+      {
+        "text": "結果\n回饋",
+        "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "方案與設計",
@@ -387,7 +424,8 @@
         "text": "✅ 把課程內容當程式碼做 CI — 自動品質關卡",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "方案與設計",
@@ -412,7 +450,8 @@
         "text": "陷阱是刻意設計的 — 學員必須發現資料品質問題，不只是寫 SQL",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "執行與風險",
@@ -437,7 +476,8 @@
         "text": "🔒 刻意開放 — 邊界有文件記載，非隱蔽",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "執行與風險",
@@ -462,7 +502,8 @@
         "text": "🚀 schooling.jason0308p.workers.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "執行與風險",
@@ -498,8 +539,13 @@
       {
         "text": "Lesson:",
         "level": 0
+      },
+      {
+        "text": "「測試全過」≠ 產出物正確。驗證結果，不只驗證流程。",
+        "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "執行與風險",
@@ -535,8 +581,13 @@
       {
         "text": "Lesson:",
         "level": 0
+      },
+      {
+        "text": "從未失敗的測試什麼都證明不了。",
+        "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "執行與風險",
@@ -557,7 +608,8 @@
         "text": "▸  應用在 CI：常見錯誤案例必須拒絕錯誤答案 — 不只是接受正確答案",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "成果",
@@ -582,7 +634,8 @@
         "text": "結構性原因：零後端架構無法收集使用數據。這是已知、已接受的取捨。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "成果",
@@ -611,7 +664,8 @@
         "text": "每次 commit 跑 CI · 7 層錯誤回饋 · 零後端",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "成果",
@@ -636,7 +690,8 @@
         "text": "作品集訊號：個人端對端產品 Ownership",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "成果",
@@ -673,7 +728,8 @@
         "text": "❌  無學習成效數據、無 A/B 測試、無用戶訪談",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM 能力",
@@ -698,7 +754,8 @@
         "text": "「批改器」是規格書，不是函式。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM 能力",
@@ -723,7 +780,8 @@
         "text": "同理：只會上升的 KPI 可能根本不是 KPI。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM 能力",
@@ -748,7 +806,8 @@
         "text": "一個人。全部角色。同樣的產品判斷。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM 能力",
@@ -777,7 +836,8 @@
         "text": "Q: 最大的遺憾？  內容規模走在使用者驗證前面。18 門課做完了，卻沒有一個真實使用者完課。",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "附錄",
@@ -814,7 +874,8 @@
         "text": "schooling.jason0308p.workers.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "附錄",
@@ -850,7 +911,16 @@
       {
         "text": "07. Looker Studio  [分析]",
         "level": 0
+      },
+      {
+        "text": "08. PRD 撰寫  [PM]",
+        "level": 0
+      },
+      {
+        "text": "09. AI 工作術  [AI / PM]",
+        "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   }
 ]

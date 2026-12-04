@@ -10,7 +10,8 @@
         "text": "AI  |  RAG  |  Product Decision  |  B2B",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "Table of Contents",
@@ -43,11 +44,13 @@
         "text": "7  Appendix — screenshots, schema, retrieval detail",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "At a Glance",
-    "bullets": []
+    "bullets": [],
+    "type": "numbers"
   },
   {
     "title": "Context: B2B Custom Gift Quoting",
@@ -64,7 +67,8 @@
         "text": "Channel: LINE Official Account is the primary customer touchpoint; almost every inquiry is 'How much for this?'",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Problem: Quoting Is Slow AND Dangerous",
@@ -81,11 +85,13 @@
         "text": "Zero-error pricing tolerance: the problem cannot be framed as 'respond faster' — it must be 'how many inquiries can AI answer WITHOUT ever returning a wrong price?'",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Stakeholders",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Discovery: Mapping the Inquiry Flow",
@@ -102,15 +108,18 @@
         "text": "Discovery finding: data completeness gate was never measured before — this 2.45% number became the pivot point for all subsequent decisions",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Problem Frame: Speed vs. Safety",
-    "bullets": []
+    "bullets": [],
+    "type": "comparison"
   },
   {
     "title": "Options Considered",
-    "bullets": []
+    "bullets": [],
+    "type": "comparison"
   },
   {
     "title": "Decision: Hybrid RAG with Price Isolation",
@@ -127,11 +136,13 @@
         "text": "No exact SKU match → system rejects and routes to human. This is architecture, not a prompt instruction.",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "4-Tier Retrieval Ladder",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Architecture",
@@ -152,11 +163,13 @@
         "text": "LINE → Webhook → HMAC verify → Debounce → Router → 4-Tier Ladder → Price Gate → Gemini template → Reply",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Price Isolation Design",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Reject-to-Human: Core Feature, Not Fallback",
@@ -173,11 +186,13 @@
         "text": "Design principle: a system that knows when to stay silent is more valuable than one with high coverage. Sales reps trust it only if it never guesses.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Hallucination Guard: 3 Layers",
-    "bullets": []
+    "bullets": [],
+    "type": "arch"
   },
   {
     "title": "Testing: /test-chat Shares Production Logic",
@@ -194,11 +209,13 @@
         "text": "38 pytest cases passed / 1 failed (self-measured test traffic; all sessions simulated, not real LINE users)",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Risk: Shared Test/Prod Logic",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Known Security Gap: Signature Bypass",
@@ -215,7 +232,8 @@
         "text": "Status: documented; fix is to require LINE_CHANNEL_SECRET at startup and fail-fast if absent — not implemented before halt decision",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "⛔ HALT DECISION: Why I Stopped",
@@ -232,11 +250,13 @@
         "text": "Product judgment: stopping IS the correct decision. Shipping a system that generates pricing errors in a B2B context is worse than not shipping. The halt was my recommendation, made with evidence.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "What Was NOT Built (Intentional Scope Decisions)",
-    "bullets": []
+    "bullets": [],
+    "type": "comparison"
   },
   {
     "title": "North Star Metric",
@@ -253,11 +273,13 @@
         "text": "Honest position: the prototype was halted before any of these metrics could be measured against real traffic",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Results: Prototype Verified",
-    "bullets": []
+    "bullets": [],
+    "type": "numbers"
   },
   {
     "title": "Business Impact: Avoided Shipping a Broken System",
@@ -274,11 +296,13 @@
         "text": "Surfaced: the upstream data quality gap (2.45% exact coverage) — this finding is itself actionable for the operations team independent of the AI project",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Honest Boundary: What This Is and Is Not",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "PM Skill: Zero-Tolerance Requirements",
@@ -295,7 +319,8 @@
         "text": "Reject-to-human is non-negotiable: 100% of no-coverage cases must route to human, with no hedged AI guess ever passing through",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "PM Skill: Principled Halt",
@@ -312,15 +337,18 @@
         "text": "If rebuilding: data completeness gate would be step 1 — before any retrieval logic is written, measure 'what % of inquiry volume has complete priceable data'",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Cross-Functional Context",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Top 5 Interview Q&A",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Screenshots",
@@ -337,10 +365,12 @@
         "text": "[Placeholder: Architecture diagram or LINE webhook flow diagram]",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Appendix: Technical Detail",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   }
 ]

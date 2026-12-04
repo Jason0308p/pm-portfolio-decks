@@ -14,7 +14,8 @@
         "text": "https://portfolio-demo-3pp.pages.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "目錄",
@@ -47,7 +48,8 @@
         "text": "第七節 — 附錄（投影片 29–30）",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "一眼看清楚",
@@ -64,7 +66,8 @@
         "text": "8 個已記錄的 Bug  ·  白名單部署  ·  線上網址：portfolio-demo-3pp.pages.dev",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "背景",
@@ -81,7 +84,8 @@
         "text": "問題核心：如何打造一個能證明 PM 主導權的作品集，而不只是列出工具名稱",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "問題",
@@ -98,7 +102,8 @@
         "text": "安全性與可見度必須一起設計，不能事後補救",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "利害關係人",
@@ -115,7 +120,8 @@
         "text": "面試官：需要深度 — 架構決策、Bug 記錄、誠實的限制說明",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "發現：暴露風險",
@@ -132,7 +138,8 @@
         "text": "上線後透過手動路徑測試發現；促使全面重新設計部署流程",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "問題框架",
@@ -149,11 +156,13 @@
         "text": "→ 解法空間：受控的公開介面 ＋ 經過驗證的白名單部署",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "評估過的選項",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "決策：互動 Demo ＋ 白名單部署",
@@ -170,7 +179,8 @@
         "text": "記錄每一個 Bug 與限制 — 誠實是 PM 信號，不是弱點",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "架構",
@@ -187,7 +197,8 @@
         "text": "6 個 Demo 資料夾，各自獨立 — 無共享狀態，各為獨立部署單元",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "安全設計",
@@ -204,7 +215,8 @@
         "text": "部署後驗證：curl 每個被排除的路徑 → 404，被包含的路徑 → 200",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "Demo 設計原則",
@@ -221,7 +233,8 @@
         "text": "每個 Demo 傳達一個 PM 信號：做了什麼決策、為什麼、如何驗證",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "⚠ 安全 Bug — 部署暴露",
@@ -238,7 +251,8 @@
         "text": "殘留風險：GitHub 公開歷史 ＋ 舊 Cloudflare URL 仍然存在 — 無法追溯清除",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "已知安全缺口",
@@ -255,11 +269,13 @@
         "text": "Markdown 渲染器：僅對靜態內容安全 — HTML 在格式化前已轉義，但無消毒函式庫",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "8 個 Bug 完整記錄",
-    "bullets": []
+    "bullets": [],
+    "type": "failure"
   },
   {
     "title": "Bug 深探 1：CSS 覆寫順序",
@@ -276,7 +292,8 @@
         "text": "修正：刪除過時的第一條規則；教訓：CSS 瀑布順序是執行順序，不是撰寫順序",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Bug 深探 2：按鈕移除破壞鎖定機制",
@@ -293,7 +310,8 @@
         "text": "修正：獨立布林值 flowBusy — UI 狀態與業務狀態絕不能共用同一個變數",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "部署驗證流程",
@@ -310,11 +328,13 @@
         "text": "抽查：用無效 ID 載入 case-study.html?doc= → 驗證無路徑遍歷，錯誤頁面正確",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "改變了什麼",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "北極星指標",
@@ -331,7 +351,8 @@
         "text": "成功指標：面試官對記錄的決策提出具體問題，而非通用問題",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "成果",
@@ -348,7 +369,8 @@
         "text": "8 個 Bug 均記錄根本原因、修正方式與教訓 — 零個藏在「雜項修正」裡",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "商業影響",
@@ -365,7 +387,8 @@
         "text": "文件記錄紀律：8 個 Bug 附根本原因 — 展示這位 PM 如何面對失敗，不只是成功",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "誠實的邊界",
@@ -382,7 +405,8 @@
         "text": "GitHub 公開歷史無法清除 — 舊版本檔案仍存在於 commit 歷史中",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM 能力：安全邊界",
@@ -399,7 +423,8 @@
         "text": "殘留風險必須點名，不能隱藏 — GitHub 歷史與舊 CDN URL 是永久的",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "PM 能力：文件記錄紀律",
@@ -416,7 +441,8 @@
         "text": "UIUX_WORKLOG.md：活的記錄 — 決策、Bug、安全備註、部署歷史",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "跨功能信號",
@@ -433,11 +459,13 @@
         "text": "無團隊 = 更高的文件標準：每個決策都必須可追溯，沒有會議記錄可依賴",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "面試最常問的 5 個問題",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "截圖",
@@ -454,10 +482,12 @@
         "text": "[ 截圖可透過上方網址即時查看，或參見附件圖片 ]",
         "level": 0
       }
-    ]
+    ],
+    "type": "bullets"
   },
   {
     "title": "檔案白名單與排除路徑",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   }
 ]

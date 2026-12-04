@@ -10,7 +10,8 @@
         "text": "E-commerce  ·  Ops  ·  Shopify  ·  Technical PM",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "Table of Contents",
@@ -43,7 +44,8 @@
         "text": "Section 7 — Appendix (Slides 29–30)",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "At a Glance",
@@ -64,7 +66,8 @@
         "text": "236 auditable ops  ·  204 record.json  ·  81 date directories",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Context: B2B Gift E-commerce",
@@ -89,7 +92,8 @@
         "text": "Scale reality: at thousands of SKUs, manual ops become impossible to track, verify, or audit",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "The Problem: Three Layers",
@@ -106,11 +110,13 @@
         "text": "Layer 3 — Compliance is a hard deadline: BSMI delisting is irreversible; wrong delist = live product disappears from store",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Stakeholders & Pain Points",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Discovery: Mapping Operational Dimensions",
@@ -131,7 +137,8 @@
         "text": "Build-vs-buy: checked Shopify App Store first — existing apps cannot connect to internal Yi Da system",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Problem Frame: Every Change Is a Risk",
@@ -148,11 +155,13 @@
         "text": "The real requirement: safe batch write with dry-run + human gate + verification — not just speed",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Options Considered: Manual → Scripts → App",
-    "bullets": []
+    "bullets": [],
+    "type": "comparison"
   },
   {
     "title": "Key Decision: Parallel Processing + Dry-Run + Human Gate",
@@ -173,7 +182,8 @@
         "text": "Trade-off accepted: cannot fully automate (human must be present) — in exchange: zero standing write access",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Change Pipeline: 7-Stage Safety Protocol",
@@ -206,7 +216,8 @@
         "text": "⑦ Verify online  →  read-back sample check; API 200 ≠ data correct",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Architecture Overview",
@@ -231,7 +242,8 @@
         "text": "No custom app on production: Shopify CLI only  —  zero persistent write credentials",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Search Governance: Synonym Library + Score Reranking",
@@ -252,7 +264,8 @@
         "text": "Result: target query 359 → 232 (−35% noise reduction); no click-rate or conversion data collected",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "⚠ FAILURE CASE — SKU-Pattern Search (Read This)",
@@ -277,7 +290,8 @@
         "text": "Lesson: query-log analysis must precede any search rule authoring. No exceptions.",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "GraphQL Optimization: Alias Batching",
@@ -302,7 +316,8 @@
         "text": "Impact: ~95% reduction in API calls for collection data fetching",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "BSMI Compliance Workflow: 148 SKUs / 3.4 min / 0 Errors",
@@ -327,11 +342,13 @@
         "text": "Result: 148 SKUs / 3.4 minutes / 0 errors  — zero errors is VERIFIED, not assumed",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Risk Matrix",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "Auditability: Every Op Has a Paper Trail",
@@ -352,7 +369,8 @@
         "text": "Auditability means: anyone can answer 'what changed on date X, who approved, was it verified?'",
         "level": 0
       }
-    ]
+    ],
+    "type": "comparison"
   },
   {
     "title": "Intentionally NOT Automated: Yi Da J3 Field",
@@ -373,11 +391,13 @@
         "text": "PM principle: knowing what NOT to automate is as important as knowing what to automate",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Before → After: BSMI Compliance Process",
-    "bullets": []
+    "bullets": [],
+    "type": "bullets"
   },
   {
     "title": "North Star + KPIs",
@@ -402,7 +422,8 @@
         "text": "Honest gap: no click-rate / conversion data for search; speed measured per-operation, not end-to-end",
         "level": 0
       }
-    ]
+    ],
+    "type": "numbers"
   },
   {
     "title": "Results",
@@ -427,7 +448,8 @@
         "text": "GraphQL optimization: 360 collection calls → ~18 batched alias calls (~95% reduction)",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Business Impact",
@@ -444,7 +466,8 @@
         "text": "Repeatable process: ops team has a documented, re-runnable pipeline — not dependent on tribal knowledge",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Honest Boundaries",
@@ -465,7 +488,8 @@
         "text": "No conversion rate / click-rate data for search changes — cannot claim revenue impact",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "PM Skill: Risk-First Ops Design",
@@ -486,7 +510,8 @@
         "text": "Pattern applied consistently: every batch op in the system follows the same 7-stage safety protocol",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "PM Skill: Knowing What NOT to Automate",
@@ -507,7 +532,8 @@
         "text": "PM principle: a documented manual step is safer than a silent-fail automation on a live $14K-product store",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Cross-Functional Work",
@@ -524,7 +550,8 @@
         "text": "Shopify constraint navigation: no custom app by design; found CLI-based path that satisfies both security and functionality",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Top 5 Interview Q&A",
@@ -549,7 +576,8 @@
         "text": "Q5: Is this PM work or engineering?  →  PM decisions: build-vs-buy, risk design, what NOT to automate, compliance boundary — code is the execution medium",
         "level": 0
       }
-    ]
+    ],
+    "type": "failure"
   },
   {
     "title": "Appendix: Screenshots",
@@ -578,7 +606,8 @@
         "text": "→ Search result comparison: before (359) vs after (232)",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   },
   {
     "title": "Appendix: 16 Operational Dimensions",
@@ -615,6 +644,7 @@
         "text": "15. Internal tooling (React Router app)   16. Yi Da OpenAPI integration",
         "level": 0
       }
-    ]
+    ],
+    "type": "arch"
   }
 ]

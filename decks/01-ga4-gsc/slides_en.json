@@ -34,7 +34,8 @@
         "text": "Jason Chen  |  PM × MarTech × AI",
         "level": 0
       }
-    ]
+    ],
+    "type": "title"
   },
   {
     "title": "Table of Contents",
@@ -63,7 +64,8 @@
         "text": "06  PM Skills  +  Appendix",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 1 — Overview",
@@ -96,7 +98,8 @@
         "text": "auto-audited files",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 2 — Problem & Context",
@@ -125,7 +128,8 @@
         "text": "Inquiry rate is the company's North Star — if the measurement is wrong, every content and ad decision is wrong.",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 2 — Problem & Context",
@@ -162,7 +166,8 @@
         "text": "▸  Every dashboard built on form_submit is 19× off",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 2 — Problem & Context",
@@ -198,8 +203,13 @@
       {
         "text": "▸  All three are downstream of the same broken metric",
         "level": 0
+      },
+      {
+        "text": "▸  Fixing the metric = fixing three teams' decision inputs simultaneously",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 2 — Problem & Context",
@@ -228,7 +238,8 @@
         "text": "▸  Annotated every dashboard where form_submit appeared as 'inquiry' with a warning footnote",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 2 — Problem & Context",
@@ -253,7 +264,8 @@
         "text": "▸  HMW: Redefine 'inquiry' as a closed set of intent signals with no ambiguity",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -289,8 +301,17 @@
       {
         "text": "form_submit as-is",
         "level": 0
+      },
+      {
+        "text": "Zero",
+        "level": 0
+      },
+      {
+        "text": "❌ 19× off",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -319,7 +340,8 @@
         "text": "Trade-off accepted: misses any new LINE entry point added without updating the event schema.",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -355,8 +377,17 @@
       {
         "text": "LINE_PRODUCT_MID",
         "level": 0
+      },
+      {
+        "text": "Mid-page product CTA — in-context",
+        "level": 0
+      },
+      {
+        "text": "Hover events explicitly excluded — click = declared intent",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -392,8 +423,13 @@
       {
         "text": "GOVERNANCE LAYER",
         "level": 0
+      },
+      {
+        "text": "GTM MCP Server (15 tools) — read + draft only, NO publish",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -426,7 +462,8 @@
         "text": "▸  Freshness check: compare file mtime vs expected cadence — stale files flagged in audit log",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -455,7 +492,8 @@
         "text": "Human gate on the last step — AI does 80% of query + draft work, human presses publish.",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 3 — Approach & Design",
@@ -488,7 +526,8 @@
         "text": "▸  Regenerate from scratch on each data refresh — always in sync",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 4 — Execution & Risk",
@@ -521,7 +560,8 @@
         "text": "▸  Steps 1 & 5 are non-negotiable — they're the difference between silent failure and detected failure",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 4 — Execution & Risk",
@@ -557,8 +597,17 @@
       {
         "text": "Stale data in dashboard",
         "level": 0
+      },
+      {
+        "text": "MED",
+        "level": 0
+      },
+      {
+        "text": "36-file freshness audit on every run; stale = flagged",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 4 — Execution & Risk",
@@ -595,7 +644,8 @@
         "text": "📌  User-reported — explicitly labelled",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 4 — Execution & Risk",
@@ -624,7 +674,8 @@
         "text": "Why I'm saying this: a PM who doesn't know the boundary of their own measurement is a risk.",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 4 — Execution & Risk",
@@ -660,8 +711,13 @@
       {
         "text": "▸  Each trigger maps to exactly one intent signal",
         "level": 0
+      },
+      {
+        "text": "▸  Per-button breakdown in dashboard Tab 3",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 5 — Results",
@@ -690,7 +746,8 @@
         "text": "All KPIs use the 4 LINE CTA events as the common denominator — no form_submit anywhere.",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 5 — Results",
@@ -715,7 +772,8 @@
         "text": "auto-audited files",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 5 — Results",
@@ -740,7 +798,8 @@
         "text": "No conversion uplift claimed. This is measurement infrastructure — the value is 'questions can now be answered.'",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 5 — Results",
@@ -769,7 +828,8 @@
         "text": "Stating this explicitly is the PM's job — not the engineer's.",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 6 — PM Skills",
@@ -794,7 +854,8 @@
         "text": "▸  Closed definition prevents metric drift: any new LINE entry point must update the event schema first",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 6 — PM Skills",
@@ -819,7 +880,8 @@
         "text": "▸  Wrong draft stays in workspace (discardable) — wrong publish corrupts production data permanently",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 6 — PM Skills",
@@ -855,8 +917,13 @@
       {
         "text": "▸  All three consume the same data pipeline — single source of truth prevents version drift",
         "level": 0
+      },
+      {
+        "text": "▸  PM is the bridge between business question (marketing) and implementation (engineer)",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 6 — PM Skills",
@@ -892,8 +959,17 @@
       {
         "text": "Q4: Can someone take over?",
         "level": 0
+      },
+      {
+        "text": "Dashboard + scripts yes; MCP intent must be documented — why no publish must survive handover.",
+        "level": 0
+      },
+      {
+        "text": "Q5: What would you do differently?",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 7 — Appendix",
@@ -926,7 +1002,8 @@
         "text": "Action Items — 20 rows × 6 fields",
         "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   },
   {
     "title": "Section 7 — Appendix",
@@ -962,7 +1039,16 @@
       {
         "text": "ga4_traffic_30d.json",
         "level": 0
+      },
+      {
+        "text": "ga4_events_90d.json",
+        "level": 0
+      },
+      {
+        "text": "gsc_queries_30d.json",
+        "level": 0
       }
-    ]
+    ],
+    "type": "toc"
   }
 ]

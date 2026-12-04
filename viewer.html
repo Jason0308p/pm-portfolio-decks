@@ -108,6 +108,21 @@ document.addEventListener('keydown',e=>{
   if(e.key==='ArrowRight'||e.key==='ArrowDown')nextSlide();
   if(e.key==='ArrowLeft'||e.key==='ArrowUp')prevSlide();
 });
+// 滑鼠滾輪翻頁
+let wheelLock=false;
+document.getElementById('slide-area').addEventListener('wheel',e=>{
+  e.preventDefault();
+  if(wheelLock)return;
+  wheelLock=true;
+  setTimeout(()=>wheelLock=false,400);
+  e.deltaY>0?nextSlide():prevSlide();
+},{passive:false});
+// 點擊投影片區域翻頁（左半後退，右半前進）
+document.getElementById('slide-area').addEventListener('click',e=>{
+  if(e.target.closest('.nav-zone'))return;
+  const half=document.getElementById('slide-area').offsetWidth/2;
+  e.clientX>half?nextSlide():prevSlide();
+});
 let tx=0;const sa=document.getElementById('slide-area');
 sa.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;});
 sa.addEventListener('touchend',e=>{const d=tx-e.changedTouches[0].clientX;if(Math.abs(d)>50)d>0?nextSlide():prevSlide();});

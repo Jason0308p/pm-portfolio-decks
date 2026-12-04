@@ -1,11 +1,7 @@
 [
   {
-    "title": "1",
+    "title": "GA4 × GSC × GTM",
     "bullets": [
-      {
-        "text": "GA4 × GSC × GTM",
-        "level": 0
-      },
       {
         "text": "Cross-Source Analytics Dashboard + GTM MCP Server",
         "level": 0
@@ -41,12 +37,8 @@
     ]
   },
   {
-    "title": "2",
+    "title": "Table of Contents",
     "bullets": [
-      {
-        "text": "Table of Contents",
-        "level": 0
-      },
       {
         "text": "01  Overview",
         "level": 0
@@ -74,12 +66,8 @@
     ]
   },
   {
-    "title": "3",
+    "title": "Section 1 — Overview",
     "bullets": [
-      {
-        "text": "Section 1 — Overview",
-        "level": 0
-      },
       {
         "text": "Project at a Glance",
         "level": 0
@@ -93,15 +81,7 @@
         "level": 0
       },
       {
-        "text": "29",
-        "level": 0
-      },
-      {
         "text": "GTM tags (0 zombie)",
-        "level": 0
-      },
-      {
-        "text": "20",
         "level": 0
       },
       {
@@ -109,15 +89,7 @@
         "level": 0
       },
       {
-        "text": "9",
-        "level": 0
-      },
-      {
         "text": "dashboard tabs",
-        "level": 0
-      },
-      {
-        "text": "36",
         "level": 0
       },
       {
@@ -127,12 +99,8 @@
     ]
   },
   {
-    "title": "4",
+    "title": "Section 2 — Problem & Context",
     "bullets": [
-      {
-        "text": "Section 2 — Problem & Context",
-        "level": 0
-      },
       {
         "text": "Business Context",
         "level": 0
@@ -160,12 +128,8 @@
     ]
   },
   {
-    "title": "5",
+    "title": "Section 2 — Problem & Context",
     "bullets": [
-      {
-        "text": "Section 2 — Problem & Context",
-        "level": 0
-      },
       {
         "text": "Problem Statement",
         "level": 0
@@ -180,10 +144,6 @@
       },
       {
         "text": "≠",
-        "level": 0
-      },
-      {
-        "text": "419",
         "level": 0
       },
       {
@@ -205,12 +165,8 @@
     ]
   },
   {
-    "title": "6",
+    "title": "Section 2 — Problem & Context",
     "bullets": [
-      {
-        "text": "Section 2 — Problem & Context",
-        "level": 0
-      },
       {
         "text": "Stakeholder Map",
         "level": 0
@@ -242,26 +198,14 @@
       {
         "text": "▸  All three are downstream of the same broken metric",
         "level": 0
-      },
-      {
-        "text": "▸  Fixing the metric = fixing three teams' decision inputs simultaneously",
-        "level": 0
       }
     ]
   },
   {
-    "title": "7",
+    "title": "Section 2 — Problem & Context",
     "bullets": [
       {
-        "text": "Section 2 — Problem & Context",
-        "level": 0
-      },
-      {
         "text": "How I Found It — Discovery Process",
-        "level": 0
-      },
-      {
-        "text": "1",
         "level": 0
       },
       {
@@ -269,23 +213,11 @@
         "level": 0
       },
       {
-        "text": "2",
-        "level": 0
-      },
-      {
         "text": "Sorted by page — inquiry page appeared 437 times",
         "level": 0
       },
       {
-        "text": "3",
-        "level": 0
-      },
-      {
         "text": "Total form_submit = 8,085 → 437/8,085 = 5.4%",
-        "level": 0
-      },
-      {
-        "text": "4",
         "level": 0
       },
       {
@@ -299,12 +231,8 @@
     ]
   },
   {
-    "title": "8",
+    "title": "Section 2 — Problem & Context",
     "bullets": [
-      {
-        "text": "Section 2 — Problem & Context",
-        "level": 0
-      },
       {
         "text": "Problem Frame",
         "level": 0
@@ -328,12 +256,8 @@
     ]
   },
   {
-    "title": "9",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "Options Compared",
         "level": 0
@@ -365,64 +289,12 @@
       {
         "text": "form_submit as-is",
         "level": 0
-      },
-      {
-        "text": "Zero",
-        "level": 0
-      },
-      {
-        "text": "❌ 19× off",
-        "level": 0
-      },
-      {
-        "text": "B — Page filter",
-        "level": 0
-      },
-      {
-        "text": "form_submit + page = inquiry",
-        "level": 0
-      },
-      {
-        "text": "Low",
-        "level": 0
-      },
-      {
-        "text": "⚠️ still dirty",
-        "level": 0
-      },
-      {
-        "text": "C — 4 LINE CTAs",
-        "level": 0
-      },
-      {
-        "text": "CHAT/HEADER/FOOTER/PRODUCT_MID",
-        "level": 0
-      },
-      {
-        "text": "Medium",
-        "level": 0
-      },
-      {
-        "text": "✅ closed set",
-        "level": 0
-      },
-      {
-        "text": "✅ Selected",
-        "level": 0
-      },
-      {
-        "text": "▸  Option C = closed definition: every trigger is a known intent signal",
-        "level": 0
       }
     ]
   },
   {
-    "title": "10",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "Decision: Why Option C",
         "level": 0
@@ -450,12 +322,8 @@
     ]
   },
   {
-    "title": "11",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "Event Schema: 4 LINE CTA Buttons",
         "level": 0
@@ -487,24 +355,12 @@
       {
         "text": "LINE_PRODUCT_MID",
         "level": 0
-      },
-      {
-        "text": "Mid-page product CTA — in-context",
-        "level": 0
-      },
-      {
-        "text": "Hover events explicitly excluded — click = declared intent",
-        "level": 0
       }
     ]
   },
   {
-    "title": "12",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "System Architecture",
         "level": 0
@@ -536,20 +392,12 @@
       {
         "text": "GOVERNANCE LAYER",
         "level": 0
-      },
-      {
-        "text": "GTM MCP Server (15 tools) — read + draft only, NO publish",
-        "level": 0
       }
     ]
   },
   {
-    "title": "13",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "Data Flow: 36 Files → 9 Tabs",
         "level": 0
@@ -581,12 +429,8 @@
     ]
   },
   {
-    "title": "14",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "Tech Decision 1: GTM MCP Server",
         "level": 0
@@ -614,12 +458,8 @@
     ]
   },
   {
-    "title": "15",
+    "title": "Section 3 — Approach & Design",
     "bullets": [
-      {
-        "text": "Section 3 — Approach & Design",
-        "level": 0
-      },
       {
         "text": "Tech Decision 2: Dashboard as Compiled Artifact",
         "level": 0
@@ -651,18 +491,10 @@
     ]
   },
   {
-    "title": "16",
+    "title": "Section 4 — Execution & Risk",
     "bullets": [
       {
-        "text": "Section 4 — Execution & Risk",
-        "level": 0
-      },
-      {
         "text": "Launch Approach: No Silent Failures",
-        "level": 0
-      },
-      {
-        "text": "1",
         "level": 0
       },
       {
@@ -670,15 +502,7 @@
         "level": 0
       },
       {
-        "text": "2",
-        "level": 0
-      },
-      {
         "text": "Write workspace draft via MCP",
-        "level": 0
-      },
-      {
-        "text": "3",
         "level": 0
       },
       {
@@ -686,15 +510,7 @@
         "level": 0
       },
       {
-        "text": "4",
-        "level": 0
-      },
-      {
         "text": "Publish manually",
-        "level": 0
-      },
-      {
-        "text": "5",
         "level": 0
       },
       {
@@ -708,12 +524,8 @@
     ]
   },
   {
-    "title": "17",
+    "title": "Section 4 — Execution & Risk",
     "bullets": [
-      {
-        "text": "Section 4 — Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Risk Matrix",
         "level": 0
@@ -745,36 +557,12 @@
       {
         "text": "Stale data in dashboard",
         "level": 0
-      },
-      {
-        "text": "MED",
-        "level": 0
-      },
-      {
-        "text": "36-file freshness audit on every run; stale = flagged",
-        "level": 0
-      },
-      {
-        "text": "AI publishes wrong config",
-        "level": 0
-      },
-      {
-        "text": "HIGH",
-        "level": 0
-      },
-      {
-        "text": "OAuth scope excludes publish — capability floor, not guardrail",
-        "level": 0
       }
     ]
   },
   {
-    "title": "18",
+    "title": "Section 4 — Execution & Risk",
     "bullets": [
-      {
-        "text": "Section 4 — Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Validation: How I Verified Each Tab",
         "level": 0
@@ -810,12 +598,8 @@
     ]
   },
   {
-    "title": "19",
+    "title": "Section 4 — Execution & Risk",
     "bullets": [
-      {
-        "text": "Section 4 — Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Honest Gap — What This System Doesn't Track",
         "level": 0
@@ -843,12 +627,8 @@
     ]
   },
   {
-    "title": "20",
+    "title": "Section 4 — Execution & Risk",
     "bullets": [
-      {
-        "text": "Section 4 — Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Before → After",
         "level": 0
@@ -880,20 +660,12 @@
       {
         "text": "▸  Each trigger maps to exactly one intent signal",
         "level": 0
-      },
-      {
-        "text": "▸  Per-button breakdown in dashboard Tab 3",
-        "level": 0
       }
     ]
   },
   {
-    "title": "21",
+    "title": "Section 5 — Results",
     "bullets": [
-      {
-        "text": "Section 5 — Results",
-        "level": 0
-      },
       {
         "text": "North Star + KPI Framework",
         "level": 0
@@ -921,18 +693,10 @@
     ]
   },
   {
-    "title": "22",
+    "title": "Section 5 — Results",
     "bullets": [
       {
-        "text": "Section 5 — Results",
-        "level": 0
-      },
-      {
         "text": "Results",
-        "level": 0
-      },
-      {
-        "text": "29",
         "level": 0
       },
       {
@@ -940,23 +704,11 @@
         "level": 0
       },
       {
-        "text": "18",
-        "level": 0
-      },
-      {
         "text": "GA4 event tags",
         "level": 0
       },
       {
-        "text": "20",
-        "level": 0
-      },
-      {
         "text": "action items\n(priority / evidence / verification / owner)",
-        "level": 0
-      },
-      {
-        "text": "36",
         "level": 0
       },
       {
@@ -966,12 +718,8 @@
     ]
   },
   {
-    "title": "23",
+    "title": "Section 5 — Results",
     "bullets": [
-      {
-        "text": "Section 5 — Results",
-        "level": 0
-      },
       {
         "text": "Business Impact",
         "level": 0
@@ -995,12 +743,8 @@
     ]
   },
   {
-    "title": "24",
+    "title": "Section 5 — Results",
     "bullets": [
-      {
-        "text": "Section 5 — Results",
-        "level": 0
-      },
       {
         "text": "Honest Boundary",
         "level": 0
@@ -1028,12 +772,8 @@
     ]
   },
   {
-    "title": "25",
+    "title": "Section 6 — PM Skills",
     "bullets": [
-      {
-        "text": "Section 6 — PM Skills",
-        "level": 0
-      },
       {
         "text": "PM Skill: Metric Governance",
         "level": 0
@@ -1057,12 +797,8 @@
     ]
   },
   {
-    "title": "26",
+    "title": "Section 6 — PM Skills",
     "bullets": [
-      {
-        "text": "Section 6 — PM Skills",
-        "level": 0
-      },
       {
         "text": "PM Skill: AI Risk Design",
         "level": 0
@@ -1086,12 +822,8 @@
     ]
   },
   {
-    "title": "27",
+    "title": "Section 6 — PM Skills",
     "bullets": [
-      {
-        "text": "Section 6 — PM Skills",
-        "level": 0
-      },
       {
         "text": "Cross-functional: Who Sees What",
         "level": 0
@@ -1123,20 +855,12 @@
       {
         "text": "▸  All three consume the same data pipeline — single source of truth prevents version drift",
         "level": 0
-      },
-      {
-        "text": "▸  PM is the bridge between business question (marketing) and implementation (engineer)",
-        "level": 0
       }
     ]
   },
   {
-    "title": "28",
+    "title": "Section 6 — PM Skills",
     "bullets": [
-      {
-        "text": "Section 6 — PM Skills",
-        "level": 0
-      },
       {
         "text": "Top 5 Interview Q&A",
         "level": 0
@@ -1168,28 +892,12 @@
       {
         "text": "Q4: Can someone take over?",
         "level": 0
-      },
-      {
-        "text": "Dashboard + scripts yes; MCP intent must be documented — why no publish must survive handover.",
-        "level": 0
-      },
-      {
-        "text": "Q5: What would you do differently?",
-        "level": 0
-      },
-      {
-        "text": "Define 'trusted data' criteria first; run stakeholder interviews before instrumentation.",
-        "level": 0
       }
     ]
   },
   {
-    "title": "29",
+    "title": "Section 7 — Appendix",
     "bullets": [
-      {
-        "text": "Section 7 — Appendix",
-        "level": 0
-      },
       {
         "text": "Screenshots (Placeholder)",
         "level": 0
@@ -1221,12 +929,8 @@
     ]
   },
   {
-    "title": "30",
+    "title": "Section 7 — Appendix",
     "bullets": [
-      {
-        "text": "Section 7 — Appendix",
-        "level": 0
-      },
       {
         "text": "Technical Appendix",
         "level": 0
@@ -1240,15 +944,7 @@
         "level": 0
       },
       {
-        "text": "18",
-        "level": 0
-      },
-      {
         "text": "Google Ads Tags",
-        "level": 0
-      },
-      {
-        "text": "7",
         "level": 0
       },
       {
@@ -1256,15 +952,7 @@
         "level": 0
       },
       {
-        "text": "4",
-        "level": 0
-      },
-      {
         "text": "Total",
-        "level": 0
-      },
-      {
-        "text": "29",
         "level": 0
       },
       {
@@ -1273,30 +961,6 @@
       },
       {
         "text": "ga4_traffic_30d.json",
-        "level": 0
-      },
-      {
-        "text": "ga4_events_90d.json",
-        "level": 0
-      },
-      {
-        "text": "gsc_queries_30d.json",
-        "level": 0
-      },
-      {
-        "text": "gsc_pages_90d.json",
-        "level": 0
-      },
-      {
-        "text": "gtm_container_snapshot.json",
-        "level": 0
-      },
-      {
-        "text": "action_items.json",
-        "level": 0
-      },
-      {
-        "text": "... 30 more files (total 36)",
         "level": 0
       }
     ]

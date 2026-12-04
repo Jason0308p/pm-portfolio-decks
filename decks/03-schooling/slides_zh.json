@@ -1,11 +1,7 @@
 [
   {
-    "title": "1",
+    "title": "總覽",
     "bullets": [
-      {
-        "text": "總覽",
-        "level": 0
-      },
       {
         "text": "Schooling",
         "level": 0
@@ -25,12 +21,8 @@
     ]
   },
   {
-    "title": "2",
+    "title": "總覽",
     "bullets": [
-      {
-        "text": "總覽",
-        "level": 0
-      },
       {
         "text": "目錄",
         "level": 0
@@ -62,50 +54,14 @@
       {
         "text": "S4 執行與風險",
         "level": 0
-      },
-      {
-        "text": "安全邊界・部署・兩個已知 Bug 與修正・課題",
-        "level": 0
-      },
-      {
-        "text": "S5 成果",
-        "level": 0
-      },
-      {
-        "text": "北極星指標・數字・商業價值・誠信邊界",
-        "level": 0
-      },
-      {
-        "text": "S6 PM 能力",
-        "level": 0
-      },
-      {
-        "text": "定義「對」· 測試有效性 · 跨職能 · Top 5 Q&A",
-        "level": 0
-      },
-      {
-        "text": "S7 附錄",
-        "level": 0
-      },
-      {
-        "text": "截圖・完整課程清單",
-        "level": 0
       }
     ]
   },
   {
-    "title": "3",
+    "title": "總覽",
     "bullets": [
       {
-        "text": "總覽",
-        "level": 0
-      },
-      {
         "text": "一目了然",
-        "level": 0
-      },
-      {
-        "text": "18",
         "level": 0
       },
       {
@@ -113,23 +69,11 @@
         "level": 0
       },
       {
-        "text": "332",
-        "level": 0
-      },
-      {
         "text": "道題目",
         "level": 0
       },
       {
-        "text": "204",
-        "level": 0
-      },
-      {
         "text": "可執行\n課文範例",
-        "level": 0
-      },
-      {
-        "text": "0",
         "level": 0
       },
       {
@@ -143,12 +87,8 @@
     ]
   },
   {
-    "title": "4",
+    "title": "問題",
     "bullets": [
-      {
-        "text": "問題",
-        "level": 0
-      },
       {
         "text": "背景：SQL 學習的高牆",
         "level": 0
@@ -172,12 +112,8 @@
     ]
   },
   {
-    "title": "5",
+    "title": "問題",
     "bullets": [
-      {
-        "text": "問題",
-        "level": 0
-      },
       {
         "text": "批改的根本缺陷",
         "level": 0
@@ -201,12 +137,8 @@
     ]
   },
   {
-    "title": "6",
+    "title": "問題",
     "bullets": [
-      {
-        "text": "問題",
-        "level": 0
-      },
       {
         "text": "利害關係人",
         "level": 0
@@ -230,12 +162,8 @@
     ]
   },
   {
-    "title": "7",
+    "title": "問題",
     "bullets": [
-      {
-        "text": "問題",
-        "level": 0
-      },
       {
         "text": "發現過程",
         "level": 0
@@ -259,12 +187,8 @@
     ]
   },
   {
-    "title": "8",
+    "title": "問題",
     "bullets": [
-      {
-        "text": "問題",
-        "level": 0
-      },
       {
         "text": "問題框架",
         "level": 0
@@ -284,12 +208,8 @@
     ]
   },
   {
-    "title": "9",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "選項：如何批改 SQL",
         "level": 0
@@ -321,12 +241,8 @@
     ]
   },
   {
-    "title": "10",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "產品決策",
         "level": 0
@@ -350,12 +266,8 @@
     ]
   },
   {
-    "title": "11",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "架構：三層分離",
         "level": 0
@@ -387,24 +299,12 @@
       {
         "text": "UI 畫面層",
         "level": 0
-      },
-      {
-        "text": "Shell · 各頁 view · 可重用元件\n唯一碰 DOM 的層",
-        "level": 0
-      },
-      {
-        "text": "依賴方向：UI → Engine → Content。反向禁止。",
-        "level": 0
       }
     ]
   },
   {
-    "title": "12",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "WASM SQLite：零後端",
         "level": 0
@@ -428,12 +328,8 @@
     ]
   },
   {
-    "title": "13",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "資料流",
         "level": 0
@@ -465,28 +361,12 @@
       {
         "text": "grader\n（純函式）",
         "level": 0
-      },
-      {
-        "text": "→",
-        "level": 0
-      },
-      {
-        "text": "結果\n回饋",
-        "level": 0
-      },
-      {
-        "text": "grader.js 是純函式 — 瀏覽器與 CI 驗證跑同一份程式",
-        "level": 0
       }
     ]
   },
   {
-    "title": "14",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "CI 設計",
         "level": 0
@@ -510,12 +390,8 @@
     ]
   },
   {
-    "title": "15",
+    "title": "方案與設計",
     "bullets": [
-      {
-        "text": "方案與設計",
-        "level": 0
-      },
       {
         "text": "實戰題設計",
         "level": 0
@@ -539,12 +415,8 @@
     ]
   },
   {
-    "title": "16",
+    "title": "執行與風險",
     "bullets": [
-      {
-        "text": "執行與風險",
-        "level": 0
-      },
       {
         "text": "安全邊界",
         "level": 0
@@ -568,12 +440,8 @@
     ]
   },
   {
-    "title": "17",
+    "title": "執行與風險",
     "bullets": [
-      {
-        "text": "執行與風險",
-        "level": 0
-      },
       {
         "text": "部署",
         "level": 0
@@ -597,12 +465,8 @@
     ]
   },
   {
-    "title": "18",
+    "title": "執行與風險",
     "bullets": [
-      {
-        "text": "執行與風險",
-        "level": 0
-      },
       {
         "text": "已知 Bug — DS 實戰題打包問題",
         "level": 0
@@ -634,20 +498,12 @@
       {
         "text": "Lesson:",
         "level": 0
-      },
-      {
-        "text": "「測試全過」≠ 產出物正確。驗證結果，不只驗證流程。",
-        "level": 0
       }
     ]
   },
   {
-    "title": "19",
+    "title": "執行與風險",
     "bullets": [
-      {
-        "text": "執行與風險",
-        "level": 0
-      },
       {
         "text": "已知 Bug — 測試設計缺陷",
         "level": 0
@@ -679,20 +535,12 @@
       {
         "text": "Lesson:",
         "level": 0
-      },
-      {
-        "text": "從未失敗的測試什麼都證明不了。",
-        "level": 0
       }
     ]
   },
   {
-    "title": "20",
+    "title": "執行與風險",
     "bullets": [
-      {
-        "text": "執行與風險",
-        "level": 0
-      },
       {
         "text": "改變了什麼：測試設計哲學",
         "level": 0
@@ -712,12 +560,8 @@
     ]
   },
   {
-    "title": "21",
+    "title": "成果",
     "bullets": [
-      {
-        "text": "成果",
-        "level": 0
-      },
       {
         "text": "北極星指標",
         "level": 0
@@ -741,18 +585,10 @@
     ]
   },
   {
-    "title": "22",
+    "title": "成果",
     "bullets": [
       {
-        "text": "成果",
-        "level": 0
-      },
-      {
         "text": "成果數字",
-        "level": 0
-      },
-      {
-        "text": "18",
         "level": 0
       },
       {
@@ -760,23 +596,11 @@
         "level": 0
       },
       {
-        "text": "332",
-        "level": 0
-      },
-      {
         "text": "道題目",
         "level": 0
       },
       {
-        "text": "204",
-        "level": 0
-      },
-      {
         "text": "範例\n納入 CI",
-        "level": 0
-      },
-      {
-        "text": "3",
         "level": 0
       },
       {
@@ -790,12 +614,8 @@
     ]
   },
   {
-    "title": "23",
+    "title": "成果",
     "bullets": [
-      {
-        "text": "成果",
-        "level": 0
-      },
       {
         "text": "商業價值",
         "level": 0
@@ -819,12 +639,8 @@
     ]
   },
   {
-    "title": "24",
+    "title": "成果",
     "bullets": [
-      {
-        "text": "成果",
-        "level": 0
-      },
       {
         "text": "誠信邊界",
         "level": 0
@@ -860,12 +676,8 @@
     ]
   },
   {
-    "title": "25",
+    "title": "PM 能力",
     "bullets": [
-      {
-        "text": "PM 能力",
-        "level": 0
-      },
       {
         "text": "PM 能力：定義「對」",
         "level": 0
@@ -889,12 +701,8 @@
     ]
   },
   {
-    "title": "26",
+    "title": "PM 能力",
     "bullets": [
-      {
-        "text": "PM 能力",
-        "level": 0
-      },
       {
         "text": "PM 能力：測試有效性",
         "level": 0
@@ -918,12 +726,8 @@
     ]
   },
   {
-    "title": "27",
+    "title": "PM 能力",
     "bullets": [
-      {
-        "text": "PM 能力",
-        "level": 0
-      },
       {
         "text": "跨職能對應",
         "level": 0
@@ -947,12 +751,8 @@
     ]
   },
   {
-    "title": "28",
+    "title": "PM 能力",
     "bullets": [
-      {
-        "text": "PM 能力",
-        "level": 0
-      },
       {
         "text": "Top 5 面試 Q&A",
         "level": 0
@@ -980,12 +780,8 @@
     ]
   },
   {
-    "title": "29",
+    "title": "附錄",
     "bullets": [
-      {
-        "text": "附錄",
-        "level": 0
-      },
       {
         "text": "截圖",
         "level": 0
@@ -1021,12 +817,8 @@
     ]
   },
   {
-    "title": "30",
+    "title": "附錄",
     "bullets": [
-      {
-        "text": "附錄",
-        "level": 0
-      },
       {
         "text": "課程清單 — 全部 18 門",
         "level": 0
@@ -1057,50 +849,6 @@
       },
       {
         "text": "07. Looker Studio  [分析]",
-        "level": 0
-      },
-      {
-        "text": "08. PRD 撰寫  [PM]",
-        "level": 0
-      },
-      {
-        "text": "09. AI 工作術  [AI / PM]",
-        "level": 0
-      },
-      {
-        "text": "10. Prompt Engineering  [AI]",
-        "level": 0
-      },
-      {
-        "text": "11. DA 實戰題  [DA / 實戰]",
-        "level": 0
-      },
-      {
-        "text": "12. DS 實戰題  [DS / 實戰]",
-        "level": 0
-      },
-      {
-        "text": "13. 統計實戰題  [統計 / 實戰]",
-        "level": 0
-      },
-      {
-        "text": "14. GA4 深度  [分析]",
-        "level": 0
-      },
-      {
-        "text": "15. Python 數據分析  [Python]",
-        "level": 0
-      },
-      {
-        "text": "16. 資料結構與演算法  [CS]",
-        "level": 0
-      },
-      {
-        "text": "17. 產品分析  [PM / 分析]",
-        "level": 0
-      },
-      {
-        "text": "18. SQL 進階模式  [SQL]",
         "level": 0
       }
     ]

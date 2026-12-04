@@ -1,11 +1,7 @@
 [
   {
-    "title": "1",
+    "title": "GA4 × GSC × GTM",
     "bullets": [
-      {
-        "text": "GA4 × GSC × GTM",
-        "level": 0
-      },
       {
         "text": "跨源數據儀表板 + GTM MCP Server",
         "level": 0
@@ -41,12 +37,8 @@
     ]
   },
   {
-    "title": "2",
+    "title": "目錄",
     "bullets": [
-      {
-        "text": "目錄",
-        "level": 0
-      },
       {
         "text": "01  總覽",
         "level": 0
@@ -74,12 +66,8 @@
     ]
   },
   {
-    "title": "3",
+    "title": "第一節 — 總覽",
     "bullets": [
-      {
-        "text": "第一節 — 總覽",
-        "level": 0
-      },
       {
         "text": "專案一覽",
         "level": 0
@@ -93,15 +81,7 @@
         "level": 0
       },
       {
-        "text": "29",
-        "level": 0
-      },
-      {
         "text": "GTM 標籤（0殭屍）",
-        "level": 0
-      },
-      {
-        "text": "20",
         "level": 0
       },
       {
@@ -109,15 +89,7 @@
         "level": 0
       },
       {
-        "text": "9",
-        "level": 0
-      },
-      {
         "text": "儀表板分頁",
-        "level": 0
-      },
-      {
-        "text": "36",
         "level": 0
       },
       {
@@ -127,12 +99,8 @@
     ]
   },
   {
-    "title": "4",
+    "title": "第二節 — 問題與背景",
     "bullets": [
-      {
-        "text": "第二節 — 問題與背景",
-        "level": 0
-      },
       {
         "text": "商業背景",
         "level": 0
@@ -160,12 +128,8 @@
     ]
   },
   {
-    "title": "5",
+    "title": "第二節 — 問題與背景",
     "bullets": [
-      {
-        "text": "第二節 — 問題與背景",
-        "level": 0
-      },
       {
         "text": "問題陳述",
         "level": 0
@@ -180,10 +144,6 @@
       },
       {
         "text": "≠",
-        "level": 0
-      },
-      {
-        "text": "419",
         "level": 0
       },
       {
@@ -205,12 +165,8 @@
     ]
   },
   {
-    "title": "6",
+    "title": "第二節 — 問題與背景",
     "bullets": [
-      {
-        "text": "第二節 — 問題與背景",
-        "level": 0
-      },
       {
         "text": "利害關係人地圖",
         "level": 0
@@ -242,26 +198,14 @@
       {
         "text": "▸  三個角色都是同一個壞指標的下游",
         "level": 0
-      },
-      {
-        "text": "▸  修正指標 = 同時修正三個團隊的決策輸入",
-        "level": 0
       }
     ]
   },
   {
-    "title": "7",
+    "title": "第二節 — 問題與背景",
     "bullets": [
       {
-        "text": "第二節 — 問題與背景",
-        "level": 0
-      },
-      {
         "text": "我怎麼發現的 — 探索過程",
-        "level": 0
-      },
-      {
-        "text": "1",
         "level": 0
       },
       {
@@ -269,23 +213,11 @@
         "level": 0
       },
       {
-        "text": "2",
-        "level": 0
-      },
-      {
         "text": "按頁面排序 — 詢價頁出現 437 次",
         "level": 0
       },
       {
-        "text": "3",
-        "level": 0
-      },
-      {
         "text": "form_submit 總計 8,085 → 437/8,085 = 5.4%",
-        "level": 0
-      },
-      {
-        "text": "4",
         "level": 0
       },
       {
@@ -299,12 +231,8 @@
     ]
   },
   {
-    "title": "8",
+    "title": "第二節 — 問題與背景",
     "bullets": [
-      {
-        "text": "第二節 — 問題與背景",
-        "level": 0
-      },
       {
         "text": "問題框架",
         "level": 0
@@ -328,12 +256,8 @@
     ]
   },
   {
-    "title": "9",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "方案比較",
         "level": 0
@@ -365,64 +289,12 @@
       {
         "text": "form_submit 原樣",
         "level": 0
-      },
-      {
-        "text": "無",
-        "level": 0
-      },
-      {
-        "text": "❌ 高估 19 倍",
-        "level": 0
-      },
-      {
-        "text": "B — 頁面篩選",
-        "level": 0
-      },
-      {
-        "text": "form_submit + 頁面=詢價",
-        "level": 0
-      },
-      {
-        "text": "低",
-        "level": 0
-      },
-      {
-        "text": "⚠️ 仍有雜訊",
-        "level": 0
-      },
-      {
-        "text": "C — 4 LINE CTA",
-        "level": 0
-      },
-      {
-        "text": "CHAT/HEADER/FOOTER/PRODUCT_MID",
-        "level": 0
-      },
-      {
-        "text": "中",
-        "level": 0
-      },
-      {
-        "text": "✅ 封閉定義",
-        "level": 0
-      },
-      {
-        "text": "✅ 選此",
-        "level": 0
-      },
-      {
-        "text": "▸  選項 C = 封閉定義：每個觸發都是已知意圖訊號",
-        "level": 0
       }
     ]
   },
   {
-    "title": "10",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "決策：為何選擇選項 C",
         "level": 0
@@ -450,12 +322,8 @@
     ]
   },
   {
-    "title": "11",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "事件架構：4 個 LINE CTA 按鈕",
         "level": 0
@@ -487,24 +355,12 @@
       {
         "text": "LINE_PRODUCT_MID",
         "level": 0
-      },
-      {
-        "text": "產品頁中段 CTA — 情境內",
-        "level": 0
-      },
-      {
-        "text": "明確排除 hover 事件 — 點擊 = 宣示意圖",
-        "level": 0
       }
     ]
   },
   {
-    "title": "12",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "系統架構",
         "level": 0
@@ -536,20 +392,12 @@
       {
         "text": "治理層",
         "level": 0
-      },
-      {
-        "text": "GTM MCP Server（15 工具）— 只讀 + 草稿，不可發布",
-        "level": 0
       }
     ]
   },
   {
-    "title": "13",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "資料流：36 個檔案 → 9 個分頁",
         "level": 0
@@ -581,12 +429,8 @@
     ]
   },
   {
-    "title": "14",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "技術決策 1：GTM MCP Server",
         "level": 0
@@ -614,12 +458,8 @@
     ]
   },
   {
-    "title": "15",
+    "title": "第三節 — 方法與設計",
     "bullets": [
-      {
-        "text": "第三節 — 方法與設計",
-        "level": 0
-      },
       {
         "text": "技術決策 2：儀表板為編譯成品",
         "level": 0
@@ -651,18 +491,10 @@
     ]
   },
   {
-    "title": "16",
+    "title": "第四節 — 執行與風險",
     "bullets": [
       {
-        "text": "第四節 — 執行與風險",
-        "level": 0
-      },
-      {
         "text": "上線策略：不允許靜默失敗",
-        "level": 0
-      },
-      {
-        "text": "1",
         "level": 0
       },
       {
@@ -670,15 +502,7 @@
         "level": 0
       },
       {
-        "text": "2",
-        "level": 0
-      },
-      {
         "text": "透過 MCP 寫入 workspace 草稿",
-        "level": 0
-      },
-      {
-        "text": "3",
         "level": 0
       },
       {
@@ -686,15 +510,7 @@
         "level": 0
       },
       {
-        "text": "4",
-        "level": 0
-      },
-      {
         "text": "手動發布",
-        "level": 0
-      },
-      {
-        "text": "5",
         "level": 0
       },
       {
@@ -708,12 +524,8 @@
     ]
   },
   {
-    "title": "17",
+    "title": "第四節 — 執行與風險",
     "bullets": [
-      {
-        "text": "第四節 — 執行與風險",
-        "level": 0
-      },
       {
         "text": "風險矩陣",
         "level": 0
@@ -745,36 +557,12 @@
       {
         "text": "儀表板資料過期",
         "level": 0
-      },
-      {
-        "text": "中",
-        "level": 0
-      },
-      {
-        "text": "每次執行審核 36 檔新鮮度；過期 = 標記警示",
-        "level": 0
-      },
-      {
-        "text": "AI 發布錯誤設定",
-        "level": 0
-      },
-      {
-        "text": "高",
-        "level": 0
-      },
-      {
-        "text": "OAuth 範圍不含發布 — 能力底限而非護欄",
-        "level": 0
       }
     ]
   },
   {
-    "title": "18",
+    "title": "第四節 — 執行與風險",
     "bullets": [
-      {
-        "text": "第四節 — 執行與風險",
-        "level": 0
-      },
       {
         "text": "驗收：我如何驗證每個分頁",
         "level": 0
@@ -810,12 +598,8 @@
     ]
   },
   {
-    "title": "19",
+    "title": "第四節 — 執行與風險",
     "bullets": [
-      {
-        "text": "第四節 — 執行與風險",
-        "level": 0
-      },
       {
         "text": "誠實缺口 — 這套系統不追蹤的事",
         "level": 0
@@ -843,12 +627,8 @@
     ]
   },
   {
-    "title": "20",
+    "title": "第四節 — 執行與風險",
     "bullets": [
-      {
-        "text": "第四節 — 執行與風險",
-        "level": 0
-      },
       {
         "text": "前 → 後",
         "level": 0
@@ -880,20 +660,12 @@
       {
         "text": "▸  每個觸發器對應唯一的意圖訊號",
         "level": 0
-      },
-      {
-        "text": "▸  儀表板分頁 3 顯示每個按鈕明細",
-        "level": 0
       }
     ]
   },
   {
-    "title": "21",
+    "title": "第五節 — 成果",
     "bullets": [
-      {
-        "text": "第五節 — 成果",
-        "level": 0
-      },
       {
         "text": "北極星指標 + KPI 框架",
         "level": 0
@@ -921,18 +693,10 @@
     ]
   },
   {
-    "title": "22",
+    "title": "第五節 — 成果",
     "bullets": [
       {
-        "text": "第五節 — 成果",
-        "level": 0
-      },
-      {
         "text": "成果",
-        "level": 0
-      },
-      {
-        "text": "29",
         "level": 0
       },
       {
@@ -940,23 +704,11 @@
         "level": 0
       },
       {
-        "text": "18",
-        "level": 0
-      },
-      {
         "text": "GA4 事件標籤",
         "level": 0
       },
       {
-        "text": "20",
-        "level": 0
-      },
-      {
         "text": "行動清單\n（優先序 / 佐證 / 驗收 / 負責人）",
-        "level": 0
-      },
-      {
-        "text": "36",
         "level": 0
       },
       {
@@ -966,12 +718,8 @@
     ]
   },
   {
-    "title": "23",
+    "title": "第五節 — 成果",
     "bullets": [
-      {
-        "text": "第五節 — 成果",
-        "level": 0
-      },
       {
         "text": "商業影響",
         "level": 0
@@ -995,12 +743,8 @@
     ]
   },
   {
-    "title": "24",
+    "title": "第五節 — 成果",
     "bullets": [
-      {
-        "text": "第五節 — 成果",
-        "level": 0
-      },
       {
         "text": "誠實邊界",
         "level": 0
@@ -1028,12 +772,8 @@
     ]
   },
   {
-    "title": "25",
+    "title": "第六節 — PM 能力",
     "bullets": [
-      {
-        "text": "第六節 — PM 能力",
-        "level": 0
-      },
       {
         "text": "PM 能力：指標治理",
         "level": 0
@@ -1057,12 +797,8 @@
     ]
   },
   {
-    "title": "26",
+    "title": "第六節 — PM 能力",
     "bullets": [
-      {
-        "text": "第六節 — PM 能力",
-        "level": 0
-      },
       {
         "text": "PM 能力：AI 風險設計",
         "level": 0
@@ -1086,12 +822,8 @@
     ]
   },
   {
-    "title": "27",
+    "title": "第六節 — PM 能力",
     "bullets": [
-      {
-        "text": "第六節 — PM 能力",
-        "level": 0
-      },
       {
         "text": "跨部門：誰看什麼",
         "level": 0
@@ -1123,20 +855,12 @@
       {
         "text": "▸  三個角色使用相同資料管線 — 單一真實來源防止版本漂移",
         "level": 0
-      },
-      {
-        "text": "▸  PM 是商業問題（行銷）與實作（工程師）之間的橋梁",
-        "level": 0
       }
     ]
   },
   {
-    "title": "28",
+    "title": "第六節 — PM 能力",
     "bullets": [
-      {
-        "text": "第六節 — PM 能力",
-        "level": 0
-      },
       {
         "text": "Top 5 面試問答",
         "level": 0
@@ -1168,28 +892,12 @@
       {
         "text": "Q4: 別人能接手嗎？",
         "level": 0
-      },
-      {
-        "text": "儀表板與腳本可以；MCP 意圖必須文件化 — 不含發布的原因要寫進文件才能存活交接。",
-        "level": 0
-      },
-      {
-        "text": "Q5: 重做會改什麼？",
-        "level": 0
-      },
-      {
-        "text": "先定義「可信資料」標準；埋點前先做利害關係人訪談。",
-        "level": 0
       }
     ]
   },
   {
-    "title": "29",
+    "title": "第七節 — 附錄",
     "bullets": [
-      {
-        "text": "第七節 — 附錄",
-        "level": 0
-      },
       {
         "text": "截圖（待置入）",
         "level": 0
@@ -1221,12 +929,8 @@
     ]
   },
   {
-    "title": "30",
+    "title": "第七節 — 附錄",
     "bullets": [
-      {
-        "text": "第七節 — 附錄",
-        "level": 0
-      },
       {
         "text": "技術附錄",
         "level": 0
@@ -1240,15 +944,7 @@
         "level": 0
       },
       {
-        "text": "18",
-        "level": 0
-      },
-      {
         "text": "Google Ads 標籤",
-        "level": 0
-      },
-      {
-        "text": "7",
         "level": 0
       },
       {
@@ -1256,15 +952,7 @@
         "level": 0
       },
       {
-        "text": "4",
-        "level": 0
-      },
-      {
         "text": "合計",
-        "level": 0
-      },
-      {
-        "text": "29",
         "level": 0
       },
       {
@@ -1273,30 +961,6 @@
       },
       {
         "text": "ga4_traffic_30d.json",
-        "level": 0
-      },
-      {
-        "text": "ga4_events_90d.json",
-        "level": 0
-      },
-      {
-        "text": "gsc_queries_30d.json",
-        "level": 0
-      },
-      {
-        "text": "gsc_pages_90d.json",
-        "level": 0
-      },
-      {
-        "text": "gtm_container_snapshot.json",
-        "level": 0
-      },
-      {
-        "text": "action_items.json",
-        "level": 0
-      },
-      {
-        "text": "...再加 30 個檔案（共 36 個）",
         "level": 0
       }
     ]

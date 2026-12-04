@@ -53,10 +53,6 @@
     "title": "Project at a Glance",
     "bullets": [
       {
-        "text": "185",
-        "level": 0
-      },
-      {
         "text": "Daily Reports",
         "level": 0
       },
@@ -77,15 +73,7 @@
         "level": 0
       },
       {
-        "text": "9",
-        "level": 0
-      },
-      {
         "text": "Data Sources",
-        "level": 0
-      },
-      {
-        "text": "61",
         "level": 0
       },
       {
@@ -94,18 +82,6 @@
       },
       {
         "text": "6 Mo",
-        "level": 0
-      },
-      {
-        "text": "Continuous Run",
-        "level": 0
-      },
-      {
-        "text": "Running since 2026-05-21  ·  13 D1 tables synced  ·  Email OTP + HMAC-signed sessions",
-        "level": 0
-      },
-      {
-        "text": "Hypothesis tested: estimated 60-80% rule-layer savings → actual 17% → pivoted cost lever to per-call overhead (-80%)",
         "level": 0
       }
     ]
@@ -849,10 +825,6 @@
       },
       {
         "text": "+ 3 additional connectors (details available on request)",
-        "level": 0
-      },
-      {
-        "text": "Total: 69,712 posts processed over 185 runs (avg ~377 posts/day)",
         "level": 0
       }
     ]

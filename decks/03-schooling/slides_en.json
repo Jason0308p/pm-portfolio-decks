@@ -1,11 +1,7 @@
 [
   {
-    "title": "1",
+    "title": "Overview",
     "bullets": [
-      {
-        "text": "Overview",
-        "level": 0
-      },
       {
         "text": "Schooling",
         "level": 0
@@ -25,12 +21,8 @@
     ]
   },
   {
-    "title": "2",
+    "title": "Overview",
     "bullets": [
-      {
-        "text": "Overview",
-        "level": 0
-      },
       {
         "text": "Table of Contents",
         "level": 0
@@ -62,50 +54,14 @@
       {
         "text": "S4 Execution & Risk",
         "level": 0
-      },
-      {
-        "text": "Security · Deployment · Two known bugs & fixes · Lesson",
-        "level": 0
-      },
-      {
-        "text": "S5 Results",
-        "level": 0
-      },
-      {
-        "text": "North Star · Numbers · Business impact · Honest boundary",
-        "level": 0
-      },
-      {
-        "text": "S6 PM Skills",
-        "level": 0
-      },
-      {
-        "text": "Defining 'correct' · Test validity · Cross-functional · Top 5 Q&A",
-        "level": 0
-      },
-      {
-        "text": "S7 Appendix",
-        "level": 0
-      },
-      {
-        "text": "Screenshots · Full course catalog",
-        "level": 0
       }
     ]
   },
   {
-    "title": "3",
+    "title": "Overview",
     "bullets": [
       {
-        "text": "Overview",
-        "level": 0
-      },
-      {
         "text": "At a Glance",
-        "level": 0
-      },
-      {
-        "text": "18",
         "level": 0
       },
       {
@@ -113,23 +69,11 @@
         "level": 0
       },
       {
-        "text": "332",
-        "level": 0
-      },
-      {
         "text": "Questions",
         "level": 0
       },
       {
-        "text": "204",
-        "level": 0
-      },
-      {
         "text": "Executable\nExamples",
-        "level": 0
-      },
-      {
-        "text": "0",
         "level": 0
       },
       {
@@ -143,12 +87,8 @@
     ]
   },
   {
-    "title": "4",
+    "title": "Problem",
     "bullets": [
-      {
-        "text": "Problem",
-        "level": 0
-      },
       {
         "text": "Context: The SQL Learning Barrier",
         "level": 0
@@ -172,12 +112,8 @@
     ]
   },
   {
-    "title": "5",
+    "title": "Problem",
     "bullets": [
-      {
-        "text": "Problem",
-        "level": 0
-      },
       {
         "text": "The Grading Flaw",
         "level": 0
@@ -201,12 +137,8 @@
     ]
   },
   {
-    "title": "6",
+    "title": "Problem",
     "bullets": [
-      {
-        "text": "Problem",
-        "level": 0
-      },
       {
         "text": "Stakeholder",
         "level": 0
@@ -230,12 +162,8 @@
     ]
   },
   {
-    "title": "7",
+    "title": "Problem",
     "bullets": [
-      {
-        "text": "Problem",
-        "level": 0
-      },
       {
         "text": "Discovery",
         "level": 0
@@ -259,12 +187,8 @@
     ]
   },
   {
-    "title": "8",
+    "title": "Problem",
     "bullets": [
-      {
-        "text": "Problem",
-        "level": 0
-      },
       {
         "text": "Problem Frame",
         "level": 0
@@ -284,12 +208,8 @@
     ]
   },
   {
-    "title": "9",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "Options: How to Grade SQL",
         "level": 0
@@ -321,12 +241,8 @@
     ]
   },
   {
-    "title": "10",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "The Product Decision",
         "level": 0
@@ -350,12 +266,8 @@
     ]
   },
   {
-    "title": "11",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "Architecture: 3-Layer Separation",
         "level": 0
@@ -387,24 +299,12 @@
       {
         "text": "UI",
         "level": 0
-      },
-      {
-        "text": "Shell · page views · components\nOnly layer that touches DOM",
-        "level": 0
-      },
-      {
-        "text": "Dependency direction: UI → Engine → Content. Reverse is forbidden.",
-        "level": 0
       }
     ]
   },
   {
-    "title": "12",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "WASM SQLite: Zero Backend",
         "level": 0
@@ -428,12 +328,8 @@
     ]
   },
   {
-    "title": "13",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "Data Flow",
         "level": 0
@@ -465,28 +361,12 @@
       {
         "text": "grader\n(pure fn)",
         "level": 0
-      },
-      {
-        "text": "→",
-        "level": 0
-      },
-      {
-        "text": "Result\nFeedback",
-        "level": 0
-      },
-      {
-        "text": "grader.js is a pure function — same code runs in browser and in CI validation",
-        "level": 0
       }
     ]
   },
   {
-    "title": "14",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "CI Design",
         "level": 0
@@ -510,12 +390,8 @@
     ]
   },
   {
-    "title": "15",
+    "title": "Approach & Design",
     "bullets": [
-      {
-        "text": "Approach & Design",
-        "level": 0
-      },
       {
         "text": "Capstone Design",
         "level": 0
@@ -539,12 +415,8 @@
     ]
   },
   {
-    "title": "16",
+    "title": "Execution & Risk",
     "bullets": [
-      {
-        "text": "Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Security Boundary",
         "level": 0
@@ -568,12 +440,8 @@
     ]
   },
   {
-    "title": "17",
+    "title": "Execution & Risk",
     "bullets": [
-      {
-        "text": "Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Deployment",
         "level": 0
@@ -597,12 +465,8 @@
     ]
   },
   {
-    "title": "18",
+    "title": "Execution & Risk",
     "bullets": [
-      {
-        "text": "Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Known Bug — DS Capstone Packaging",
         "level": 0
@@ -634,20 +498,12 @@
       {
         "text": "Lesson:",
         "level": 0
-      },
-      {
-        "text": "\"All tests passed\" ≠ correct artifact. Verify the output, not just the process.",
-        "level": 0
       }
     ]
   },
   {
-    "title": "19",
+    "title": "Execution & Risk",
     "bullets": [
-      {
-        "text": "Execution & Risk",
-        "level": 0
-      },
       {
         "text": "Known Bug — Test Design Flaw",
         "level": 0
@@ -679,20 +535,12 @@
       {
         "text": "Lesson:",
         "level": 0
-      },
-      {
-        "text": "A test that never fails doesn't prove anything.",
-        "level": 0
       }
     ]
   },
   {
-    "title": "20",
+    "title": "Execution & Risk",
     "bullets": [
-      {
-        "text": "Execution & Risk",
-        "level": 0
-      },
       {
         "text": "What Changed: Test Design Philosophy",
         "level": 0
@@ -712,12 +560,8 @@
     ]
   },
   {
-    "title": "21",
+    "title": "Results",
     "bullets": [
-      {
-        "text": "Results",
-        "level": 0
-      },
       {
         "text": "North Star Metric",
         "level": 0
@@ -741,18 +585,10 @@
     ]
   },
   {
-    "title": "22",
+    "title": "Results",
     "bullets": [
       {
         "text": "Results",
-        "level": 0
-      },
-      {
-        "text": "Results",
-        "level": 0
-      },
-      {
-        "text": "18",
         "level": 0
       },
       {
@@ -760,23 +596,11 @@
         "level": 0
       },
       {
-        "text": "332",
-        "level": 0
-      },
-      {
         "text": "Questions",
         "level": 0
       },
       {
-        "text": "204",
-        "level": 0
-      },
-      {
         "text": "Examples\nin CI",
-        "level": 0
-      },
-      {
-        "text": "3",
         "level": 0
       },
       {
@@ -790,12 +614,8 @@
     ]
   },
   {
-    "title": "23",
+    "title": "Results",
     "bullets": [
-      {
-        "text": "Results",
-        "level": 0
-      },
       {
         "text": "Business Impact",
         "level": 0
@@ -819,12 +639,8 @@
     ]
   },
   {
-    "title": "24",
+    "title": "Results",
     "bullets": [
-      {
-        "text": "Results",
-        "level": 0
-      },
       {
         "text": "Honest Boundary",
         "level": 0
@@ -860,12 +676,8 @@
     ]
   },
   {
-    "title": "25",
+    "title": "PM Skills",
     "bullets": [
-      {
-        "text": "PM Skills",
-        "level": 0
-      },
       {
         "text": "PM Skill: Defining 'Correct'",
         "level": 0
@@ -889,12 +701,8 @@
     ]
   },
   {
-    "title": "26",
+    "title": "PM Skills",
     "bullets": [
-      {
-        "text": "PM Skills",
-        "level": 0
-      },
       {
         "text": "PM Skill: Test Validity",
         "level": 0
@@ -918,12 +726,8 @@
     ]
   },
   {
-    "title": "27",
+    "title": "PM Skills",
     "bullets": [
-      {
-        "text": "PM Skills",
-        "level": 0
-      },
       {
         "text": "Cross-functional Equivalent",
         "level": 0
@@ -947,12 +751,8 @@
     ]
   },
   {
-    "title": "28",
+    "title": "PM Skills",
     "bullets": [
-      {
-        "text": "PM Skills",
-        "level": 0
-      },
       {
         "text": "Top 5 Interview Q&A",
         "level": 0
@@ -980,12 +780,8 @@
     ]
   },
   {
-    "title": "29",
+    "title": "Appendix",
     "bullets": [
-      {
-        "text": "Appendix",
-        "level": 0
-      },
       {
         "text": "Screenshots",
         "level": 0
@@ -1021,12 +817,8 @@
     ]
   },
   {
-    "title": "30",
+    "title": "Appendix",
     "bullets": [
-      {
-        "text": "Appendix",
-        "level": 0
-      },
       {
         "text": "Course Catalog — All 18 Courses",
         "level": 0
@@ -1057,50 +849,6 @@
       },
       {
         "text": "07. Looker Studio  [Analytics]",
-        "level": 0
-      },
-      {
-        "text": "08. PRD Writing  [PM]",
-        "level": 0
-      },
-      {
-        "text": "09. AI Workflow  [AI / PM]",
-        "level": 0
-      },
-      {
-        "text": "10. Prompt Engineering  [AI]",
-        "level": 0
-      },
-      {
-        "text": "11. Data Analysis Capstone  [DA / Capstone]",
-        "level": 0
-      },
-      {
-        "text": "12. Data Science Capstone  [DS / Capstone]",
-        "level": 0
-      },
-      {
-        "text": "13. Statistics Capstone  [Statistics / Capstone]",
-        "level": 0
-      },
-      {
-        "text": "14. GA4 Deep Dive  [Analytics]",
-        "level": 0
-      },
-      {
-        "text": "15. Python for Data  [Python]",
-        "level": 0
-      },
-      {
-        "text": "16. Data Structures & Algorithms  [CS]",
-        "level": 0
-      },
-      {
-        "text": "17. Product Analytics  [PM / Analytics]",
-        "level": 0
-      },
-      {
-        "text": "18. SQL Advanced Patterns  [SQL]",
         "level": 0
       }
     ]

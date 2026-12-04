@@ -125,7 +125,7 @@ fetch('decks/decks.json')
     const grid = document.getElementById('decks-grid');
     decks.forEach(d => {
       grid.innerHTML += `
-        <div class="deck-card" onclick="location.href='viewer.html?deck=${d.id}&lang=en'">`
+        <div class="deck-card" onclick="location.href='viewer.html?deck=${d.id}&lang=en'">
           <div class="card-accent" style="background:${d.color}"></div>
           <div class="card-body">
             <div class="card-tags">
